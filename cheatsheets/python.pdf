@@ -1,0 +1,1034 @@
+%PDF-1.4
+%Äåòåë§ó ÐÄÆ
+1 0 obj
+<< /Pages 2 0 R /Type /Catalog >>
+endobj
+2 0 obj
+<< /Count 1 /Kids [ 3 0 R ] /Type /Pages >>
+endobj
+4 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Helvetica /Subtype /Type1 /Type /Font
+>>
+endobj
+5 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Helvetica-Bold /Subtype /Type1 /Type
+/Font >>
+endobj
+6 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Helvetica-Oblique /Subtype /Type1
+/Type /Font >>
+endobj
+7 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Courier /Subtype /Type1 /Type /Font
+>>
+endobj
+8 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Courier-Bold /Subtype /Type1 /Type
+/Font >>
+endobj
+3 0 obj
+<< /Contents 9 0 R /Resources << /Font << /F5 8 0 R /F4 7 0 R /F3 6 0 R /F2
+5 0 R /F1 4 0 R >> >> /MediaBox [ 0 0 792 612 ] /Parent 2 0 R /Type /Page
+>>
+endobj
+9 0 obj
+<< /Length 67195 >> 
+stream
+0.043 0.114 0.227 rg 0.0 524.0 792.0 88.0 re f
+0.13 0.22 0.40 RG 0.4 w 0.0 524.0 m 0.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 44.0 524.0 m 44.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 88.0 524.0 m 88.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 132.0 524.0 m 132.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 176.0 524.0 m 176.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 220.0 524.0 m 220.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 264.0 524.0 m 264.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 308.0 524.0 m 308.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 352.0 524.0 m 352.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 396.0 524.0 m 396.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 440.0 524.0 m 440.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 484.0 524.0 m 484.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 528.0 524.0 m 528.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 572.0 524.0 m 572.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 616.0 524.0 m 616.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 660.0 524.0 m 660.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 704.0 524.0 m 704.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 748.0 524.0 m 748.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 0.0 524.0 m 792.0 524.0 l S
+0.13 0.22 0.40 RG 0.4 w 0.0 568.0 m 792.0 568.0 l S
+0.969 0.722 0.267 rg 0.0 521.0 792.0 3.0 re f
+BT /F2 8.50 Tf 0.969 0.722 0.267 rg 1.6 Tc 34.0 592.0 Td (FIELD CARD / PYTHON 3 SYNTAX) Tj ET
+BT /F2 8.80 Tf 1 1 1 rg 0 Tc 34.0 578.0 Td (Boots On The Ground AI) Tj ET
+BT /F1 8.80 Tf 0.85 0.89 0.96 rg 0 Tc 137.8 578.0 Td ( \227 Founder, AI Applied Software Engineer \267 25 years experience building enterprise agentic AI systems) Tj ET
+BT /F2 27.00 Tf 1 1 1 rg 0 Tc 34.0 550.0 Td (Python) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 34.0 534.0 Td (Python) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 67.2 534.0 Td (3) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 75.1 534.0 Td (essentials) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 122.3 534.0 Td (on) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 135.3 534.0 Td (one) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 153.5 534.0 Td (page) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 176.6 534.0 Td (\227) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 184.7 534.0 Td (types,) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 214.0 534.0 Td (strings,) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 249.6 534.0 Td (lists,) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 274.3 534.0 Td (control) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 307.1 534.0 Td (flow,) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 332.6 534.0 Td (and) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 350.7 534.0 Td (files.) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 375.4 534.0 Td (Peek,) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 402.8 534.0 Td (copy) Tj ET
+BT /F2 10.50 Tf 0.969 0.722 0.267 rg 0 Tc 320.0 550.0 Td (Types > Operators > Strings & Lists > Control Flow > Functions > File I/O > Exceptions) Tj ET
+0.949 0.953 0.965 rg 34.0 413.7 171.3 94.3 re f
+0.043 0.114 0.227 rg 34.0 497.2 171.3 10.8 re f
+0.969 0.722 0.267 rg 34.0 495.2 171.3 2.0 re f
+BT /F2 6.62 Tf 1 1 1 rg 0.4 Tc 37.6 500.7 Td (DATA TYPES) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 487.6 Td (42,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 50.2 487.6 Td (3.14,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 70.1 487.6 Td (-7) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 79.1 487.6 Td (int,) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 89.7 487.6 Td (float) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 104.0 487.6 Td (literals) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 479.9 Td (True,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 57.5 479.9 Td (False) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 77.3 479.9 Td (bool) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 472.3 Td ("hello",) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 68.4 472.3 Td ('world') Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 95.5 472.3 Td (str) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 104.9 472.3 Td (\(immutable\)) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 464.7 Td ([1,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 50.2 464.7 Td (2,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 59.2 464.7 Td (3]) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 68.2 464.7 Td (list) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 78.8 464.7 Td (\227) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 83.7 464.7 Td (mutable,) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 109.4 464.7 Td (ordered) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 457.0 Td (\(1,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 50.2 457.0 Td (2,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 59.2 457.0 Td (3\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 68.2 457.0 Td (tuple) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 83.5 457.0 Td (\227) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 88.4 457.0 Td (immutable,) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 121.2 457.0 Td (ordered) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 449.4 Td ({"a":) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 57.5 449.4 Td (1,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 66.5 449.4 Td ("b":) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 82.7 449.4 Td (2}) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 91.7 449.4 Td (dict) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 103.8 449.4 Td (\227) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 108.7 449.4 Td (key-value) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 136.8 449.4 Td (pairs) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 441.8 Td ({1,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 50.2 441.8 Td (2,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 59.2 441.8 Td (3}) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 68.2 441.8 Td (set) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 78.5 441.8 Td (\227) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 83.5 441.8 Td (unique,) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 104.7 441.8 Td (unordered) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 434.1 Td (None) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 53.8 434.1 Td (Absence) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 79.0 434.1 Td (of) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 86.2 434.1 Td (a) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 91.1 434.1 Td (value) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 426.5 Td (type\(x\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 64.7 426.5 Td (Get) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 76.1 426.5 Td (type) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 89.7 426.5 Td (of) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 96.8 426.5 Td (x) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 418.9 Td (isinstance\(x,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 86.5 418.9 Td (int\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 102.7 418.9 Td (Check) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 121.5 418.9 Td (if) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 127.2 418.9 Td (x) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 132.1 418.9 Td (is) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 138.8 418.9 Td (of) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 145.9 418.9 Td (a) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 150.9 418.9 Td (given) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 167.1 418.9 Td (type) Tj ET
+0.949 0.953 0.965 rg 34.0 260.1 171.3 146.6 re f
+0.043 0.114 0.227 rg 34.0 395.9 171.3 10.8 re f
+0.969 0.722 0.267 rg 34.0 393.9 171.3 2.0 re f
+BT /F2 6.62 Tf 1 1 1 rg 0.4 Tc 37.6 399.3 Td (DICTIONARY METHODS) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 386.2 Td (d[key]) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 61.1 386.2 Td (Get) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 72.5 386.2 Td (value) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 88.7 386.2 Td (by) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 96.9 386.2 Td (key) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 108.2 386.2 Td (\(raises) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 129.0 386.2 Td (KeyError) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 155.4 386.2 Td (if) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 161.0 386.2 Td (missing\)) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 378.6 Td (d.get\(key\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 75.6 378.6 Td (Get) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 87.0 378.6 Td (value) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 103.3 378.6 Td (or) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 110.4 378.6 Td (None) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 126.0 378.6 Td (if) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 131.6 378.6 Td (key) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 143.0 378.6 Td (not) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 153.3 378.6 Td (found) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 371.0 Td (d.get\(key,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 75.6 371.0 Td (default\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 106.4 371.0 Td (Get) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 117.7 371.0 Td (value) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 134.0 371.0 Td (or) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 141.2 371.0 Td (default) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 161.9 371.0 Td (if) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 167.6 371.0 Td (key) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 178.9 371.0 Td (not) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 37.6 363.3 Td (found) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 355.7 Td (d[key]) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 61.1 355.7 Td (=) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 66.5 355.7 Td (val) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 79.1 355.7 Td (Set) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 90.4 355.7 Td (or) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 97.6 355.7 Td (update) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 117.6 355.7 Td (a) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 122.5 355.7 Td (value) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 348.1 Td (del) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 50.2 348.1 Td (d[key]) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 73.7 348.1 Td (Delete) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 93.2 348.1 Td (a) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 98.1 348.1 Td (key) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 340.4 Td (d.pop\(key\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 75.6 340.4 Td (Remove) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 99.8 340.4 Td (key) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 111.1 340.4 Td (and) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 122.5 340.4 Td (return) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 140.5 340.4 Td (its) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 149.4 340.4 Td (value) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 332.8 Td (d.keys\(\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 68.4 332.8 Td (View) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 84.6 332.8 Td (of) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 91.8 332.8 Td (all) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 100.2 332.8 Td (keys) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 325.2 Td (d.values\(\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 75.6 325.2 Td (View) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 91.9 325.2 Td (of) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 99.1 325.2 Td (all) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 107.4 325.2 Td (values) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 317.5 Td (d.items\(\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 72.0 317.5 Td (View) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 88.3 317.5 Td (of) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 95.4 317.5 Td (all) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 103.8 317.5 Td (\(key,) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 119.1 317.5 Td (value\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 137.6 317.5 Td (pairs) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 309.9 Td (d.update\(d2\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 82.9 309.9 Td (Merge) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 101.9 309.9 Td (another) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 124.1 309.9 Td (dict) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 136.2 309.9 Td (into) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 148.3 309.9 Td (d) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 302.3 Td (d.setdefault\(key,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 101.0 302.3 Td (val\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 117.3 302.3 Td (Set) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 128.6 302.3 Td (key) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 140.0 302.3 Td (if) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 145.6 302.3 Td (missing,) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 170.8 302.3 Td (return) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 37.6 294.6 Td (value) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 287.0 Td (key) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 50.2 287.0 Td (in) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 59.2 287.0 Td (d) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 64.6 287.0 Td (Check) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 83.3 287.0 Td (if) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 89.0 287.0 Td (key) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 100.3 287.0 Td (exists) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 279.4 Td ({**d1,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 61.1 279.4 Td (**d2}) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 81.0 279.4 Td (Merge) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 100.0 279.4 Td (dicts) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 115.3 279.4 Td (\(Python) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 138.5 279.4 Td (3.9+:) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 153.0 279.4 Td (d1) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 161.0 279.4 Td (|) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 164.5 279.4 Td (d2\)) Tj ET
+0.973 0.918 0.859 rg 37.6 265.0 164.1 12.0 re f
+0.886 0.741 0.612 RG 0.6 w 37.6 265.0 164.1 12.0 re S
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 42.6 268.0 Td (d[key]) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 61.6 268.0 Td (raises) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 80.1 268.0 Td (KeyError) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 106.5 268.0 Td (if) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 112.2 268.0 Td (missing.) Tj ET
+0.949 0.953 0.965 rg 34.0 167.6 171.3 85.5 re f
+0.043 0.114 0.227 rg 34.0 242.3 171.3 10.8 re f
+0.969 0.722 0.267 rg 34.0 240.3 171.3 2.0 re f
+BT /F2 6.62 Tf 1 1 1 rg 0.4 Tc 37.6 245.7 Td (COMPREHENSIONS) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 232.6 Td ([x) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 46.6 232.6 Td (for) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 59.2 232.6 Td (x) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 64.6 232.6 Td (in) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 73.5 232.6 Td (lst]) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 89.8 232.6 Td (List) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 102.9 232.6 Td (comprehension) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 225.0 Td ([x) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 46.6 225.0 Td (for) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 59.2 225.0 Td (x) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 64.6 225.0 Td (in) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 73.5 225.0 Td (lst) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 86.2 225.0 Td (if) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 95.1 225.0 Td (cond]) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 115.0 225.0 Td (Filtered) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 138.5 225.0 Td (list) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 149.1 225.0 Td (comprehension) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 217.4 Td ([f\(x\)) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 57.5 217.4 Td (for) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 70.1 217.4 Td (x) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 75.4 217.4 Td (in) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 84.4 217.4 Td (range\(n\)]) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 118.8 217.4 Td (Comprehension) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 163.0 217.4 Td (with) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 37.6 209.7 Td (expression) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 202.1 Td ({k:) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 50.2 202.1 Td (v) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 55.6 202.1 Td (for) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 68.2 202.1 Td (k,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 77.2 202.1 Td (v) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 82.5 202.1 Td (in) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 91.5 202.1 Td (d.items\(\)}) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 129.5 202.1 Td (Dict) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 142.6 202.1 Td (comprehension) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 194.5 Td ({x) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 46.6 194.5 Td (for) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 59.2 194.5 Td (x) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 64.6 194.5 Td (in) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 73.5 194.5 Td (lst}) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 89.8 194.5 Td (Set) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 101.1 194.5 Td (comprehension) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 37.6 186.8 Td (\(x) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 46.6 186.8 Td (for) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 59.2 186.8 Td (x) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 64.6 186.8 Td (in) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 73.5 186.8 Td (lst\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 89.8 186.8 Td (Generator) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 118.4 186.8 Td (expression) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 149.7 186.8 Td (\(lazy\)) Tj ET
+0.973 0.918 0.859 rg 37.6 172.5 164.1 12.0 re f
+0.886 0.741 0.612 RG 0.6 w 37.6 172.5 164.1 12.0 re S
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 42.6 175.5 Td (Generator) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 71.2 175.5 Td (expression) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 102.6 175.5 Td (\(lazy\).) Tj ET
+0.949 0.953 0.965 rg 218.3 413.7 171.3 94.3 re f
+0.043 0.114 0.227 rg 218.3 497.2 171.3 10.8 re f
+0.969 0.722 0.267 rg 218.3 495.2 171.3 2.0 re f
+BT /F2 6.62 Tf 1 1 1 rg 0.4 Tc 221.8 500.7 Td (OPERATORS) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 487.6 Td (+,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 230.8 487.6 Td (-,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 239.8 487.6 Td (*,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 248.8 487.6 Td (/) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 254.2 487.6 Td (Add,) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 268.2 487.6 Td (subtract,) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 294.4 487.6 Td (multiply,) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 320.3 487.6 Td (divide) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 479.9 Td (//) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 230.8 479.9 Td (Floor) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 247.1 479.9 Td (division) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 472.3 Td (%) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 227.2 472.3 Td (Modulo) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 248.9 472.3 Td (\(remainder\)) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 464.7 Td (**) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 230.8 464.7 Td (Exponentiation) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 457.0 Td (==,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 234.5 457.0 Td (!=) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 243.4 457.0 Td (Equal,) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 262.4 457.0 Td (not) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 272.8 457.0 Td (equal) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 449.4 Td (<,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 230.8 449.4 Td (>,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 239.8 449.4 Td (<=,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 252.4 449.4 Td (>=) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 261.4 449.4 Td (Comparison) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 441.8 Td (and,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 238.1 441.8 Td (or,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 250.7 441.8 Td (not) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 263.3 441.8 Td (Logical) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 285.5 441.8 Td (operators) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 434.1 Td (in,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 234.5 434.1 Td (not) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 247.1 434.1 Td (in) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 256.1 434.1 Td (Membership) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 291.8 434.1 Td (test) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 426.5 Td (is,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 234.5 426.5 Td (is) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 243.4 426.5 Td (not) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 256.1 426.5 Td (Identity) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 281.0 426.5 Td (test) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 418.9 Td (x) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 227.2 418.9 Td (if) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 236.2 418.9 Td (cond) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 252.4 418.9 Td (else) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 268.7 418.9 Td (y) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 274.0 418.9 Td (Ternary) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 297.2 418.9 Td (\(conditional\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 333.3 418.9 Td (expression) Tj ET
+0.949 0.953 0.965 rg 218.3 298.2 171.3 108.4 re f
+0.043 0.114 0.227 rg 218.3 395.9 171.3 10.8 re f
+0.969 0.722 0.267 rg 218.3 393.9 171.3 2.0 re f
+BT /F2 6.62 Tf 1 1 1 rg 0.4 Tc 221.8 399.3 Td (SETS) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 386.2 Td (set\(\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 241.7 386.2 Td (Empty) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 261.7 386.2 Td (set) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 272.1 386.2 Td (\(use) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 285.6 386.2 Td (this,) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 299.5 386.2 Td (not) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 309.8 386.2 Td ({}\)) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 378.6 Td (s.add\(x\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 252.6 378.6 Td (Add) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 264.9 378.6 Td (element) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 371.0 Td (s.remove\(x\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 263.5 371.0 Td (Remove) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 287.7 371.0 Td (element) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 311.6 371.0 Td (\(raises) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 332.3 371.0 Td (KeyError) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 358.7 371.0 Td (if) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 221.8 363.3 Td (missing\)) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 355.7 Td (s.discard\(x\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 267.1 355.7 Td (Remove) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 291.3 355.7 Td (element) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 315.2 355.7 Td (\(no) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 325.6 355.7 Td (error) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 340.4 355.7 Td (if) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 346.1 355.7 Td (missing\)) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 348.1 Td (s1) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 230.8 348.1 Td (|) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 236.2 348.1 Td (s2) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 245.2 348.1 Td (Union) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 340.4 Td (s1) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 230.8 340.4 Td (&) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 236.2 340.4 Td (s2) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 245.2 340.4 Td (Intersection) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 332.8 Td (s1) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 230.8 332.8 Td (-) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 236.2 332.8 Td (s2) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 245.2 332.8 Td (Difference) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 325.2 Td (s1) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 230.8 325.2 Td (^) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 236.2 325.2 Td (s2) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 245.2 325.2 Td (Symmetric) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 277.7 325.2 Td (difference) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 317.5 Td (s1) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 230.8 317.5 Td (<=) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 239.8 317.5 Td (s2) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 248.8 317.5 Td (Subset) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 269.8 317.5 Td (check) Tj ET
+0.973 0.918 0.859 rg 221.8 303.2 164.1 12.0 re f
+0.886 0.741 0.612 RG 0.6 w 221.8 303.2 164.1 12.0 re S
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 226.8 306.2 Td (Empty) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 246.8 306.2 Td (set:) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 258.9 306.2 Td (use) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 270.3 306.2 Td (set\(\),) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 286.8 306.2 Td (not) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 297.2 306.2 Td ({}.) Tj ET
+0.949 0.953 0.965 rg 218.3 152.3 171.3 139.0 re f
+0.043 0.114 0.227 rg 218.3 280.4 171.3 10.8 re f
+0.969 0.722 0.267 rg 218.3 278.4 171.3 2.0 re f
+BT /F2 6.62 Tf 1 1 1 rg 0.4 Tc 221.8 283.9 Td (FILE I/O) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 270.8 Td (open\("f.txt",) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 270.8 270.8 Td ("r"\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 287.0 270.8 Td (Open) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 302.5 270.8 Td (for) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 311.9 270.8 Td (reading) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 333.6 270.8 Td (\(default) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 356.6 270.8 Td (mode\)) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 263.2 Td (open\("f.txt",) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 270.8 263.2 Td ("w"\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 287.0 263.2 Td (Open) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 302.5 263.2 Td (for) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 311.9 263.2 Td (writing) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 333.4 263.2 Td (\227) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 338.3 263.2 Td (creates) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 360.5 263.2 Td (or) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 221.8 255.5 Td (overwrites) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 247.9 Td (open\("f.txt",) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 270.8 247.9 Td ("a"\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 287.0 247.9 Td (Open) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 302.5 247.9 Td (for) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 311.9 247.9 Td (appending) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 240.3 Td (open\("f.txt",) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 270.8 240.3 Td ("rb"\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 290.6 240.3 Td (Open) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 306.2 240.3 Td (for) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 315.5 240.3 Td (reading) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 337.3 240.3 Td (in) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 343.9 240.3 Td (binary) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 362.4 240.3 Td (mode) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 232.6 Td (with) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 238.1 232.6 Td (open\("f.txt"\)) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 287.0 232.6 Td (as) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 296.0 232.6 Td (f:) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 305.0 232.6 Td (Open) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 320.5 232.6 Td (with) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 334.8 232.6 Td (context) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 357.0 232.6 Td (manager) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 221.8 225.0 Td (\(auto-close\)) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 217.4 Td (f.read\(\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 252.6 217.4 Td (Read) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 268.2 217.4 Td (entire) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 285.7 217.4 Td (file) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 296.3 217.4 Td (as) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 304.4 217.4 Td (a) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 309.4 217.4 Td (string) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 209.7 Td (f.read\(n\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 256.2 209.7 Td (Read) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 271.8 209.7 Td (n) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 276.7 209.7 Td (characters) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 202.1 Td (f.readline\(\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 267.1 202.1 Td (Read) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 282.7 202.1 Td (one) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 294.0 202.1 Td (line) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 194.5 Td (f.readlines\(\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 270.8 194.5 Td (Read) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 286.3 194.5 Td (all) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 294.7 194.5 Td (lines) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 309.5 194.5 Td (into) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 321.6 194.5 Td (a) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 326.5 194.5 Td (list) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 186.8 Td (for) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 234.5 186.8 Td (line) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 250.7 186.8 Td (in) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 259.7 186.8 Td (f:) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 268.7 186.8 Td (Iterate) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 290.9 186.8 Td (over) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 304.5 186.8 Td (lines) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 179.2 Td (f.write\("text"\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 278.0 179.2 Td (Write) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 294.5 179.2 Td (string) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 312.1 179.2 Td (to) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 319.2 179.2 Td (file) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 221.8 171.6 Td (f.writelines\(lst\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 285.3 171.6 Td (Write) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 301.8 171.6 Td (list) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 312.4 171.6 Td (of) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 319.6 171.6 Td (strings) Tj ET
+0.973 0.918 0.859 rg 221.8 157.2 164.1 12.0 re f
+0.886 0.741 0.612 RG 0.6 w 221.8 157.2 164.1 12.0 re S
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 226.8 160.2 Td (open\("f.txt",) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 263.4 160.2 Td ("w"\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 279.2 160.2 Td (creates) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 301.4 160.2 Td (or) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 308.5 160.2 Td (overwrites.) Tj ET
+0.949 0.953 0.965 rg 402.5 369.0 171.3 139.0 re f
+0.043 0.114 0.227 rg 402.5 497.2 171.3 10.8 re f
+0.969 0.722 0.267 rg 402.5 495.2 171.3 2.0 re f
+BT /F2 6.62 Tf 1 1 1 rg 0.4 Tc 406.1 500.7 Td (STRING METHODS) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 487.6 Td (s.upper\(\)) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 440.5 487.6 Td (/) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 445.8 487.6 Td (s.lower\(\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 480.2 487.6 Td (Convert) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 503.4 487.6 Td (to) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 510.6 487.6 Td (upper) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 527.4 487.6 Td (/) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 531.3 487.6 Td (lowercase) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 479.9 Td (s.strip\(\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 440.5 479.9 Td (Remove) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 464.7 479.9 Td (leading) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 485.9 479.9 Td (and) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 497.2 479.9 Td (trailing) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 518.2 479.9 Td (whitespace) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 472.3 Td (s.lstrip\(\)) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 444.1 472.3 Td (/) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 449.5 472.3 Td (s.rstrip\(\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 487.5 472.3 Td (Remove) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 511.7 472.3 Td (leading) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 532.9 472.3 Td (/) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 536.8 472.3 Td (trailing) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 406.1 464.7 Td (whitespace) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 457.0 Td (s.split\(","\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 451.4 457.0 Td (Split) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 466.2 457.0 Td (on) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 474.3 457.0 Td (delimiter,) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 502.5 457.0 Td (return) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 520.5 457.0 Td (list) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 449.4 Td (",".join\(lst\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 455.0 449.4 Td (Join) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 469.1 449.4 Td (list) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 479.7 449.4 Td (elements) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 506.8 449.4 Td (into) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 518.9 449.4 Td (a) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 523.8 449.4 Td (string) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 441.8 Td (s.replace\("old",) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 465.9 441.8 Td ("new"\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 489.4 441.8 Td (Replace) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 513.1 441.8 Td (all) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 521.5 441.8 Td (occurrences) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 434.1 Td (s.find\("x"\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 447.7 434.1 Td (First) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 463.0 434.1 Td (index) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 479.3 434.1 Td (of) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 486.5 434.1 Td (substring) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 513.6 434.1 Td (\(-1) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 522.9 434.1 Td (if) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 528.6 434.1 Td (not) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 538.9 434.1 Td (found\)) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 426.5 Td (s.startswith\("x"\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 469.5 426.5 Td (True) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 484.1 426.5 Td (if) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 489.8 426.5 Td (string) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 507.3 426.5 Td (starts) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 525.3 426.5 Td (with) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 539.6 426.5 Td (prefix) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 418.9 Td (s.endswith\("x"\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 462.3 418.9 Td (True) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 476.8 418.9 Td (if) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 482.5 418.9 Td (string) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 500.0 418.9 Td (ends) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 514.6 418.9 Td (with) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 528.9 418.9 Td (suffix) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 411.2 Td (s.count\("x"\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 451.4 411.2 Td (Count) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 469.1 411.2 Td (non-overlapping) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 514.0 411.2 Td (occurrences) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 403.6 Td (s.isdigit\(\)) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 447.7 403.6 Td (/) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 453.1 403.6 Td (s.isalpha\(\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 494.7 403.6 Td (Check) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 513.5 403.6 Td (all) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 521.9 403.6 Td (digits) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 538.9 403.6 Td (/) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 542.9 403.6 Td (all) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 551.3 403.6 Td (letters) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 396.0 Td (s[i],) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 426.0 396.0 Td (s[i:j],) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 453.1 396.0 Td (s[::step]) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 487.5 396.0 Td (Index,) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 508.0 396.0 Td (slice,) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 524.5 396.0 Td (step) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 388.3 Td ("x") Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 418.7 388.3 Td (in) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 427.7 388.3 Td (s) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 433.1 388.3 Td (Substring) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 461.2 388.3 Td (membership) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 497.0 388.3 Td (test) Tj ET
+0.973 0.918 0.859 rg 406.1 374.0 164.1 12.0 re f
+0.886 0.741 0.612 RG 0.6 w 406.1 374.0 164.1 12.0 re S
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 411.1 377.0 Td (Strings) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 432.8 377.0 Td (are) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 443.2 377.0 Td (immutable) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 474.3 377.0 Td (\227) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 479.2 377.0 Td (methods) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 504.6 377.0 Td (return) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 522.6 377.0 Td (a) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 527.6 377.0 Td (new) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 541.1 377.0 Td (string.) Tj ET
+0.949 0.953 0.965 rg 402.5 261.2 171.3 100.8 re f
+0.043 0.114 0.227 rg 402.5 351.2 171.3 10.8 re f
+0.969 0.722 0.267 rg 402.5 349.2 171.3 2.0 re f
+BT /F2 6.62 Tf 1 1 1 rg 0.4 Tc 406.1 354.7 Td (CONTROL FLOW) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 341.6 Td (if) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 415.1 341.6 Td (cond:) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 435.0 341.6 Td (/) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 440.3 341.6 Td (elif) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 456.6 341.6 Td (cond:) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 476.4 341.6 Td (/) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 481.8 341.6 Td (else:) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 501.7 341.6 Td (Conditional) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 534.2 341.6 Td (blocks) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 334.0 Td (for) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 418.7 334.0 Td (item) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 435.0 334.0 Td (in) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 443.9 334.0 Td (iterable:) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 478.3 334.0 Td (Iterate) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 500.5 334.0 Td (over) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 514.1 334.0 Td (a) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 519.0 334.0 Td (sequence) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 326.3 Td (for) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 418.7 326.3 Td (i,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 427.7 326.3 Td (v) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 433.1 326.3 Td (in) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 442.0 326.3 Td (enumerate\(lst\):) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 498.2 326.3 Td (Iterate) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 520.4 326.3 Td (with) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 534.7 326.3 Td (index) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 551.0 326.3 Td (and) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 406.1 318.7 Td (value) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 311.1 Td (while) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 426.0 311.1 Td (cond:) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 445.8 311.1 Td (Loop) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 461.4 311.1 Td (while) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 478.4 311.1 Td (condition) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 505.1 311.1 Td (is) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 511.7 311.1 Td (true) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 303.4 Td (break) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 426.0 303.4 Td (Exit) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 439.0 303.4 Td (loop) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 452.1 303.4 Td (immediately) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 295.8 Td (continue) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 436.9 295.8 Td (Skip) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 450.9 295.8 Td (to) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 458.1 295.8 Td (next) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 471.7 295.8 Td (iteration) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 288.2 Td (pass) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 422.3 288.2 Td (No-op) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 440.1 288.2 Td (placeholder) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 280.5 Td (match) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 426.0 280.5 Td (x:) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 435.0 280.5 Td (/) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 440.3 280.5 Td (case) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 456.6 280.5 Td (val:) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 472.8 280.5 Td (Pattern) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 495.0 280.5 Td (matching) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 522.1 280.5 Td (\(Python) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 545.3 280.5 Td (3.10+\)) Tj ET
+0.973 0.918 0.859 rg 406.1 266.2 164.1 12.0 re f
+0.886 0.741 0.612 RG 0.6 w 406.1 266.2 164.1 12.0 re S
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 411.1 269.2 Td (match) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 430.1 269.2 Td (x:) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 436.8 269.2 Td (/) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 440.7 269.2 Td (case) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 455.3 269.2 Td (val:) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 466.9 269.2 Td (\227) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 471.8 269.2 Td (pattern) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 493.0 269.2 Td (matching) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 520.2 269.2 Td (\(Python) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 543.4 269.2 Td (3.10+\).) Tj ET
+0.949 0.953 0.965 rg 402.5 145.8 171.3 108.4 re f
+0.043 0.114 0.227 rg 402.5 243.4 171.3 10.8 re f
+0.969 0.722 0.267 rg 402.5 241.4 171.3 2.0 re f
+BT /F2 6.62 Tf 1 1 1 rg 0.4 Tc 406.1 246.9 Td (EXCEPTION HANDLING) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 233.8 Td (try:) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 422.3 233.8 Td (Start) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 438.1 233.8 Td (guarded) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 461.3 233.8 Td (block) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 226.2 Td (except) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 429.6 226.2 Td (ValueError:) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 471.2 226.2 Td (Catch) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 489.0 226.2 Td (a) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 493.9 226.2 Td (specific) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 517.4 226.2 Td (exception) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 218.5 Td (except) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 429.6 218.5 Td (\(TypeError,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 471.2 218.5 Td (ValueError\):) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 516.5 218.5 Td (Catch) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 534.3 218.5 Td (multiple) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 406.1 210.9 Td (exception) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 434.2 210.9 Td (types) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 203.3 Td (except) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 429.6 203.3 Td (Exception) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 464.0 203.3 Td (as) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 473.0 203.3 Td (e:) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 482.0 203.3 Td (Catch) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 499.7 203.3 Td (and) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 511.1 203.3 Td (bind) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 524.2 203.3 Td (exception) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 552.3 203.3 Td (to) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 406.1 195.6 Td (variable) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 188.0 Td (else:) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 426.0 188.0 Td (Run) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 438.3 188.0 Td (if) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 444.0 188.0 Td (no) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 452.1 188.0 Td (exception) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 480.3 188.0 Td (was) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 493.8 188.0 Td (raised) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 180.4 Td (finally:) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 436.9 180.4 Td (Always) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 459.6 180.4 Td (run) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 469.9 180.4 Td (\227) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 474.9 180.4 Td (use) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 486.2 180.4 Td (for) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 495.6 180.4 Td (cleanup) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 172.7 Td (raise) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 426.0 172.7 Td (ValueError\("msg"\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 489.4 172.7 Td (Raise) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 506.7 172.7 Td (an) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 514.8 172.7 Td (exception) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 406.1 165.1 Td (raise) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 426.0 165.1 Td (Re-raise) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 450.9 165.1 Td (the) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 461.3 165.1 Td (current) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 482.5 165.1 Td (exception) Tj ET
+0.973 0.918 0.859 rg 406.1 150.7 164.1 12.0 re f
+0.886 0.741 0.612 RG 0.6 w 406.1 150.7 164.1 12.0 re S
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 411.1 153.8 Td (finally:) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 431.6 153.8 Td (Always) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 454.3 153.8 Td (run) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 464.6 153.8 Td (\227) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 469.6 153.8 Td (use) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 480.9 153.8 Td (for) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 490.3 153.8 Td (cleanup.) Tj ET
+0.949 0.953 0.965 rg 586.8 436.6 171.3 71.4 re f
+0.043 0.114 0.227 rg 586.8 497.2 171.3 10.8 re f
+0.969 0.722 0.267 rg 586.8 495.2 171.3 2.0 re f
+BT /F2 6.62 Tf 1 1 1 rg 0.4 Tc 590.4 500.7 Td (STRING FORMATTING) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 487.6 Td (f"Hello,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 621.1 487.6 Td ({name}") Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 648.2 487.6 Td (f-string) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 670.2 487.6 Td (\(Python) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 693.4 487.6 Td (3.6+\)) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 479.9 Td (f"{val:.2f}") Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 635.6 479.9 Td (Float) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 651.9 479.9 Td (with) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 666.2 479.9 Td (2) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 671.0 479.9 Td (decimal) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 694.5 479.9 Td (places) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 472.3 Td (f"{val:>10}") Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 635.6 472.3 Td (Right-align) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 667.2 472.3 Td (in) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 673.9 472.3 Td (10) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 681.8 472.3 Td (characters) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 464.7 Td (f"{val:,}") Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 628.4 464.7 Td (Thousands) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 660.0 464.7 Td (separator) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 457.0 Td (f"{{name}}") Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 632.0 457.0 Td (Literal) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 652.2 457.0 Td (braces) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 672.2 457.0 Td (in) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 678.9 457.0 Td (output) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 449.4 Td ("Hello,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 617.5 449.4 Td ({}".format\(name\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 677.3 449.4 Td (str.format\(\)) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 441.8 Td ("Hello,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 617.5 441.8 Td (%s") Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 630.1 441.8 Td (%) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 635.4 441.8 Td (name) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 651.7 441.8 Td (%-formatting) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 687.7 441.8 Td (\(legacy\)) Tj ET
+0.949 0.953 0.965 rg 586.8 304.7 171.3 124.8 re f
+0.043 0.114 0.227 rg 586.8 418.8 171.3 10.8 re f
+0.969 0.722 0.267 rg 586.8 416.8 171.3 2.0 re f
+BT /F2 6.62 Tf 1 1 1 rg 0.4 Tc 590.4 422.2 Td (LIST METHODS) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 409.1 Td (lst.append\(x\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 639.3 409.1 Td (Add) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 651.6 409.1 Td (element) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 675.5 409.1 Td (to) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 682.7 409.1 Td (end) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 401.5 Td (lst.extend\([x,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 642.9 401.5 Td (y]\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 655.5 401.5 Td (Add) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 667.8 401.5 Td (multiple) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 692.0 401.5 Td (elements) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 719.2 401.5 Td (to) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 726.3 401.5 Td (end) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 393.9 Td (lst.insert\(i,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 639.3 393.9 Td (x\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 648.2 393.9 Td (Insert) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 668.2 393.9 Td (element) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 692.2 393.9 Td (at) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 699.3 393.9 Td (index) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 715.6 393.9 Td (i) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 386.2 Td (lst.remove\(x\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 639.3 386.2 Td (Remove) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 663.4 386.2 Td (first) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 676.8 386.2 Td (occurrence) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 708.6 386.2 Td (of) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 715.7 386.2 Td (x) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 378.6 Td (lst.pop\(\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 624.7 378.6 Td (Remove) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 648.9 378.6 Td (and) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 660.3 378.6 Td (return) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 678.3 378.6 Td (last) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 690.4 378.6 Td (element) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 371.0 Td (lst.pop\(i\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 628.4 371.0 Td (Remove) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 652.5 371.0 Td (and) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 663.9 371.0 Td (return) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 681.9 371.0 Td (element) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 705.8 371.0 Td (at) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 713.0 371.0 Td (index) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 729.3 371.0 Td (i) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 363.3 Td (lst.index\(x\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 635.6 363.3 Td (First) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 650.9 363.3 Td (index) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 667.2 363.3 Td (of) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 674.4 363.3 Td (x) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 355.7 Td (lst.count\(x\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 635.6 355.7 Td (Count) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 653.4 355.7 Td (occurrences) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 688.4 355.7 Td (of) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 695.6 355.7 Td (x) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 348.1 Td (lst.sort\(\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 628.4 348.1 Td (Sort) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 641.9 348.1 Td (in) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 648.6 348.1 Td (place) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 664.9 348.1 Td (\(ascending\)) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 340.4 Td (lst.sort\(reverse=True\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 671.9 340.4 Td (Sort) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 685.5 340.4 Td (in) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 692.1 340.4 Td (place) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 708.4 340.4 Td (\(descending\)) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 332.8 Td (lst.reverse\(\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 639.3 332.8 Td (Reverse) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 663.4 332.8 Td (in) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 670.1 332.8 Td (place) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 325.2 Td (lst.copy\(\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 628.4 325.2 Td (Shallow) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 652.8 325.2 Td (copy) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 317.5 Td (lst.clear\(\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 632.0 317.5 Td (Remove) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 656.2 317.5 Td (all) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 664.6 317.5 Td (elements) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 309.9 Td (lst[i],) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 617.5 309.9 Td (lst[i:j]) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 648.2 309.9 Td (Index) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 667.0 309.9 Td (and) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 678.3 309.9 Td (slice) Tj ET
+0.949 0.953 0.965 rg 586.8 226.3 171.3 71.4 re f
+0.043 0.114 0.227 rg 586.8 286.9 171.3 10.8 re f
+0.969 0.722 0.267 rg 586.8 284.9 171.3 2.0 re f
+BT /F2 6.62 Tf 1 1 1 rg 0.4 Tc 590.4 290.4 Td (FUNCTIONS) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 277.3 Td (def) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 603.0 277.3 Td (func\(x,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 630.1 277.3 Td (y\):) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 642.7 277.3 Td (Define) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 662.2 277.3 Td (a) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 667.1 277.3 Td (function) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 269.6 Td (return) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 613.9 269.6 Td (val) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 626.5 269.6 Td (Return) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 646.5 269.6 Td (a) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 651.4 269.6 Td (value) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 262.0 Td (def) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 603.0 262.0 Td (func\(x=0\):) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 641.0 262.0 Td (Default) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 662.7 262.0 Td (argument) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 254.4 Td (def) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 603.0 254.4 Td (func\(*args\):) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 648.2 254.4 Td (Variable) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 672.7 254.4 Td (positional) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 701.0 254.4 Td (arguments) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 246.8 Td (def) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 603.0 246.8 Td (func\(**kwargs\):) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 659.1 246.8 Td (Variable) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 683.6 246.8 Td (keyword) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 709.0 246.8 Td (arguments) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 239.1 Td (lambda) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 613.9 239.1 Td (x:) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 622.8 239.1 Td (x) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 628.2 239.1 Td (*) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 633.5 239.1 Td (2) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 638.9 239.1 Td (Anonymous) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 672.7 239.1 Td (\(lambda\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 698.9 239.1 Td (function) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 231.5 Td (func\(y=1,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 624.7 231.5 Td (x=2\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 641.0 231.5 Td (Call) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 653.6 231.5 Td (with) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 667.9 231.5 Td (keyword) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 693.3 231.5 Td (arguments) Tj ET
+0.949 0.953 0.965 rg 586.8 102.1 171.3 117.2 re f
+0.043 0.114 0.227 rg 586.8 208.5 171.3 10.8 re f
+0.969 0.722 0.267 rg 586.8 206.5 171.3 2.0 re f
+BT /F2 6.62 Tf 1 1 1 rg 0.4 Tc 590.4 212.0 Td (USEFUL BUILT-INS) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 198.9 Td (print\(x\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 621.1 198.9 Td (Print) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 636.4 198.9 Td (to) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 643.6 198.9 Td (stdout) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 191.2 Td (input\("prompt"\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 646.5 191.2 Td (Read) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 662.1 191.2 Td (user) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 675.6 191.2 Td (input) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 690.9 191.2 Td (as) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 699.1 191.2 Td (string) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 183.6 Td (len\(x\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 613.9 183.6 Td (Length) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 634.8 183.6 Td (of) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 642.0 183.6 Td (sequence) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 669.4 183.6 Td (or) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 676.5 183.6 Td (collection) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 176.0 Td (range\(n\)) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 621.1 176.0 Td (/) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 626.5 176.0 Td (range\(a,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 657.2 176.0 Td (b,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 666.2 176.0 Td (step\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 686.1 176.0 Td (Integer) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 709.3 176.0 Td (sequence) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 168.3 Td (enumerate\(lst\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 642.9 168.3 Td (\(index,) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 663.1 168.3 Td (value\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 681.6 168.3 Td (pairs) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 160.7 Td (zip\(a,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 613.9 160.7 Td (b\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 622.8 160.7 Td (Pair) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 635.9 160.7 Td (elements) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 663.1 160.7 Td (from) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 677.9 160.7 Td (two) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 690.4 160.7 Td (iterables) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 153.1 Td (map\(func,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 624.7 153.1 Td (lst\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 641.0 153.1 Td (Apply) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 658.3 153.1 Td (function) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 682.2 153.1 Td (to) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 689.3 153.1 Td (each) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 703.9 153.1 Td (element) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 145.4 Td (filter\(func,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 635.6 145.4 Td (lst\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 651.9 145.4 Td (Filter) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 668.9 145.4 Td (elements) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 696.0 145.4 Td (by) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 704.2 145.4 Td (predicate) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 137.8 Td (sorted\(lst\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 632.0 137.8 Td (Return) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 652.0 137.8 Td (sorted) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 671.0 137.8 Td (copy) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 130.2 Td (sum\(lst\),) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 624.7 130.2 Td (min\(lst\),) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 659.1 130.2 Td (max\(lst\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 689.9 130.2 Td (Sum,) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 706.2 130.2 Td (minimum,) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 590.4 122.5 Td (maximum) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 114.9 Td (abs\(x\),) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 617.5 114.9 Td (round\(x,) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 648.2 114.9 Td (n\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 657.2 114.9 Td (Absolute) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 683.1 114.9 Td (value,) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 701.1 114.9 Td (round) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 717.9 114.9 Td (to) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 725.1 114.9 Td (n) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 730.0 114.9 Td (places) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 590.4 107.3 Td (int\(x\),) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 617.5 107.3 Td (float\(x\),) Tj ET
+BT /F5 6.05 Tf 0.067 0.067 0.067 rg 0 Tc 651.9 107.3 Td (str\(x\)) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 675.4 107.3 Td (Type) Tj ET
+BT /F1 6.05 Tf 0.145 0.145 0.145 rg 0 Tc 690.9 107.3 Td (conversion) Tj ET
+0.83 0.83 0.83 RG 0.7 w 34.0 37.0 m 758.0 37.0 l S
+BT /F2 8.20 Tf 0.067 0.067 0.067 rg 0 Tc 34.0 26.0 Td (Damara Carlentine, Founder of Boots On The Ground AI, LLC) Tj ET
+BT /F2 7.80 Tf 0.706 0.290 0.118 rg 0 Tc 614.0 26.0 Td (v1.0 \267 Dec 17, 2026 \267 bootsagentai.com) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 34.0 16.0 Td (A) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 41.8 16.0 Td (one-page) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 76.0 16.0 Td (Python) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 103.3 16.0 Td (3) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 109.6 16.0 Td (reference) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 145.4 16.0 Td (covering) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 177.8 16.0 Td (data) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 195.4 16.0 Td (types,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 219.5 16.0 Td (operators,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 257.5 16.0 Td (string) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 280.3 16.0 Td (and) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 295.1 16.0 Td (list) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 309.0 16.0 Td (methods,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 344.1 16.0 Td (control) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 371.0 16.0 Td (flow,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 391.9 16.0 Td (functions,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 429.3 16.0 Td (file) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 443.2 16.0 Td (I/O,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 461.5 16.0 Td (and) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 476.3 16.0 Td (exception) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 512.7 16.0 Td (handling) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 544.4 16.0 Td (for) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 556.7 16.0 Td (quick) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 577.9 16.0 Td (lookup) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 603.2 16.0 Td (mid-work.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Author (Damara Carlentine, Boots On The Ground AI, LLC) /Title (Python \024 Boots field card)
+>>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000022 00000 n 
+0000000071 00000 n 
+0000000629 00000 n 
+0000000130 00000 n 
+0000000227 00000 n 
+0000000329 00000 n 
+0000000434 00000 n 
+0000000529 00000 n 
+0000000797 00000 n 
+0000068046 00000 n 
+
+trailer
+<< /Info 10 0 R /ID [ <5a07a58ec9202d43cdab04725164a324> <5a07a58ec9202d43cdab04725164a324>
+] /Root 1 0 R /Size 11 >> 
+startxref
+68163
+%%EOF
