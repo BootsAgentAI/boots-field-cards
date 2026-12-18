@@ -1,0 +1,2192 @@
+%PDF-1.4
+%Äåòåë§ó ÐÄÆ
+1 0 obj
+<< /Pages 2 0 R /Type /Catalog >>
+endobj
+2 0 obj
+<< /Count 2 /Kids [ 3 0 R 4 0 R ] /Type /Pages >>
+endobj
+5 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Helvetica /Subtype /Type1 /Type /Font
+>>
+endobj
+6 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Helvetica-Bold /Subtype /Type1 /Type
+/Font >>
+endobj
+7 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Helvetica-Oblique /Subtype /Type1
+/Type /Font >>
+endobj
+8 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Courier /Subtype /Type1 /Type /Font
+>>
+endobj
+9 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Courier-Bold /Subtype /Type1 /Type
+/Font >>
+endobj
+3 0 obj
+<< /Contents 10 0 R /Resources << /Font << /F5 9 0 R /F4 8 0 R /F3 7 0 R /F2
+6 0 R /F1 5 0 R >> >> /MediaBox [ 0 0 792 612 ] /Parent 2 0 R /Type /Page
+>>
+endobj
+10 0 obj
+<< /Length 71064 >> 
+stream
+0.043 0.114 0.227 rg 0.0 524.0 792.0 88.0 re f
+0.13 0.22 0.40 RG 0.4 w 0.0 524.0 m 0.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 44.0 524.0 m 44.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 88.0 524.0 m 88.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 132.0 524.0 m 132.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 176.0 524.0 m 176.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 220.0 524.0 m 220.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 264.0 524.0 m 264.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 308.0 524.0 m 308.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 352.0 524.0 m 352.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 396.0 524.0 m 396.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 440.0 524.0 m 440.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 484.0 524.0 m 484.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 528.0 524.0 m 528.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 572.0 524.0 m 572.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 616.0 524.0 m 616.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 660.0 524.0 m 660.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 704.0 524.0 m 704.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 748.0 524.0 m 748.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 0.0 524.0 m 792.0 524.0 l S
+0.13 0.22 0.40 RG 0.4 w 0.0 568.0 m 792.0 568.0 l S
+0.969 0.722 0.267 rg 0.0 521.0 792.0 3.0 re f
+BT /F2 8.50 Tf 0.969 0.722 0.267 rg 1.6 Tc 34.0 592.0 Td (FIELD CARD / AGENT SERVER) Tj ET
+BT /F2 8.80 Tf 1 1 1 rg 0 Tc 34.0 578.0 Td (Boots On The Ground AI) Tj ET
+BT /F1 8.80 Tf 0.85 0.89 0.96 rg 0 Tc 137.8 578.0 Td ( \227 Founder, AI Applied Software Engineer \267 25 years experience building enterprise agentic AI systems) Tj ET
+BT /F2 27.00 Tf 1 1 1 rg 0 Tc 34.0 550.0 Td (LangGraph CLI) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 34.0 534.0 Td (Keep) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 58.7 534.0 Td (this) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 78.0 534.0 Td (open) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 101.1 534.0 Td (while) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 128.2 534.0 Td (you) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 146.3 534.0 Td (wire) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 169.1 534.0 Td (langgraph.json,) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 236.8 534.0 Td (run) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 253.4 534.0 Td (it) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 262.6 534.0 Td (locally,) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 296.6 534.0 Td (and) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 314.7 534.0 Td (ship) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 335.5 534.0 Td (it) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 344.7 534.0 Td (\227) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 352.7 534.0 Td (copy) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 375.9 534.0 Td (one) Tj ET
+BT /F2 10.50 Tf 0.969 0.722 0.267 rg 0 Tc 310.2 550.0 Td (Install > langgraph.json > langgraph dev > langgraph build > langgraph deploy > deploy logs) Tj ET
+0.949 0.953 0.965 rg 34.0 283.1 171.3 224.9 re f
+0.043 0.114 0.227 rg 34.0 497.8 171.3 10.2 re f
+0.969 0.722 0.267 rg 34.0 495.8 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 37.4 501.1 Td (QUICK COMMANDS & INSTALL) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 488.7 Td (langgraph) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 69.9 488.7 Td (dev) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 81.8 488.7 Td (Lightweight) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 115.1 488.7 Td (local) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 129.1 488.7 Td (dev) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 139.8 488.7 Td (server,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 159.4 488.7 Td (no) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 167.1 488.7 Td (Docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 481.5 Td (required;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 61.6 481.5 Td (ideal) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 75.6 481.5 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 84.5 481.5 Td (rapid) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 98.9 481.5 Td (testing.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 474.3 Td (langgraph) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 69.9 474.3 Td (build) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 88.6 474.3 Td (Builds) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 106.6 474.3 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 111.2 474.3 Td (Docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 131.1 474.3 Td (image) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 148.5 474.3 Td (of) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 155.3 474.3 Td (your) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 168.1 474.3 Td (LangGraph) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 467.1 Td (API) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 50.9 467.1 Td (server) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 68.9 467.1 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 77.7 467.1 Td (deployment.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 459.9 Td (langgraph) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 69.9 459.9 Td (deploy) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 92.1 459.9 Td (Builds) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 110.0 459.9 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 120.7 459.9 Td (deploys) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 142.2 459.9 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 146.8 459.9 Td (LangGraph) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 176.7 459.9 Td (image) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 452.6 Td (directly) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 58.6 452.6 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 65.4 452.6 Td (LangSmith) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 95.9 452.6 Td (Deployments) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 131.6 452.6 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 137.8 452.6 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 142.5 452.6 Td (single) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 159.5 452.6 Td (step.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 445.4 Td (langgraph) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 69.9 445.4 Td (dockerfile) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 105.8 445.4 Td (Emits) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 123.3 445.4 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 127.9 445.4 Td (Dockerfile) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 156.1 445.4 Td (derived) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 176.6 445.4 Td (from) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 190.6 445.4 Td (your) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 438.2 Td (config) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 54.9 438.2 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 63.7 438.2 Td (custom) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 84.7 438.2 Td (builds.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 431.0 Td (langgraph) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 69.9 431.0 Td (up) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 78.4 431.0 Td (Starts) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 96.3 431.0 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 106.1 431.0 Td (API) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 119.6 431.0 Td (server) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 137.6 431.0 Td (locally) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 156.2 431.0 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 162.5 431.0 Td (Docker.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 423.8 Td (Requires) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 61.9 423.8 Td (Docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 81.7 423.8 Td (running;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 103.8 423.8 Td (LangSmith) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 134.3 423.8 Td (API) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 147.9 423.8 Td (key) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 158.6 423.8 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 167.4 423.8 Td (local) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 181.4 423.8 Td (dev;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 416.6 Td (license) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 57.4 416.6 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 66.3 416.6 Td (production.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 409.4 Td (npx) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 49.3 409.4 Td (@langchain/langgraph-cli) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 133.2 409.4 Td (<command>) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 165.7 409.4 Td (For) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 176.4 409.4 Td (JS.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 187.6 409.4 Td (Or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 402.2 Td (langgraphjs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 68.6 402.2 Td (if) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 74.0 402.2 Td (installed) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 97.8 402.2 Td (globally.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 395.0 Td (docker) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 59.6 395.0 Td (--version) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 92.1 395.0 Td (Step) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 105.8 395.0 Td (1:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 112.0 395.0 Td (ensure) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 130.9 395.0 Td (Docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 150.7 395.0 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 157.0 395.0 Td (installed.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 387.8 Td (pip) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 49.3 387.8 Td (install) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 74.9 387.8 Td (langgraph-cli) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 121.1 387.8 Td (Install) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 141.2 387.8 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 150.9 387.8 Td (CLI) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 164.5 387.8 Td (\227) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 169.1 387.8 Td (Python) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 380.6 Td (\(pip\).) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 373.4 Td (npx) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 49.3 373.4 Td (@langchain/langgraph-cli) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 133.2 373.4 Td (JavaScript:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 165.4 373.4 Td (use) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 176.1 373.4 Td (latest) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 192.6 373.4 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 366.2 Td (demand.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 60.9 366.2 Td (Recommended) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 101.0 366.2 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 107.8 366.2 Td (always) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 128.3 366.2 Td (use) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 139.0 366.2 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 148.8 366.2 Td (latest) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 165.3 366.2 Td (version.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 358.9 Td (npm) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 49.3 358.9 Td (install) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 74.9 358.9 Td (-g) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 83.4 358.9 Td (@langchain/langgraph-cli) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 167.3 358.9 Td (JavaScript:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 351.7 Td (install) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 55.1 351.7 Td (globally,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 78.4 351.7 Td (available) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 103.1 351.7 Td (as) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 110.8 351.7 Td (langgraphjs.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 344.5 Td (langgraph) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 69.9 344.5 Td (--help) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 92.1 344.5 Td (Verify) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 109.5 344.5 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 119.3 344.5 Td (Python) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 139.1 344.5 Td (install.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 337.3 Td (npx) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 49.3 337.3 Td (@langchain/langgraph-cli) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 133.2 337.3 Td (--help) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 155.4 337.3 Td (Verify) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 172.9 337.3 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 330.1 Td (JavaScript) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 67.9 330.1 Td (install.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 322.9 Td (langgraph) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 69.9 322.9 Td ([OPTIONS]) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 102.4 322.9 Td (COMMAND) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 128.0 322.9 Td ([ARGS]) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 150.2 322.9 Td (Base) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 164.9 322.9 Td (command.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 193.5 322.9 Td (JS) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 315.7 Td (base) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 51.1 315.7 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 57.4 315.7 Td (langgraphjs;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 90.3 315.7 Td (usage:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 108.7 315.7 Td (npx) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 119.4 315.7 Td (@langchain/langgraph-cli) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 308.5 Td ([OPTIONS]) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 71.0 308.5 Td (COMMAND) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 102.7 308.5 Td ([ARGS].) Tj ET
+0.973 0.918 0.859 rg 37.4 287.7 164.4 18.5 re f
+0.886 0.741 0.612 RG 0.6 w 37.4 287.7 164.4 18.5 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 297.8 Td (Defaults) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 65.9 297.8 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 72.7 297.8 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 82.5 297.8 Td (configuration) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 117.9 297.8 Td (file) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 127.9 297.8 Td (named) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 146.8 297.8 Td (langgraph.json) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 185.7 297.8 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 192.0 297.8 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 290.6 Td (current) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 62.4 290.6 Td (directory.) Tj ET
+0.949 0.953 0.965 rg 218.3 128.8 171.3 379.2 re f
+0.043 0.114 0.227 rg 218.3 497.8 171.3 10.2 re f
+0.969 0.722 0.267 rg 218.3 495.8 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 221.7 501.1 Td (LANGGRAPH.JSON \227 CORE KEYS) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 488.7 Td (dependencies) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 264.4 488.7 Td (Required.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 290.5 488.7 Td (Array:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 308.0 488.7 Td (".") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 317.3 488.7 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 326.2 488.7 Td (local) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 340.1 488.7 Td (Python) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 360.0 488.7 Td (packages;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 481.5 Td (directory) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 246.4 481.5 Td (path) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 259.2 481.5 Td (where) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 277.1 481.5 Td (pyproject.toml,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 317.9 481.5 Td (setup.py) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 341.4 481.5 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 474.3 Td (requirements.txt) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 266.4 474.3 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 272.7 474.3 Td (\("./",) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 287.8 474.3 Td ("./local_package"\);) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 339.6 474.3 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 346.3 474.3 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 351.0 474.3 Td (Python) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 467.1 Td (package) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 244.5 467.1 Td (name.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 459.9 Td (graphs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 243.8 459.9 Td (Required.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 269.9 459.9 Td (Graph) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 286.7 459.9 Td (ID) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 296.3 459.9 Td (->) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 300.9 459.9 Td (path) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 313.8 459.9 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 320.5 459.9 Td (compiled) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 345.7 459.9 Td (graph) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 361.5 459.9 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 452.6 Td (graph-making) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 258.5 452.6 Td (function,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 282.7 452.6 Td (e.g.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 445.4 Td (./your_package/your_file.py:variable) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 317.0 445.4 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 323.7 445.4 Td (:make_graph;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 360.1 445.4 Td (JS:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 438.2 Td (./src/graph.ts:variable) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 280.4 438.2 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 287.1 438.2 Td (:makeGraph.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 431.0 Td (auth) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 237.0 431.0 Td (Added) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 254.7 431.0 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 261.0 431.0 Td (v0.0.11.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 282.2 431.0 Td (path) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 295.0 431.0 Td (\(required,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 321.4 431.0 Td (e.g.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 423.8 Td (./your_package/auth.py:auth\);) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 300.0 423.8 Td (disable_studio_auth) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 353.1 423.8 Td (\(default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 416.6 Td (false\);) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 239.8 416.6 Td (allow_langsmith_api_keys) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 310.4 416.6 Td (\(v0.14.0rc2+,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 344.8 416.6 Td (default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 364.4 416.6 Td (false\);) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 409.4 Td (openapi) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 243.1 409.4 Td (security) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 265.7 409.4 Td (schemes.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 402.2 Td (base_image) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 257.6 402.2 Td (Optional.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 282.3 402.2 Td (Defaults) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 305.8 402.2 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 312.6 402.2 Td (langchain/langgraph-api) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 375.5 402.2 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 395.0 Td (langchain/langgraphjs-api.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 290.9 395.0 Td (Pin) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 301.1 395.0 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 305.8 395.0 Td (version,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 327.9 395.0 Td (e.g.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 387.8 Td ("langchain/langgraph-server:0.2") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 308.3 387.8 Td (\(added) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 327.2 387.8 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 380.6 Td (langgraph-cli==0.2.8\).) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 373.4 Td (image_distro) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 264.4 373.4 Td (Optional.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 289.1 373.4 Td ("debian",) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 315.2 373.4 Td ("wolfi",) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 338.1 373.4 Td ("bookworm",) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 374.9 373.4 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 366.2 Td ("bullseye";) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 252.4 366.2 Td (defaults) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 275.0 366.2 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 281.8 366.2 Td ("debian".) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 307.9 366.2 Td (Available) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 333.5 366.2 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 358.9 Td (langgraph-cli>=0.2.11.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 351.7 Td (env) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 233.6 351.7 Td (Path) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 247.3 351.7 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 254.1 351.7 Td (.env) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 266.4 351.7 Td (file) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 276.4 351.7 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 283.2 351.7 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 287.9 351.7 Td (mapping) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 311.4 351.7 Td (from) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 325.4 351.7 Td (environment) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 359.2 351.7 Td (variable) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 344.5 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 228.4 344.5 Td (its) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 236.8 344.5 Td (value.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 337.3 Td (ui) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 230.1 337.3 Td (Optional.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 254.8 337.3 Td (Named) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 274.6 337.3 Td (definitions) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 303.5 337.3 Td (of) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 310.3 337.3 Td (UI) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 319.9 337.3 Td (components) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 353.0 337.3 Td (emitted) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 374.6 337.3 Td (by) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 330.1 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 231.4 330.1 Td (agent,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 248.9 330.1 Td (each) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 262.7 330.1 Td (pointing) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 284.8 330.1 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 291.6 330.1 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 296.2 330.1 Td (JS/TS) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 315.8 330.1 Td (file) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 325.8 330.1 Td (\(added) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 344.7 330.1 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 322.9 Td (langgraph-cli==0.1.84\).) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 315.7 Td (python_version) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 271.3 315.7 Td (3.11,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 284.9 315.7 Td (3.12,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 298.5 315.7 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 305.3 315.7 Td (3.13.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 318.9 315.7 Td (Defaults) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 342.5 315.7 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 349.2 315.7 Td (3.11.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 308.5 Td (node_version) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 264.4 308.5 Td (Specify) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 285.8 308.5 Td (node_version:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 323.1 308.5 Td (20) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 330.6 308.5 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 337.4 308.5 Td (use) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 348.1 308.5 Td (LangGraph.js.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 301.3 Td (pip_config_file) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 274.7 301.3 Td (Path) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 288.4 301.3 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 295.2 301.3 Td (pip) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 304.5 301.3 Td (config) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 322.0 301.3 Td (file.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 294.1 Td (pip_installer) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 267.8 294.1 Td (Added) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 285.5 294.1 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 291.8 294.1 Td (v0.3.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 305.6 294.1 Td ("auto",) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 326.1 294.1 Td ("pip",) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 343.1 294.1 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 349.9 294.1 Td ("uv".) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 365.2 294.1 Td (From) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 286.9 Td (0.3) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 230.7 286.9 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 240.5 286.9 Td (default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 260.1 286.9 Td (runs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 272.9 286.9 Td (uv) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 280.6 286.9 Td (pip) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 289.9 286.9 Td (\(faster,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 310.7 286.9 Td (drop-in\);) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 334.0 286.9 Td (specify) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 354.5 286.9 Td ("pip") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 369.9 286.9 Td (if) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 375.2 286.9 Td (uv) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 279.7 Td (cannot) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 240.5 279.7 Td (handle) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 258.9 279.7 Td (your) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 271.8 279.7 Td (dependency) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 303.7 279.7 Td (graph) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 319.5 279.7 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 326.3 279.7 Td (pyproject.toml.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 272.4 Td (keep_pkg_tools) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 271.3 272.4 Td (Added) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 289.0 272.4 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 295.3 272.4 Td (v0.3.4.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 313.6 272.4 Td (true) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 325.4 272.4 Td (keeps) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 342.2 272.4 Td (pip,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 353.2 272.4 Td (setuptools,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 265.2 Td (wheel;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 240.8 265.2 Td (false/omitted) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 277.3 265.2 Td (uninstalls) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 304.1 265.2 Td (all) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 312.1 265.2 Td (three) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 327.0 265.2 Td (\(default\);) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 352.4 265.2 Td (list[str]) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 258.0 Td (retains) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 241.2 258.0 Td (named) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 260.1 258.0 Td (subset) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 279.0 258.0 Td (of) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 285.7 258.0 Td (\223pip\224,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 302.8 258.0 Td (\223setuptools\224,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 339.1 258.0 Td (\223wheel\224.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 250.8 Td (dockerfile_lines) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 278.1 250.8 Td (Array) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 294.0 250.8 Td (of) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 300.7 250.8 Td (additional) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 327.5 250.8 Td (lines) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 341.5 250.8 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 348.3 250.8 Td (add) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 359.0 250.8 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 243.6 Td (Dockerfile) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 249.8 243.6 Td (following) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 275.7 243.6 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 285.5 243.6 Td (import) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 304.1 243.6 Td (from) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 318.1 243.6 Td (parent) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 336.1 243.6 Td (image.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 236.4 Td (api_version) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 261.0 236.4 Td (Added) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 278.7 236.4 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 285.0 236.4 Td (v0.3.7.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 303.3 236.4 Td (Semantic) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 329.8 236.4 Td (version) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 350.4 236.4 Td (of) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 357.1 236.4 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 366.9 236.4 Td (API) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 229.2 Td (server,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 241.2 229.2 Td (e.g.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 252.2 229.2 Td ("0.3") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 267.3 229.2 Td (\(example) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 293.0 229.2 Td (pins) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 305.3 229.2 Td ("0.2"\).) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 324.2 229.2 Td (Defaults) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 347.7 229.2 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 354.5 229.2 Td (latest;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 222.0 Td (Cloud) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 238.0 222.0 Td (builds) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 255.0 222.0 Td (use) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 265.7 222.0 Td (latest) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 282.2 222.0 Td (stable) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 299.7 222.0 Td (unless) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 318.1 222.0 Td (pinned.) Tj ET
+0.929 0.949 0.961 rg 221.7 167.7 164.4 52.0 re f
+0.969 0.722 0.267 rg 221.7 167.7 2.4 52.0 re f
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 227.7 211.7 Td ({) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 227.7 204.9 Td ("$schema": "https://langgra.ph/schema.json",) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 227.7 198.0 Td ("dependencies": ["."],) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 227.7 191.2 Td ("graphs": {) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 227.7 184.3 Td ("chat": "chat.graph:graph") Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 227.7 177.5 Td (}) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 227.7 170.6 Td (}) Tj ET
+0.973 0.918 0.859 rg 221.7 137.7 164.4 32.9 re f
+0.886 0.741 0.612 RG 0.6 w 221.7 137.7 164.4 32.9 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 162.1 Td (dependencies:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 264.9 162.1 Td (do) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 272.6 162.1 Td (not) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 282.3 162.1 Td (specify) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 302.9 162.1 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 312.6 162.1 Td (string) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 329.2 162.1 Td ("requirements.txt") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 154.9 Td (itself) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 241.8 154.9 Td (\227) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 246.5 154.9 Td (give) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 258.8 154.9 Td (its) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 267.2 154.9 Td (directory.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 293.5 154.9 Td (allow_langsmith_api_keys:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 147.7 Td (Authorization) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 263.0 147.7 Td (header) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 281.9 147.7 Td (->) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 286.5 147.7 Td (custom) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 307.5 147.7 Td (auth;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 322.0 147.7 Td (all) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 329.9 147.7 Td (others) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 347.8 147.7 Td (->) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 352.5 147.7 Td (LangSmith) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 140.5 Td (\(x-api-key\);) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 258.1 140.5 Td (custom) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 279.1 140.5 Td (@auth.on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 302.6 140.5 Td (handlers) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 326.2 140.5 Td (still) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 337.8 140.5 Td (run.) Tj ET
+0.949 0.953 0.965 rg 402.5 146.1 171.3 361.9 re f
+0.043 0.114 0.227 rg 402.5 497.8 171.3 10.2 re f
+0.969 0.722 0.267 rg 402.5 495.8 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 405.9 501.1 Td (STORE, CHECKPOINTER, HTTP, WEBHOOKS) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 488.7 Td (store) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 424.7 488.7 Td (Semantic) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 451.2 488.7 Td (search) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 470.1 488.7 Td (and/or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 488.1 488.7 Td (TTL) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 501.6 488.7 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 510.4 488.7 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 520.2 488.7 Td (BaseStore.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 550.7 488.7 Td (All) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 481.5 Td (deployments) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 440.6 481.5 Td (come) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 456.5 481.5 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 470.0 481.5 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 474.6 481.5 Td (DB-backed) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 504.5 481.5 Td (BaseStore;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 535.0 481.5 Td (adding) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 474.3 Td ("index") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 427.3 474.3 Td (enables) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 448.8 474.3 Td (semantic) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 474.4 474.3 Td (search.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 467.1 Td (index) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 424.7 467.1 Td (Store) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 440.5 467.1 Td (semantic-search) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 485.5 467.1 Td (indexing:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 510.2 467.1 Td (embed,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 530.7 467.1 Td (dims,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 546.8 467.1 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 459.9 Td (optional) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 428.0 459.9 Td (fields.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 452.6 Td (ttl) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 417.8 452.6 Td (Store) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 433.7 452.6 Td (item) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 447.2 452.6 Td (expiration) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 474.4 452.6 Td (object:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 493.6 452.6 Td (refresh_on_read,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 538.5 452.6 Td (default_ttl,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 445.4 Td (sweep_interval_minutes.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 473.0 445.4 Td (Defaults) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 496.6 445.4 Td (can) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 507.3 445.4 Td (be) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 515.0 445.4 Td (overwritten) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 546.9 445.4 Td (per) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 556.7 445.4 Td (call) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 438.2 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 412.2 438.2 Td (get,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 423.6 438.2 Td (search,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 444.1 438.2 Td (etc.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 431.0 Td (refresh_on_read) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 458.9 431.0 Td (Boolean,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 482.9 431.0 Td (defaults) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 505.5 431.0 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 512.3 431.0 Td (true:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 525.8 431.0 Td (get/search) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 423.8 Td (resets) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 423.8 423.8 Td (expiration.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 452.7 423.8 Td (False) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 469.1 423.8 Td (refreshes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 495.2 423.8 Td (only) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 507.5 423.8 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 515.2 423.8 Td (writes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 533.8 423.8 Td (\(put\).) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 416.6 Td (default_ttl) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 445.2 416.6 Td (Float,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 462.2 416.6 Td (lifespan) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 484.4 416.6 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 490.7 416.6 Td (minutes.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 514.9 416.6 Td (Newly) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 533.3 416.6 Td (created) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 554.3 416.6 Td (items) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 409.4 Td (only;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 419.9 409.4 Td (existing) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 442.0 409.4 Td (items) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 458.6 409.4 Td (unchanged.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 489.1 409.4 Td (Defaults) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 512.6 409.4 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 519.4 409.4 Td (no) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 527.1 409.4 Td (expiration.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 402.2 Td (sweep_interval_minutes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 482.9 402.2 Td (Integer,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 506.5 402.2 Td (how) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 519.3 402.2 Td (often) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 534.2 402.2 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 541.0 402.2 Td (check) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 557.7 402.2 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 566.6 402.2 Td (/) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 395.0 Td (delete) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 423.4 395.0 Td (expired) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 443.9 395.0 Td (items.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 462.1 395.0 Td (Defaults) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 485.6 395.0 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 492.4 395.0 Td (no) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 500.1 395.0 Td (sweeping.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 387.8 Td (checkpointer) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 448.7 387.8 Td (backend,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 473.1 387.8 Td (path,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 487.6 387.8 Td (ttl) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 495.0 387.8 Td (\(strategy,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 380.6 Td (sweep_interval_minutes,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 473.0 380.6 Td (default_ttl,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 503.1 380.6 Td (sweep_limit) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 537.1 380.6 Td (\227) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 541.8 380.6 Td (Agent) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 373.4 Td (server) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 423.8 373.4 Td (v0.8+\),) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 442.7 373.4 Td (serde) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 458.6 373.4 Td (\(v0.5+\).) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 366.2 Td (backend) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 431.5 366.2 Td ("default",) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 458.8 366.2 Td ("mongo",) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 485.4 366.2 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 492.1 366.2 Td ("custom";) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 520.8 366.2 Td (defaults) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 543.4 366.2 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 358.9 Td ("default") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 431.5 358.9 Td (\(PostgreSQL\).) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 471.2 358.9 Td (path) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 484.0 358.9 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 490.3 358.9 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 500.1 358.9 Td (custom) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 521.0 358.9 Td (checkpointer) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 351.7 Td (factory) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 425.9 351.7 Td (when) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 441.8 351.7 Td (backend) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 464.6 351.7 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 470.9 351.7 Td ("custom".) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 344.5 Td (serde) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 424.7 344.5 Td (Agent) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 441.4 344.5 Td (server) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 459.4 344.5 Td (v0.5+.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 476.2 344.5 Td (Object) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 494.6 344.5 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 508.1 344.5 Td (allowed_json_modules) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 337.3 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 416.6 337.3 Td (pickle_fallback) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 457.2 337.3 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 463.9 337.3 Td (tune) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 476.7 337.3 Td (deserialization.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 330.1 Td (allowed_json_modules) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 476.1 330.1 Td (Allow) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 493.1 330.1 Td (list) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 503.1 330.1 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 512.0 330.1 Td (custom) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 532.9 330.1 Td (Python) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 322.9 Td (objects) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 426.4 322.9 Td (from) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 440.4 322.9 Td (\223json\224) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 458.8 322.9 Td (mode:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 476.3 322.9 Td (list) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 486.3 322.9 Td (of) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 493.1 322.9 Td ([path,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 509.6 322.9 Td (to,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 518.0 322.9 Td (module,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 540.1 322.9 Td (file,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 315.7 Td (symbol].) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 430.1 315.7 Td (Omitted) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 452.7 315.7 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 457.4 315.7 Td (only) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 469.8 315.7 Td (LangChain-safe) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 512.4 315.7 Td (defaults.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 308.5 Td (pickle_fallback) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 458.9 308.5 Td (Whether) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 482.0 308.5 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 488.8 308.5 Td (fall) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 498.8 308.5 Td (back) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 512.5 308.5 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 519.3 308.5 Td (pickle) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 301.3 Td (deserialization) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 445.5 301.3 Td (when) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 461.4 301.3 Td (JSON) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 478.8 301.3 Td (decoding) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 503.3 301.3 Td (fails.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 294.1 Td (http) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 421.2 294.1 Td (app,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 433.6 294.1 Td (cors,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 448.0 294.1 Td (configurable_headers,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 506.3 294.1 Td (logging_headers,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 286.9 Td (middleware_order,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 456.2 286.9 Td (enable_custom_route_auth,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 529.2 286.9 Td (route) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 544.1 286.9 Td (disable) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 279.7 Td (flags,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 422.0 279.7 Td (mount_prefix) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 457.9 279.7 Td (\(e.g.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 470.9 279.7 Td (\223/my-deployment/api\224\).) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 272.4 Td (app) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 417.8 272.4 Td (Path) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 431.6 272.4 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 438.3 272.4 Td (custom) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 459.3 272.4 Td (Starlette/FastAPI) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 510.1 272.4 Td (app,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 522.5 272.4 Td (e.g.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 265.2 Td ("./src/agent/webapp.py:app".) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 258.0 Td (cors) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 421.2 258.0 Td (allow_origins,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 459.5 258.0 Td (allow_methods,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 502.6 258.0 Td (allow_headers,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 250.8 Td (allow_credentials,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 455.3 250.8 Td (allow_origin_regex,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 507.7 250.8 Td (expose_headers,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 243.6 Td (max_age.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 236.4 Td (middleware_order) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 462.4 236.4 Td ("auth_first") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 495.2 236.4 Td (runs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 508.0 236.4 Td (auth) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 520.9 236.4 Td (before) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 538.8 236.4 Td (custom) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 229.2 Td (middleware;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 439.9 229.2 Td ("middleware_first") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 492.4 229.2 Td (\(default\)) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 516.1 229.2 Td (runs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 529.0 229.2 Td (middleware) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 222.0 Td (first.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 420.1 222.0 Td (enable_custom_route_auth) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 491.4 222.0 Td (applies) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 511.5 222.0 Td (auth) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 524.3 222.0 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 531.0 222.0 Td (app) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 541.8 222.0 Td (routes.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 214.8 Td (webhooks) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 434.9 214.8 Td (Added) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 452.7 214.8 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 459.0 214.8 Td (v0.5.36.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 480.2 214.8 Td (env_prefix) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 508.8 214.8 Td (\(defaults) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 533.5 214.8 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 207.6 Td (LG_WEBHOOK_\),) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 454.1 207.6 Td (headers) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 476.0 207.6 Td (\(templates) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 505.9 207.6 Td (like) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 516.8 207.6 Td (${{) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 527.6 207.6 Td (env.VAR) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 551.8 207.6 Td (}}\),) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 563.2 207.6 Td (url) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 200.4 Td (policy:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 424.5 200.4 Td (allowed_domains,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 473.3 200.4 Td (allowed_ports,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 513.3 200.4 Td (require_https,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 193.2 Td (disable_loopback,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 453.4 193.2 Td (max_url_length.) Tj ET
+0.973 0.918 0.859 rg 405.9 150.8 164.4 40.1 re f
+0.886 0.741 0.612 RG 0.6 w 405.9 150.8 164.4 40.1 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 182.4 Td (configurable_headers) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 467.5 182.4 Td (/) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 471.3 182.4 Td (logging_headers:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 516.2 182.4 Td (includes/excludes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 175.2 Td (arrays,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 430.5 175.2 Td (wildcards) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 457.7 175.2 Td (supported,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 486.4 175.2 Td (exclusions) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 515.5 175.2 Td (run) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 525.3 175.2 Td (before) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 168.0 Td (inclusions.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 440.3 168.0 Td (Custom) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 462.2 168.0 Td (CORS) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 479.6 168.0 Td (overrides) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 160.8 Td (CORS_ALLOW_ORIGINS.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 484.8 160.8 Td (allowed_json_modules:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 547.2 160.8 Td (true) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 153.6 Td (unsafely) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 434.4 153.6 Td (allows) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 453.5 153.6 Td (any) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 464.3 153.6 Td (module.) Tj ET
+0.949 0.953 0.965 rg 586.8 130.9 171.3 377.1 re f
+0.043 0.114 0.227 rg 586.8 497.8 171.3 10.2 re f
+0.969 0.722 0.267 rg 586.8 495.8 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 590.1 501.1 Td (EXAMPLES \227 SEARCH, TTL, DISABLING ROUTES) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 488.7 Td ("image_distro":) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 643.2 488.7 Td ("wolfi") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 668.8 488.7 Td (Wolfi) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 684.0 488.7 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 690.3 488.7 Td (recommended:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 730.1 488.7 Td (smaller) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 481.5 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 600.9 481.5 Td (more) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 615.8 481.5 Td (secure) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 634.7 481.5 Td (images.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 656.8 481.5 Td (Valid:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 673.3 481.5 Td (debian,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 693.4 481.5 Td (wolfi,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 710.2 481.5 Td (bookworm,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 474.3 Td (bullseye) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 613.2 474.3 Td (\(langgraph-cli>=0.2.11\).) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 467.1 Td ("fields":) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 622.6 467.1 Td (["$"]) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 641.4 467.1 Td (Omitted) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 664.0 467.1 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 670.8 467.1 Td (["$"]) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 685.7 467.1 Td (embeds) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 707.6 467.1 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 717.4 467.1 Td (entire) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 459.9 Td (document.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 618.8 459.9 Td (Missing) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 641.0 459.9 Td (fields) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 657.0 459.9 Td (are) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 666.8 459.9 Td (still) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 678.5 459.9 Td (stored,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 698.1 459.9 Td (without) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 719.7 459.9 Td (embeddings) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 452.6 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 599.0 452.6 Td (those) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 614.9 452.6 Td (fields.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 632.6 452.6 Td (Override) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 656.1 452.6 Td (per) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 665.9 452.6 Td (item) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 679.4 452.6 Td (at) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 686.2 452.6 Td (put) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 696.0 452.6 Td (time) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 709.5 452.6 Td (via) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 718.8 452.6 Td (index.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 445.4 Td (["metadata.title",) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 653.5 445.4 Td ("content.text"]) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 706.5 445.4 Td (Embed) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 726.3 445.4 Td (specific) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 438.2 Td (fields) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 606.2 438.2 Td (using) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 621.6 438.2 Td (JSON) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 639.1 438.2 Td (path) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 651.9 438.2 Td (notation) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 674.5 438.2 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 680.8 438.2 Td (index.fields.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 431.0 Td (openai:text-embedding-3-small) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 691.2 431.0 Td (:) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 696.2 431.0 Td (1536) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 711.6 431.0 Td (Dims:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 423.8 Td (openai:text-embedding-3-large) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 670.4 423.8 Td (3072;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 685.4 423.8 Td (text-embedding-ada-002) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 416.6 Td (1536;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 605.1 416.6 Td (cohere:embed-english-v3.0) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 675.9 416.6 Td (1024;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 409.4 Td (embed-english-light-v3.0) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 655.6 409.4 Td (384;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 667.6 409.4 Td (embed-multilingual-v3.0) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 731.7 409.4 Td (1024;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 402.2 Td (embed-multilingual-light-v3.0) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 667.8 402.2 Td (384.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 395.0 Td ("embed":) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 619.2 395.0 Td ("./embeddings.py:embed_texts") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 720.2 395.0 Td (Custom) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 387.8 Td (embedding) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 619.7 387.8 Td (function:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 644.0 387.8 Td (takes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 659.8 387.8 Td (list[str],) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 682.9 387.8 Td (returns) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 702.9 387.8 Td (list[list[float]]) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 380.6 Td (\(example) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 615.8 380.6 Td (dims) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 630.2 380.6 Td (768,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 642.2 380.6 Td (fields) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 658.3 380.6 Td (["text",) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 680.0 380.6 Td ("summary"]\).) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 373.4 Td ("default_ttl":) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 639.8 373.4 Td (10080) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 658.5 373.4 Td (Store) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 674.4 373.4 Td (TTL) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 687.9 373.4 Td (example:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 713.1 373.4 Td (7) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 717.6 373.4 Td (days,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 366.2 Td ("refresh_on_read":) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 641.2 366.2 Td (true,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 654.7 366.2 Td ("sweep_interval_minutes":) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 727.9 366.2 Td (60.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 358.9 Td ("strategy":) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 629.5 358.9 Td ("delete") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 658.5 358.9 Td (Checkpointer) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 694.2 358.9 Td (TTL) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 707.7 358.9 Td (example:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 351.7 Td ("default_ttl":) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 626.3 351.7 Td (43200) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 642.5 351.7 Td (\(30) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 652.0 351.7 Td (days\),) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 669.5 351.7 Td ("sweep_interval_minutes":) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 742.7 351.7 Td (10) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 750.1 351.7 Td (\227) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 344.5 Td (older) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 604.6 344.5 Td (checkpoints) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 637.2 344.5 Td (deleted,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 659.4 344.5 Td (checked) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 682.2 344.5 Td (every) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 698.1 344.5 Td (10) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 705.5 344.5 Td (minutes.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 337.3 Td (disable_meta) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 632.9 337.3 Td (Disables) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 656.9 337.3 Td (/) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 660.6 337.3 Td (\(root\),) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 678.4 337.3 Td (/info,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 693.5 337.3 Td (/metrics,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 718.9 337.3 Td (/docs,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 330.1 Td (/openapi.json) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 626.0 330.1 Td (system) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 647.0 330.1 Td (routes.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 322.9 Td (disable_assistants) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 653.5 322.9 Td (Disables) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 677.5 322.9 Td (all) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 685.4 322.9 Td (/assistants/*) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 721.3 322.9 Td (routes.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 315.7 Td (disable_runs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 632.9 315.7 Td (Disables) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 656.9 315.7 Td (all) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 664.8 315.7 Td (/runs/*) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 684.9 315.7 Td (routes.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 308.5 Td (disable_threads) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 643.2 308.5 Td (Disables) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 667.2 308.5 Td (all) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 675.1 308.5 Td (/threads/*) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 703.3 308.5 Td (routes.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 301.3 Td (disable_store) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 636.3 301.3 Td (/) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 641.4 301.3 Td (disable_ui) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 677.3 301.3 Td (Disable) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 698.3 301.3 Td (all) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 706.2 301.3 Td (/store/*) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 728.3 301.3 Td (routes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 746.3 301.3 Td (/) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 294.1 Td (all) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 598.1 294.1 Td (/ui/*) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 611.6 294.1 Td (routes.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 286.9 Td (disable_mcp) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 629.5 286.9 Td (Disables) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 653.5 286.9 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 663.3 286.9 Td (/mcp) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 678.2 286.9 Td (endpoint.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 279.7 Td (disable_a2a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 629.5 279.7 Td (Disables) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 653.5 279.7 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 663.3 279.7 Td (/a2a/*) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 681.1 279.7 Td (endpoint.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 272.4 Td (disable_webhooks) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 646.6 272.4 Td (Disables) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 670.6 272.4 Td (webhook) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 695.6 272.4 Td (delivery) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 717.7 272.4 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 725.4 272.4 Td (run) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 265.2 Td (completion) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 620.4 265.2 Td (\(not) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 632.3 265.2 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 637.0 265.2 Td (route) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 651.9 265.2 Td (toggle\).) Tj ET
+0.929 0.949 0.961 rg 590.1 169.9 164.4 93.1 re f
+0.969 0.722 0.267 rg 590.1 169.9 2.4 93.1 re f
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 596.1 255.0 Td ({) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 596.1 248.1 Td ("dependencies": ["."],) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 596.1 241.3 Td ("graphs": {) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 596.1 234.4 Td ("memory_agent": "./agent/graph.py:graph") Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 596.1 227.6 Td (},) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 596.1 220.7 Td ("store": {) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 596.1 213.9 Td ("index": {) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 596.1 207.0 Td ("embed": "openai:text-embedding-3-small",) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 596.1 200.2 Td ("dims": 1536,) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 596.1 193.4 Td ("fields": ["$"]) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 596.1 186.5 Td (}) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 596.1 179.7 Td (}) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 596.1 172.8 Td (}) Tj ET
+0.973 0.918 0.859 rg 590.1 139.8 164.4 32.9 re f
+0.886 0.741 0.612 RG 0.6 w 590.1 139.8 164.4 32.9 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 164.3 Td (Route) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 611.9 164.3 Td (flags) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 626.4 164.3 Td (live) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 637.3 164.3 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 643.6 164.3 Td (http) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 655.5 164.3 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 666.2 164.3 Td (minimize) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 692.1 164.3 Td (exposed) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 714.9 164.3 Td (surface) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 735.9 164.3 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 157.1 Td (production.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 625.4 157.1 Td (The) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 637.1 157.1 Td (/ok) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 646.9 157.1 Td (health) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 664.4 157.1 Td (check) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 681.1 157.1 Td (remains) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 703.8 157.1 Td (available) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 728.5 157.1 Td (even) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 149.9 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 608.7 149.9 Td (disable_meta,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 646.7 149.9 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 655.5 149.9 Td (Kubernetes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 686.5 149.9 Td (liveness/readiness) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 142.7 Td (probes.) Tj ET
+0.83 0.83 0.83 RG 0.7 w 34.0 32.0 m 758.0 32.0 l S
+BT /F2 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 34.0 20.0 Td (Boots On The Ground AI \267 Agent CLIs field card) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 223.7 20.0 Td (LangGraph) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 263.1 20.0 Td (CLI) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 281.1 20.0 Td (\227) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 287.5 20.0 Td (building) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 316.2 20.0 Td (and) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 330.5 20.0 Td (running) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 357.7 20.0 Td (the) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 370.8 20.0 Td (Agent) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 393.1 20.0 Td (Server) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 418.2 20.0 Td (locally;) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 445.0 20.0 Td (API) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 463.0 20.0 Td (endpoints) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 498.2 20.0 Td (for) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 510.1 20.0 Td (runs,) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 529.3 20.0 Td (threads,) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 559.2 20.0 Td (assistants,) Tj ET
+BT /F2 7.50 Tf 0.706 0.290 0.118 rg 0 Tc 671.4 20.0 Td (bootsagentai.com \267 1 / 2) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Contents 11 0 R /Resources << /Font << /F5 9 0 R /F4 8 0 R /F3 7 0 R /F2
+6 0 R /F1 5 0 R >> >> /MediaBox [ 0 0 792 612 ] /Parent 2 0 R /Type /Page
+>>
+endobj
+11 0 obj
+<< /Length 79607 >> 
+stream
+0.043 0.114 0.227 rg 0.0 572.0 792.0 40.0 re f
+0.13 0.22 0.40 RG 0.4 w 0.0 572.0 m 0.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 44.0 572.0 m 44.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 88.0 572.0 m 88.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 132.0 572.0 m 132.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 176.0 572.0 m 176.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 220.0 572.0 m 220.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 264.0 572.0 m 264.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 308.0 572.0 m 308.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 352.0 572.0 m 352.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 396.0 572.0 m 396.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 440.0 572.0 m 440.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 484.0 572.0 m 484.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 528.0 572.0 m 528.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 572.0 572.0 m 572.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 616.0 572.0 m 616.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 660.0 572.0 m 660.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 704.0 572.0 m 704.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 748.0 572.0 m 748.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 0.0 572.0 m 792.0 572.0 l S
+0.969 0.722 0.267 rg 0.0 569.0 792.0 3.0 re f
+BT /F2 8.50 Tf 0.969 0.722 0.267 rg 1.6 Tc 34.0 588.0 Td (FIELD CARD / AGENT SERVER) Tj ET
+BT /F2 15.00 Tf 1 1 1 rg 0 Tc 34.0 574.0 Td (LangGraph CLI \(continued\)) Tj ET
+0.949 0.953 0.965 rg 34.0 345.5 171.3 210.5 re f
+0.043 0.114 0.227 rg 34.0 545.8 171.3 10.2 re f
+0.969 0.722 0.267 rg 34.0 543.8 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 37.4 549.1 Td (LANGGRAPH DEV [OPTIONS]) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 536.7 Td (pip) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 49.3 536.7 Td (install) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 74.9 536.7 Td (-U) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 83.4 536.7 Td ("langgraph-cli[inmem]") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 160.5 536.7 Td (Required:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 186.6 536.7 Td (this) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 529.5 Td (command) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 64.4 529.5 Td (needs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 81.2 529.5 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 91.0 529.5 Td (\223inmem\224) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 116.6 529.5 Td (extra) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 131.6 529.5 Td (installed.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 522.3 Td (-c,) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 49.3 522.3 Td (--config) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 78.4 522.3 Td (FILE) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 93.7 522.3 Td (Default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 114.2 522.3 Td (langgraph.json.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 154.8 522.3 Td (Config) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 173.2 522.3 Td (declaring) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 515.1 Td (dependencies,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 75.6 515.1 Td (graphs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 94.5 515.1 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 105.2 515.1 Td (environment) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 139.0 515.1 Td (variables.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 507.9 Td (--host) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 59.6 507.9 Td (TEXT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 74.9 507.9 Td (Default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 95.4 507.9 Td (127.0.0.1.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 121.1 507.9 Td (Host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 134.8 507.9 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 141.6 507.9 Td (bind) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 153.9 507.9 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 163.7 507.9 Td (server) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 181.7 507.9 Td (to.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 500.6 Td (--port) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 59.6 500.6 Td (INTEGER) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 85.2 500.6 Td (Default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 105.7 500.6 Td (2024.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 120.6 500.6 Td (Port) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 133.5 500.6 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 140.2 500.6 Td (bind) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 152.6 500.6 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 162.4 500.6 Td (server) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 180.3 500.6 Td (to.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 493.4 Td (--no-reload) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 76.7 493.4 Td (Disable) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 97.7 493.4 Td (auto-reload.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 486.2 Td (--n-jobs-per-worker) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 104.1 486.2 Td (INTEGER) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 129.8 486.2 Td (Number) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 151.7 486.2 Td (of) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 158.4 486.2 Td (jobs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 170.8 486.2 Td (per) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 180.6 486.2 Td (worker.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 479.0 Td (Default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 57.9 479.0 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 64.2 479.0 Td (10.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 471.8 Td (--debug-port) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 80.2 471.8 Td (INTEGER) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 105.8 471.8 Td (Port) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 118.6 471.8 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 127.5 471.8 Td (debugger) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 152.4 471.8 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 159.1 471.8 Td (listen) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 175.2 471.8 Td (on.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 464.6 Td (--wait-for-client) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 97.3 464.6 Td (Default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 117.8 464.6 Td (False.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 135.7 464.6 Td (Wait) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 149.3 464.6 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 158.1 464.6 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 162.8 464.6 Td (debugger) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 457.4 Td (client) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 53.5 457.4 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 60.2 457.4 Td (connect) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 82.1 457.4 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 88.9 457.4 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 98.7 457.4 Td (debug) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 115.5 457.4 Td (port) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 127.4 457.4 Td (before) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 145.3 457.4 Td (starting.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 450.2 Td (--no-browser) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 80.2 450.2 Td (Skip) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 93.4 450.2 Td (automatically) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 130.5 450.2 Td (opening) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 151.9 450.2 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 161.7 450.2 Td (browser) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 184.8 450.2 Td (when) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 443.0 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 47.2 443.0 Td (server) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 65.1 443.0 Td (starts.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 435.8 Td (--studio-url) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 80.2 435.8 Td (TEXT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 95.5 435.8 Td (Studio) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 113.9 435.8 Td (instance) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 137.4 435.8 Td (URL.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 152.6 435.8 Td (Defaults) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 176.1 435.8 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 428.6 Td (https://smith.langchain.com.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 421.4 Td (--allow-blocking) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 93.9 421.4 Td (Default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 114.4 421.4 Td (False.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 132.3 421.4 Td (Do) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 140.9 421.4 Td (not) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 150.7 421.4 Td (raise) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 165.2 421.4 Td (errors) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 182.2 421.4 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 414.2 Td (synchronous) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 71.4 414.2 Td (I/O) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 83.1 414.2 Td (blocking) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 106.1 414.2 Td (operations) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 134.8 414.2 Td (\(added) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 153.7 414.2 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 160.0 414.2 Td (0.2.6\).) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 406.9 Td (--tunnel) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 66.4 406.9 Td (Default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 87.0 406.9 Td (False.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 104.9 406.9 Td (Expose) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 125.6 406.9 Td (via) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 135.0 406.9 Td (public) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 152.0 406.9 Td (tunnel) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 169.5 406.9 Td (\(Cloudflare\)) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 399.7 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 46.3 399.7 Td (remote) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 66.3 399.7 Td (frontend) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 89.4 399.7 Td (access;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 110.8 399.7 Td (avoids) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 129.2 399.7 Td (Safari) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 146.7 399.7 Td (/) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 150.4 399.7 Td (localhost-blocking) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 392.5 Td (networks.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 385.3 Td (--help) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 59.6 385.3 Td (Display) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 80.6 385.3 Td (command) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 107.6 385.3 Td (documentation.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 149.1 385.3 Td (JS:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 160.3 385.3 Td (npx) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 378.1 Td (@langchain/langgraph-cli) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 102.0 378.1 Td (dev) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 112.7 378.1 Td ([OPTIONS],) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 147.9 378.1 Td (same) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 163.7 378.1 Td (options.) Tj ET
+0.973 0.918 0.859 rg 37.4 350.1 164.4 25.7 re f
+0.886 0.741 0.612 RG 0.6 w 37.4 350.1 164.4 25.7 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 367.4 Td (Hot) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 53.1 367.4 Td (reloading) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 78.3 367.4 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 89.0 367.4 Td (debugging,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 118.1 367.4 Td (no) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 125.8 367.4 Td (Docker,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 147.3 367.4 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 360.2 Td (development/testing;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 98.8 360.2 Td (state) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 113.7 360.2 Td (persisted) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 139.3 360.2 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 146.1 360.2 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 150.8 360.2 Td (local) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 164.8 360.2 Td (directory.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 353.0 Td (Currently) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 68.0 353.0 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 77.8 353.0 Td (CLI) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 91.3 353.0 Td (only) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 103.7 353.0 Td (supports) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 127.7 353.0 Td (Python) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 147.5 353.0 Td (3.11) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 159.5 353.0 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 166.3 353.0 Td (later.) Tj ET
+0.949 0.953 0.965 rg 34.0 171.2 171.3 167.3 re f
+0.043 0.114 0.227 rg 34.0 328.3 171.3 10.2 re f
+0.969 0.722 0.267 rg 34.0 326.3 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 37.4 331.5 Td (LANGGRAPH BUILD [OPTIONS]) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 319.2 Td (--platform) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 73.3 319.2 Td (TEXT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 88.6 319.2 Td (Target) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 107.5 319.2 Td (platform\(s\).) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 140.1 319.2 Td (Example:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 166.2 319.2 Td (langgraph) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 312.0 Td (build) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 51.4 312.0 Td (--platform) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 79.3 312.0 Td (linux/amd64,linux/arm64.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 304.7 Td (-t,) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 49.3 304.7 Td (--tag) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 68.1 304.7 Td (TEXT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 83.4 304.7 Td (Required.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 109.5 304.7 Td (Tag) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 121.2 304.7 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 130.0 304.7 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 139.8 304.7 Td (Docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 159.6 304.7 Td (image.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 297.5 Td (Example:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 63.5 297.5 Td (langgraph) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 90.1 297.5 Td (build) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 104.1 297.5 Td (-t) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 109.9 297.5 Td (my-image.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 290.3 Td (--pull) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 59.6 290.3 Td (/) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 64.7 290.3 Td (--no-pull) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 97.1 290.3 Td (Default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 117.6 290.3 Td (--pull:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 134.4 290.3 Td (build) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 148.4 290.3 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 161.9 290.3 Td (latest) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 178.5 290.3 Td (remote) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 283.1 Td (image.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 56.5 283.1 Td (--no-pull) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 79.8 283.1 Td (uses) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 93.6 283.1 Td (locally) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 112.2 283.1 Td (built) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 125.3 283.1 Td (images) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 145.8 283.1 Td (\(JS:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 159.1 283.1 Td (--no-pull) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 275.9 Td (defaults) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 60.0 275.9 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 66.8 275.9 Td (false\).) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 268.7 Td (-c,) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 49.3 268.7 Td (--config) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 78.4 268.7 Td (FILE) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 93.7 268.7 Td (Default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 114.2 268.7 Td (langgraph.json.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 154.8 268.7 Td (Config) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 173.2 268.7 Td (declaring) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 261.5 Td (dependencies,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 75.6 261.5 Td (graphs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 94.5 261.5 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 105.2 261.5 Td (environment) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 139.0 261.5 Td (variables.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 254.3 Td (--build-command) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 90.4 254.3 Td (TEXT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 105.8 254.3 Td (Runs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 120.5 254.3 Td (from) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 134.4 254.3 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 144.2 254.3 Td (directory) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 168.9 254.3 Td (where) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 247.1 Td (langgraph.json) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 76.3 247.1 Td (lives.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 91.9 247.1 Td (Example:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 118.0 247.1 Td (langgraph) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 144.6 247.1 Td (build) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 239.9 Td (--build-command) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 83.1 239.9 Td ("yarn) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 98.9 239.9 Td (run) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 108.7 239.9 Td (turbo) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 123.6 239.9 Td (build".) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 232.7 Td (--install-command) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 97.3 232.7 Td (TEXT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 112.6 232.7 Td (Runs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 127.3 232.7 Td (from) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 141.3 232.7 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 151.1 232.7 Td (directory) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 175.8 232.7 Td (where) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 225.5 Td (you) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 48.1 225.5 Td (call) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 59.1 225.5 Td (langgraph) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 85.6 225.5 Td (build.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 101.3 225.5 Td (Example:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 127.4 225.5 Td (langgraph) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 153.9 225.5 Td (build) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 218.2 Td (--install-command) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 86.8 218.2 Td ("yarn) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 102.7 218.2 Td (install".) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 211.0 Td (--help) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 59.6 211.0 Td (Display) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 80.6 211.0 Td (command) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 107.6 211.0 Td (documentation.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 203.8 Td (npx) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 49.3 203.8 Td (@langchain/langgraph-cli) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 133.2 203.8 Td (build) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 152.0 203.8 Td ([OPTIONS]) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 184.4 203.8 Td (JS) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 196.6 Td (usage.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 55.8 196.6 Td (Builds) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 73.8 196.6 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 83.5 196.6 Td (LangSmith) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 114.1 196.6 Td (API) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 127.6 196.6 Td (server) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 145.5 196.6 Td (Docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 165.3 196.6 Td (image.) Tj ET
+0.973 0.918 0.859 rg 37.4 175.8 164.4 18.5 re f
+0.886 0.741 0.612 RG 0.6 w 37.4 175.8 164.4 18.5 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 185.9 Td (*) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 47.1 185.9 Td (--build-command) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 92.7 185.9 Td (/) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 96.5 185.9 Td (--install-command) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 145.9 185.9 Td (only) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 158.2 185.9 Td (supported) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 185.3 185.9 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 178.7 Td (JS) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 52.0 178.7 Td (deployments;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 88.3 178.7 Td (no) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 96.0 178.7 Td (impact) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 115.6 178.7 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 123.3 178.7 Td (Python) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 143.1 178.7 Td (deployments.) Tj ET
+0.949 0.953 0.965 rg 218.3 156.6 171.3 399.4 re f
+0.043 0.114 0.227 rg 218.3 545.8 171.3 10.2 re f
+0.969 0.722 0.267 rg 218.3 543.8 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 221.7 549.1 Td (LANGGRAPH DEPLOY) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 536.7 Td (--api-key) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 254.1 536.7 Td (TEXT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 269.5 536.7 Td (LangSmith) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 300.0 536.7 Td (Deployments) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 335.7 536.7 Td (key,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 348.0 536.7 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 529.5 Td (LANGGRAPH_HOST_API_KEY,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 309.3 529.5 Td (LANGSMITH_API_KEY,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 379.2 529.5 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 522.3 Td (LANGCHAIN_API_KEY) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 288.8 522.3 Td (env) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 299.5 522.3 Td (var) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 309.3 522.3 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 316.0 522.3 Td (.env) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 328.4 522.3 Td (file.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 515.1 Td (--name) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 243.8 515.1 Td (TEXT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 259.2 515.1 Td (Default:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 281.3 515.1 Td (current) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 301.4 515.1 Td (directory) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 326.1 515.1 Td (name.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 343.5 515.1 Td (Or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 507.9 Td (LANGSMITH_DEPLOYMENT_NAME) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 324.0 507.9 Td (env) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 334.7 507.9 Td (var) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 344.5 507.9 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 351.2 507.9 Td (.env) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 363.6 507.9 Td (file.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 500.6 Td (--deployment-id) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 274.7 500.6 Td (TEXT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 290.0 500.6 Td (Existing) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 313.1 500.6 Td (deployment) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 344.8 500.6 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 351.6 500.6 Td (update.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 372.1 500.6 Td (If) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 493.4 Td (omitted,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 245.0 493.4 Td (--name) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 265.0 493.4 Td (finds) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 279.4 493.4 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 286.2 493.4 Td (creates) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 307.2 493.4 Td (it.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 314.2 493.4 Td (Deployments) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 349.8 493.4 Td (made) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 365.7 493.4 Td (via) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 486.2 Td (UI/GitHub) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 251.0 486.2 Td (can) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 261.7 486.2 Td (also) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 274.1 486.2 Td (be) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 281.8 486.2 Td (updated.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 479.0 Td (--deployment-type) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 281.5 479.0 Td (TEXT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 296.9 479.0 Td (Default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 317.4 479.0 Td (serverless.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 347.7 479.0 Td (New) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 471.8 Td (usage-based) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 255.7 471.8 Td (pricing:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 276.4 471.8 Td (serverless) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 305.1 471.8 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 311.8 471.8 Td (dedicated;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 340.0 471.8 Td (previous) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 363.6 471.8 Td (pricing:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 464.6 Td (dev) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 232.4 464.6 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 239.1 464.6 Td (prod.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 457.4 Td (--remote) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 250.7 457.4 Td (/) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 255.8 457.4 Td (--no-remote) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 295.1 457.4 Td (Force) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 311.9 457.4 Td (remote) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 331.9 457.4 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 338.7 457.4 Td (local) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 352.7 457.4 Td (build.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 368.3 457.4 Td (By) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 450.2 Td (default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 241.2 450.2 Td (builds) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 258.2 450.2 Td (remotely) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 282.9 450.2 Td (if) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 288.3 450.2 Td (Docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 308.1 450.2 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 314.4 450.2 Td (not) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 324.2 450.2 Td (available) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 348.9 450.2 Td (locally.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 443.0 Td (--push-to) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 254.1 443.0 Td (TEXT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 269.5 443.0 Td (Push) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 284.1 443.0 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 290.9 443.0 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 295.6 443.0 Td (registry) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 317.2 443.0 Td (you) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 328.0 443.0 Td (manage) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 349.9 443.0 Td (\(e.g.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 435.8 Td (123456789.dkr.ecr.us-east-1.amazonaws.com/agents/my-agent) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 428.6 Td (\),) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 227.0 428.6 Td (then) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 239.8 428.6 Td (deploy.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 259.9 428.6 Td (Required) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 284.3 428.6 Td (self-hosted/listener;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 338.4 428.6 Td (existing) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 360.5 428.6 Td (Docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 421.4 Td (credentials;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 253.6 421.4 Td (tag) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 263.4 421.4 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 269.7 421.4 Td (value) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 285.0 421.4 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 291.8 421.4 Td (-t.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 414.2 Td (--image) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 247.3 414.2 Td (TEXT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 262.6 414.2 Td (Existing) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 285.7 414.2 Td (local) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 299.7 414.2 Td (image) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 317.1 414.2 Td (\(e.g.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 330.2 414.2 Td (my-agent:dev\)) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 406.9 Td (instead) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 242.2 406.9 Td (of) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 248.9 406.9 Td (building;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 272.2 406.9 Td (must) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 287.1 406.9 Td (target) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 304.1 406.9 Td (linux/amd64.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 338.9 406.9 Td (With) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 352.4 406.9 Td (--push-to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 377.6 406.9 Td (it) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 399.7 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 227.9 399.7 Td (retagged) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 251.9 399.7 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 262.7 399.7 Td (pushed.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 392.5 Td (-t,) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 233.6 392.5 Td (--tag) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 252.3 392.5 Td (TEXT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 267.7 392.5 Td (Default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 288.2 392.5 Td (latest.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 306.4 392.5 Td (Tag) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 318.0 392.5 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 326.9 392.5 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 336.7 392.5 Td (pushed) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 356.5 392.5 Td (image.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 385.3 Td (Also) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 234.9 385.3 Td (accepts) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 256.8 385.3 Td (all) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 264.8 385.3 Td (build) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 278.7 385.3 Td (flags:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 294.8 385.3 Td (--platform,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 324.4 385.3 Td (-t,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 331.9 385.3 Td (--pull,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 348.7 385.3 Td (--no-pull,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 373.6 385.3 Td (-c.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 378.1 Td (--listener-id) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 267.8 378.1 Td (TEXT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 283.2 378.1 Td (Listener) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 306.7 378.1 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 315.6 378.1 Td (your-cluster) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 348.4 378.1 Td (workspaces;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 370.9 Td (only) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 234.0 370.9 Td (when) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 249.8 370.9 Td (creating) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 272.5 370.9 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 286.0 370.9 Td (--push-to.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 312.8 370.9 Td (On) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 321.4 370.9 Td (Cloud) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 337.7 370.9 Td (defaults) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 360.3 370.9 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 367.1 370.9 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 363.7 Td (workspace\222s) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 257.8 363.7 Td (only) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 270.1 363.7 Td (listener.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 356.5 Td (--k8s-namespace) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 274.7 356.5 Td (TEXT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 290.0 356.5 Td (Namespace) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 322.0 356.5 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 331.7 356.5 Td (listener) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 353.0 356.5 Td (deploys) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 374.4 356.5 Td (into;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 349.3 Td (only) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 234.0 349.3 Td (when) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 249.8 349.3 Td (creating) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 272.5 349.3 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 286.0 349.3 Td (--push-to.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 312.8 349.3 Td (Defaults) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 336.3 349.3 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 343.1 349.3 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 352.9 349.3 Td (listener\222s) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 342.1 Td (only) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 234.0 342.1 Td (namespace.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 334.9 Td (--no-wait) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 254.1 334.9 Td (Default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 274.6 334.9 Td (False.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 292.6 334.9 Td (Skip) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 305.9 334.9 Td (waiting) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 327.1 334.9 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 335.9 334.9 Td (deployment) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 367.6 334.9 Td (status) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 327.7 Td (after) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 235.6 327.7 Td (pushing.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 320.4 Td (--verbose) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 254.1 320.4 Td (Default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 274.6 320.4 Td (False.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 292.6 320.4 Td (Detailed) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 315.7 320.4 Td (output) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 333.6 320.4 Td (including) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 358.3 320.4 Td (Docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 313.2 Td (build) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 235.6 313.2 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 246.4 313.2 Td (push) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 260.1 313.2 Td (logs.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 306.0 Td (--help) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 243.8 306.0 Td (Display) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 264.8 306.0 Td (command) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 291.9 306.0 Td (documentation.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 333.3 306.0 Td (Usage:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 352.7 306.0 Td (langgraph) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 298.8 Td (deploy) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 240.1 298.8 Td ([OPTIONS]) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 273.6 298.8 Td ([DOCKER_BUILD_ARGS].) Tj ET
+0.929 0.949 0.961 rg 221.7 217.1 164.4 79.4 re f
+0.969 0.722 0.267 rg 221.7 217.1 2.4 79.4 re f
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 227.7 288.6 Td (# Deploy with API key from .env file) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 227.7 281.7 Td (langgraph deploy) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 227.7 274.9 Td (# Deploy with inline API key) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 227.7 268.0 Td (LANGSMITH_API_KEY=lsv2_... langgraph deploy) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 227.7 261.2 Td (# Update an existing deployment) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 227.7 254.3 Td (langgraph deploy --deployment-id abc123) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 227.7 247.5 Td (# Deploy with inline deployment name) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 227.7 240.6 Td (LANGSMITH_DEPLOYMENT_NAME=my-agent langgraph deploy) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 227.7 233.8 Td (# Deploy to EU region) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 227.7 226.9 Td (LANGGRAPH_HOST_URL=https://eu.api.host.langchain.c) Tj ET
+BT /F4 5.26 Tf 0.067 0.067 0.067 rg 0 Tc 227.7 220.1 Td (om langgraph deploy) Tj ET
+0.973 0.918 0.859 rg 221.7 165.5 164.4 54.5 re f
+0.886 0.741 0.612 RG 0.6 w 221.7 165.5 164.4 54.5 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 211.6 Td (Beta,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 242.0 211.6 Td (under) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 257.9 211.6 Td (active) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 275.4 211.6 Td (development.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 311.7 211.6 Td (Needs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 329.4 211.6 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 334.1 211.6 Td (LangSmith) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 364.6 211.6 Td (API) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 204.4 Td (key) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 237.4 204.4 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 250.9 204.4 Td (Deployments) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 286.5 204.4 Td (access;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 308.0 204.4 Td (Docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 327.8 204.4 Td (daemon) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 349.7 204.4 Td (only) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 362.1 204.4 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 370.9 204.4 Td (local) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 197.2 Td (builds.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 245.3 197.2 Td (--push-to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 270.5 197.2 Td (cannot) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 289.3 197.2 Td (combine) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 312.9 197.2 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 326.4 197.2 Td (--remote.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 190.0 Td (Listener/namespace) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 281.6 190.0 Td (are) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 291.4 190.0 Td (fixed) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 305.9 190.0 Td (at) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 312.6 190.0 Td (creation) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 335.3 190.0 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 346.0 190.0 Td (refused) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 366.9 190.0 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 182.8 Td (existing) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 248.8 182.8 Td (deployments.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 285.1 182.8 Td (--push-to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 310.3 182.8 Td (uses) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 324.1 182.8 Td (external_docker;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 368.6 182.8 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 175.5 Td (deployment) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 258.3 175.5 Td (without) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 280.0 175.5 Td (it) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 285.4 175.5 Td (cannot) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 304.3 175.5 Td (switch) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 323.8 175.5 Td (\227) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 328.5 175.5 Td (use) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 339.2 175.5 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 343.9 175.5 Td (new) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 356.7 175.5 Td (--name.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 168.3 Td (Previous-pricing) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 270.7 168.3 Td (orgs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 283.5 168.3 Td (until) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 296.6 168.3 Td (October) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 318.5 168.3 Td (1,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 324.6 168.3 Td (2026) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 337.9 168.3 Td (use) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 348.7 168.3 Td (dev/prod.) Tj ET
+0.949 0.953 0.965 rg 402.5 280.6 171.3 275.4 re f
+0.043 0.114 0.227 rg 402.5 545.8 171.3 10.2 re f
+0.969 0.722 0.267 rg 402.5 543.8 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 405.9 549.1 Td (DEPLOY LIST / REVISIONS / DELETE / LOGS) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 536.7 Td (langgraph) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 438.4 536.7 Td (deploy) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 460.6 536.7 Td (list) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 475.9 536.7 Td ([OPTIONS]) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 508.4 536.7 Td (List) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 520.7 536.7 Td (LangSmith) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 529.5 Td (Deployments.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 522.3 Td (--name-contains) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 458.9 522.3 Td (TEXT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 474.3 522.3 Td (Only) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 487.6 522.3 Td (show) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 503.4 522.3 Td (deployments) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 538.1 522.3 Td (whose) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 515.1 Td (names) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 424.8 515.1 Td (contain) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 445.3 515.1 Td (this) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 456.7 515.1 Td (value.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 507.9 Td (langgraph) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 438.4 507.9 Td (deploy) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 460.6 507.9 Td (revisions) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 493.0 507.9 Td (list) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 508.4 507.9 Td ([OPTIONS]) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 500.6 Td (DEPLOYMENT_ID) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 452.1 500.6 Td ([Beta]) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 470.0 500.6 Td (List) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 482.4 500.6 Td (revisions) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 507.6 500.6 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 516.4 500.6 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 521.1 500.6 Td (deployment.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 554.4 500.6 Td (Use) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 493.4 Td (deploy) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 424.3 493.4 Td (list) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 434.3 493.4 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 441.1 493.4 Td (list) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 451.1 493.4 Td (deployment) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 482.8 493.4 Td (IDs.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 486.2 Td (--limit) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 431.5 486.2 Td (INTEGER) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 457.1 486.2 Td (Revisions:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 485.8 486.2 Td (default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 505.4 486.2 Td (10,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 514.5 486.2 Td (maximum) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 542.2 486.2 Td (number) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 563.2 486.2 Td (of) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 479.0 Td (revisions) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 431.1 479.0 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 437.8 479.0 Td (return.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 471.8 Td (langgraph) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 438.4 471.8 Td (deploy) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 460.6 471.8 Td (delete) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 482.8 471.8 Td ([OPTIONS]) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 515.2 471.8 Td (DEPLOYMENT_ID) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 464.6 Td (Delete) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 424.3 464.6 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 429.0 464.6 Td (LangSmith) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 459.5 464.6 Td (Deployment.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 493.8 464.6 Td (Use) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 505.4 464.6 Td (deploy) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 523.8 464.6 Td (list) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 533.8 464.6 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 540.6 464.6 Td (find) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 552.0 464.6 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 457.4 Td (ID.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 450.2 Td (--force) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 431.5 450.2 Td (Delete) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 449.9 450.2 Td (without) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 471.6 450.2 Td (prompting) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 499.3 450.2 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 508.2 450.2 Td (confirmation.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 443.0 Td (langgraph) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 438.4 443.0 Td (deploy) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 460.6 443.0 Td (logs) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 475.9 443.0 Td ([OPTIONS]) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 508.4 443.0 Td (Fetch) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 525.2 443.0 Td (deployment) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 556.9 443.0 Td (logs:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 435.8 Td (deploy) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 424.3 435.8 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 429.0 435.8 Td (agent) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 444.8 435.8 Td (runtime) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 466.5 435.8 Td (logs,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 480.5 435.8 Td (build) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 494.5 435.8 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 499.1 435.8 Td (remote) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 519.2 435.8 Td (build) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 533.1 435.8 Td (logs.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 428.6 Td (-f,) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 417.8 428.6 Td (--follow) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 446.9 428.6 Td (Default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 467.4 428.6 Td (False.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 485.3 428.6 Td (Continuously) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 520.5 428.6 Td (poll) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 531.5 428.6 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 540.3 428.6 Td (new) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 553.1 428.6 Td (logs.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 421.4 Td (--start-time) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 448.7 421.4 Td (TEXT) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 464.0 421.4 Td (/) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 469.1 421.4 Td (--end-time) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 505.0 421.4 Td (TEXT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 520.3 421.4 Td (ISO8601) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 545.5 421.4 Td (start/end) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 414.2 Td (time.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 421.0 414.2 Td (Example:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 447.1 414.2 Td (2026-03-08T00:00:00Z.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 406.9 Td (-q,) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 417.8 406.9 Td (--query) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 443.4 406.9 Td (TEXT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 458.8 406.9 Td (Search) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 478.6 406.9 Td (string) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 495.1 406.9 Td (filter.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 399.7 Td (--limit) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 431.5 399.7 Td (INTEGER) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 457.1 399.7 Td (Logs:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 473.5 399.7 Td (default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 493.0 399.7 Td (100,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 505.0 399.7 Td (max) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 517.9 399.7 Td (log) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 527.2 399.7 Td (entries) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 546.8 399.7 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 553.5 399.7 Td (fetch.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 392.5 Td (--level) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 431.5 392.5 Td ([DEBUG|INFO|WARNING|ERROR|CRITICAL]) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 553.1 392.5 Td (Filter) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 385.3 Td (by) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 413.6 385.3 Td (log) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 422.9 385.3 Td (level.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 378.1 Td (--revision-id) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 452.1 378.1 Td (TEXT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 467.4 378.1 Td (Specific) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 490.5 378.1 Td (revision) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 512.6 378.1 Td (ID.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 523.8 378.1 Td (For) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 534.5 378.1 Td (build) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 548.5 378.1 Td (logs,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 370.9 Td (defaults) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 428.5 370.9 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 435.3 370.9 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 445.1 370.9 Td (latest) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 461.6 370.9 Td (revision.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 363.7 Td (--type) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 428.1 363.7 Td ([deploy|build]) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 477.7 363.7 Td (Default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 498.2 363.7 Td (deploy.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 518.3 363.7 Td (deploy) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 536.7 363.7 Td (shows) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 555.5 363.7 Td (agent) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 356.5 Td (server) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 423.8 356.5 Td (runtime) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 445.5 356.5 Td (logs;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 459.5 356.5 Td (build) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 473.5 356.5 Td (shows) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 492.4 356.5 Td (remote) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 512.4 356.5 Td (build) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 526.4 356.5 Td (logs.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 349.3 Td (--deployment-id) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 458.9 349.3 Td (TEXT) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 474.3 349.3 Td (/) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 479.3 349.3 Td (--name) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 501.5 349.3 Td (TEXT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 516.9 349.3 Td (If) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 524.6 349.3 Td (--deployment-id) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 342.1 Td (omitted,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 429.2 342.1 Td (--name) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 449.2 342.1 Td (finds) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 463.7 342.1 Td (it;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 470.7 342.1 Td (name) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 486.5 342.1 Td (defaults) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 509.1 342.1 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 515.9 342.1 Td (current) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 535.9 342.1 Td (directory) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 334.9 Td (name) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 421.7 334.9 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 428.5 334.9 Td (LANGSMITH_DEPLOYMENT_NAME.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 327.7 Td (--api-key) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 438.4 327.7 Td (TEXT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 453.7 327.7 Td (Or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 461.4 327.7 Td (LANGGRAPH_HOST_API_KEY,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 320.4 Td (LANGSMITH_API_KEY,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 475.8 320.4 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 482.6 320.4 Td (LANGCHAIN_API_KEY) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 549.7 320.4 Td (env) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 560.4 320.4 Td (var) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 313.2 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 412.7 313.2 Td (.env) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 425.0 313.2 Td (file.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 436.7 313.2 Td (--help) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 453.2 313.2 Td (shows) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 472.1 313.2 Td (help) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 484.4 313.2 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 492.1 313.2 Td (each) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 505.9 313.2 Td (subcommand.) Tj ET
+0.973 0.918 0.859 rg 405.9 285.3 164.4 25.7 re f
+0.886 0.741 0.612 RG 0.6 w 405.9 285.3 164.4 25.7 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 302.5 Td (deploy) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 429.3 302.5 Td (revisions) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 454.5 302.5 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 460.8 302.5 Td ([Beta]:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 480.3 302.5 Td (langgraph) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 506.9 302.5 Td (deploy) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 525.3 302.5 Td (revisions) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 295.3 Td ([OPTIONS]) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 444.5 295.3 Td (COMMAND) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 476.2 295.3 Td ([ARGS]...) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 502.7 295.3 Td (manages) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 527.7 295.3 Td (deployment) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 288.1 Td (revisions.) Tj ET
+0.949 0.953 0.965 rg 586.8 323.8 171.3 232.2 re f
+0.043 0.114 0.227 rg 586.8 545.8 171.3 10.2 re f
+0.969 0.722 0.267 rg 586.8 543.8 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 590.1 549.1 Td (LANGGRAPH UP [OPTIONS]) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 536.7 Td (--wait) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 612.3 536.7 Td (Wait) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 625.9 536.7 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 634.7 536.7 Td (services) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 658.3 536.7 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 665.0 536.7 Td (start) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 679.0 536.7 Td (before) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 696.9 536.7 Td (returning.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 723.3 536.7 Td (Implies) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 529.5 Td (--detach.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 522.3 Td (--base-image) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 632.9 522.3 Td (TEXT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 648.2 522.3 Td (Default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 668.8 522.3 Td (langchain/langgraph-api.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 733.3 522.3 Td (Pin) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 743.6 522.3 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 515.1 Td (specific) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 612.3 515.1 Td (versions) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 635.8 515.1 Td (using) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 651.2 515.1 Td (version) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 671.7 515.1 Td (tags.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 507.9 Td (--image) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 615.8 507.9 Td (TEXT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 631.1 507.9 Td (Docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 650.9 507.9 Td (image) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 668.4 507.9 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 677.3 507.9 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 687.0 507.9 Td (langgraph-api) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 723.4 507.9 Td (service;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 745.5 507.9 Td (if) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 500.6 Td (specified,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 617.0 500.6 Td (skips) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 632.3 500.6 Td (building) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 654.0 500.6 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 664.7 500.6 Td (uses) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 678.5 500.6 Td (it) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 683.8 500.6 Td (directly.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 493.4 Td (--postgres-uri) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 639.8 493.4 Td (TEXT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 655.1 493.4 Td (Local) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 671.4 493.4 Td (database) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 696.4 493.4 Td (Postgres) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 721.3 493.4 Td (URI) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 734.8 493.4 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 741.6 493.4 Td (use) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 486.2 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 599.0 486.2 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 608.8 486.2 Td (database.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 479.0 Td (--watch) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 615.8 479.0 Td (Restart) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 636.7 479.0 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 644.4 479.0 Td (file) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 654.5 479.0 Td (changes.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 471.8 Td (--debugger-base-url) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 656.9 471.8 Td (TEXT) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 672.2 471.8 Td (/) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 677.3 471.8 Td (--debugger-port) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 730.3 471.8 Td (INTEGER) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 464.6 Td (Base) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 604.8 464.6 Td (URL) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 618.3 464.6 Td (default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 637.9 464.6 Td (http://127.0.0.1:[PORT].) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 701.3 464.6 Td (Port:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 715.8 464.6 Td (pull) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 726.7 464.6 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 457.4 Td (debugger) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 615.1 457.4 Td (image) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 632.6 457.4 Td (locally) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 651.2 457.4 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 661.9 457.4 Td (serve) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 677.8 457.4 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 687.6 457.4 Td (UI) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 697.1 457.4 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 704.8 457.4 Td (it.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 450.2 Td (--verbose) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 622.6 450.2 Td (Show) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 639.4 450.2 Td (more) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 654.3 450.2 Td (output) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 672.3 450.2 Td (from) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 686.2 450.2 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 696.0 450.2 Td (server) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 714.0 450.2 Td (logs.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 443.0 Td (-c,) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 602.1 443.0 Td (--config) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 631.1 443.0 Td (FILE) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 646.5 443.0 Td (Default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 667.0 443.0 Td (langgraph.json.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 707.5 443.0 Td (Config) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 725.9 443.0 Td (declaring) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 435.8 Td (dependencies,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 628.4 435.8 Td (graphs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 647.2 435.8 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 658.0 435.8 Td (environment) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 691.8 435.8 Td (variables.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 428.6 Td (-d,) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 602.1 428.6 Td (--docker-compose) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 658.5 428.6 Td (FILE) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 673.9 428.6 Td (Path) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 687.6 428.6 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 694.4 428.6 Td (docker-compose.yml) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 421.4 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 603.7 421.4 Td (additional) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 630.5 421.4 Td (services) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 654.0 421.4 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 660.8 421.4 Td (launch.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 414.2 Td (-p,) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 602.1 414.2 Td (--port) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 624.3 414.2 Td (INTEGER) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 649.9 414.2 Td (Default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 670.4 414.2 Td (8123.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 685.3 414.2 Td (Port) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 698.1 414.2 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 704.9 414.2 Td (expose.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 726.3 414.2 Td (Example:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 406.9 Td (langgraph) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 616.7 406.9 Td (up) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 624.4 406.9 Td (--port) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 640.5 406.9 Td (8000.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 399.7 Td (--pull) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 612.3 399.7 Td (/) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 617.4 399.7 Td (--no-pull) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 649.9 399.7 Td (Default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 670.4 399.7 Td (pull:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 683.0 399.7 Td (pull) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 693.9 399.7 Td (latest) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 710.5 399.7 Td (images.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 732.6 399.7 Td (--no-pull) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 392.5 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 599.0 392.5 Td (locally-built) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 631.2 392.5 Td (images,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 653.3 392.5 Td (e.g.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 664.3 392.5 Td (langgraph) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 690.8 392.5 Td (up) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 698.5 392.5 Td (--no-pull) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 721.8 392.5 Td (\(JS:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 385.3 Td (--no-pull) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 613.5 385.3 Td (defaults) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 636.1 385.3 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 642.8 385.3 Td (false\).) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 378.1 Td (--recreate) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 626.1 378.1 Td (/) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 631.1 378.1 Td (--no-recreate) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 677.3 378.1 Td (Default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 697.8 378.1 Td (no-recreate.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 730.7 378.1 Td (Recreate) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 370.9 Td (containers) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 618.8 370.9 Td (even) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 632.6 370.9 Td (if) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 637.9 370.9 Td (configuration) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 673.3 370.9 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 684.1 370.9 Td (image) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 701.5 370.9 Td (haven\222t) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 723.5 370.9 Td (changed) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 363.7 Td (\(JS:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 603.4 363.7 Td (--recreate\).) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 634.4 363.7 Td (--help) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 651.0 363.7 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 659.8 363.7 Td (docs.) Tj ET
+0.973 0.918 0.859 rg 590.1 328.5 164.4 32.9 re f
+0.886 0.741 0.612 RG 0.6 w 590.1 328.5 164.4 32.9 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 353.0 Td (Start) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 610.1 353.0 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 619.9 353.0 Td (API) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 633.4 353.0 Td (server) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 651.3 353.0 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 657.6 353.0 Td (Docker.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 679.0 353.0 Td (Local) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 695.4 353.0 Td (testing) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 714.9 353.0 Td (requires) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 737.5 353.0 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 345.8 Td (LangSmith) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 625.7 345.8 Td (API) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 639.2 345.8 Td (key) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 649.9 345.8 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 663.4 345.8 Td (access) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 683.2 345.8 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 690.0 345.8 Td (LangSmith;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 722.2 345.8 Td (production) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 338.6 Td (requires) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 617.8 338.6 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 622.4 338.6 Td (license) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 642.5 338.6 Td (key.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 654.8 338.6 Td (JS:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 666.0 338.6 Td (npx) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 676.7 338.6 Td (@langchain/langgraph-cli) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 741.3 338.6 Td (up) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 331.4 Td ([OPTIONS].) Tj ET
+0.949 0.953 0.965 rg 586.8 171.2 171.3 145.7 re f
+0.043 0.114 0.227 rg 586.8 306.6 171.3 10.2 re f
+0.969 0.722 0.267 rg 586.8 304.6 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 590.1 309.9 Td (LANGGRAPH DOCKERFILE) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 297.5 Td (langgraph) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 622.6 297.5 Td (dockerfile) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 658.5 297.5 Td ([OPTIONS]) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 691.0 297.5 Td (SAVE_PATH) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 723.5 297.5 Td (Generate) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 748.4 297.5 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 290.3 Td (Dockerfile) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 618.3 290.3 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 627.2 290.3 Td (building) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 648.9 290.3 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 653.5 290.3 Td (LangSmith) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 684.1 290.3 Td (API) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 697.6 290.3 Td (server) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 715.5 290.3 Td (Docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 735.3 290.3 Td (image.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 283.1 Td (-c,) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 602.1 283.1 Td (--config) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 631.1 283.1 Td (FILE) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 646.5 283.1 Td (Default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 667.0 283.1 Td (langgraph.json.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 707.5 283.1 Td (Config) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 725.9 283.1 Td (declaring) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 275.9 Td (dependencies,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 628.4 275.9 Td (graphs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 647.2 275.9 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 658.0 275.9 Td (environment) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 691.8 275.9 Td (variables.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 268.7 Td (langgraph) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 622.6 268.7 Td (dockerfile) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 658.5 268.7 Td (-c) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 667.0 268.7 Td (langgraph.json) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 716.6 268.7 Td (Dockerfile) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 261.5 Td (Python) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 610.0 261.5 Td (example.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 635.1 261.5 Td (Generated) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 663.1 261.5 Td (file) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 673.1 261.5 Td (starts) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 690.1 261.5 Td (FROM) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 254.3 Td (langchain/langgraph-api:3.11.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 247.1 Td (npx) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 602.1 247.1 Td (@langchain/langgraph-cli) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 685.9 247.1 Td (dockerfile) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 721.9 247.1 Td ([OPTIONS]) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 239.9 Td (SAVE_PATH) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 622.6 239.9 Td (JS) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 632.2 239.9 Td (usage.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 232.7 Td (npx) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 602.1 232.7 Td (@langchain/langgraph-cli) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 685.9 232.7 Td (dockerfile) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 721.9 232.7 Td (-c) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 225.5 Td (langgraph.json) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 639.8 225.5 Td (Dockerfile) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 675.7 225.5 Td (JS) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 685.2 225.5 Td (example.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 710.4 225.5 Td (Generated) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 738.4 225.5 Td (file) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 218.2 Td (starts) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 607.2 218.2 Td (FROM) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 625.8 218.2 Td (langchain/langgraphjs-api:20.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 211.0 Td (--help) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 612.3 211.0 Td (Show) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 629.1 211.0 Td (this) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 640.5 211.0 Td (message) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 665.5 211.0 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 676.2 211.0 Td (exit.) Tj ET
+0.973 0.918 0.859 rg 590.1 175.8 164.4 32.9 re f
+0.886 0.741 0.612 RG 0.6 w 590.1 175.8 164.4 32.9 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 200.3 Td (Translates) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 624.7 200.3 Td (langgraph.json) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 663.7 200.3 Td (into) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 675.1 200.3 Td (Dockerfile) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 703.3 200.3 Td (commands) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 733.3 200.3 Td (\227) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 738.0 200.3 Td (re-run) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 193.1 Td (it) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 600.5 193.1 Td (whenever) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 627.5 193.1 Td (you) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 638.3 193.1 Td (update) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 657.1 193.1 Td (langgraph.json,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 697.7 193.1 Td (otherwise) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 725.4 193.1 Td (your) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 185.9 Td (changes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 618.0 185.9 Td (will) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 629.6 185.9 Td (not) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 639.4 185.9 Td (be) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 647.1 185.9 Td (reflected) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 671.8 185.9 Td (when) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 687.7 185.9 Td (you) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 698.4 185.9 Td (build) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 712.4 185.9 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 719.1 185.9 Td (run) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 728.9 185.9 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 178.7 Td (dockerfile.) Tj ET
+0.83 0.83 0.83 RG 0.7 w 34.0 32.0 m 758.0 32.0 l S
+BT /F2 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 34.0 20.0 Td (Boots On The Ground AI \267 Agent CLIs field card) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 223.7 20.0 Td (LangGraph) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 263.1 20.0 Td (CLI) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 281.1 20.0 Td (\227) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 287.5 20.0 Td (building) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 316.2 20.0 Td (and) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 330.5 20.0 Td (running) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 357.7 20.0 Td (the) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 370.8 20.0 Td (Agent) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 393.1 20.0 Td (Server) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 418.2 20.0 Td (locally;) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 445.0 20.0 Td (API) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 463.0 20.0 Td (endpoints) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 498.2 20.0 Td (for) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 510.1 20.0 Td (runs,) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 529.3 20.0 Td (threads,) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 559.2 20.0 Td (assistants,) Tj ET
+BT /F2 7.50 Tf 0.706 0.290 0.118 rg 0 Tc 671.4 20.0 Td (bootsagentai.com \267 2 / 2) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Author (Boots On The Ground AI) /Title (LangGraph CLI \024 Boots field card)
+>>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000022 00000 n 
+0000000071 00000 n 
+0000000635 00000 n 
+0000071923 00000 n 
+0000000136 00000 n 
+0000000233 00000 n 
+0000000335 00000 n 
+0000000440 00000 n 
+0000000535 00000 n 
+0000000804 00000 n 
+0000072092 00000 n 
+0000151754 00000 n 
+
+trailer
+<< /Info 12 0 R /ID [ <6106150f0ddaa8e595b7796c23438b9b> <6106150f0ddaa8e595b7796c23438b9b>
+] /Root 1 0 R /Size 13 >> 
+startxref
+151854
+%%EOF
