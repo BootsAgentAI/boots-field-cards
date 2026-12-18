@@ -1,0 +1,1780 @@
+%PDF-1.4
+%Äåòåë§ó ÐÄÆ
+1 0 obj
+<< /Pages 2 0 R /Type /Catalog >>
+endobj
+2 0 obj
+<< /Count 2 /Kids [ 3 0 R 4 0 R ] /Type /Pages >>
+endobj
+5 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Helvetica /Subtype /Type1 /Type /Font
+>>
+endobj
+6 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Helvetica-Bold /Subtype /Type1 /Type
+/Font >>
+endobj
+7 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Helvetica-Oblique /Subtype /Type1
+/Type /Font >>
+endobj
+8 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Courier /Subtype /Type1 /Type /Font
+>>
+endobj
+9 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Courier-Bold /Subtype /Type1 /Type
+/Font >>
+endobj
+3 0 obj
+<< /Contents 10 0 R /Resources << /Font << /F5 9 0 R /F4 8 0 R /F3 7 0 R /F2
+6 0 R /F1 5 0 R >> >> /MediaBox [ 0 0 792 612 ] /Parent 2 0 R /Type /Page
+>>
+endobj
+10 0 obj
+<< /Length 75773 >> 
+stream
+0.043 0.114 0.227 rg 0.0 524.0 792.0 88.0 re f
+0.13 0.22 0.40 RG 0.4 w 0.0 524.0 m 0.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 44.0 524.0 m 44.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 88.0 524.0 m 88.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 132.0 524.0 m 132.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 176.0 524.0 m 176.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 220.0 524.0 m 220.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 264.0 524.0 m 264.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 308.0 524.0 m 308.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 352.0 524.0 m 352.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 396.0 524.0 m 396.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 440.0 524.0 m 440.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 484.0 524.0 m 484.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 528.0 524.0 m 528.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 572.0 524.0 m 572.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 616.0 524.0 m 616.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 660.0 524.0 m 660.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 704.0 524.0 m 704.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 748.0 524.0 m 748.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 0.0 524.0 m 792.0 524.0 l S
+0.13 0.22 0.40 RG 0.4 w 0.0 568.0 m 792.0 568.0 l S
+0.969 0.722 0.267 rg 0.0 521.0 792.0 3.0 re f
+BT /F2 8.50 Tf 0.969 0.722 0.267 rg 1.6 Tc 34.0 592.0 Td (FIELD CARD / WEB SERVER CONFIG) Tj ET
+BT /F2 8.80 Tf 1 1 1 rg 0 Tc 34.0 578.0 Td (Boots On The Ground AI) Tj ET
+BT /F1 8.80 Tf 0.85 0.89 0.96 rg 0 Tc 137.8 578.0 Td ( \227 Founder, AI Applied Software Engineer \267 25 years experience building enterprise agentic AI systems) Tj ET
+BT /F2 27.00 Tf 1 1 1 rg 0 Tc 34.0 550.0 Td (Nginx) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 34.0 534.0 Td (Server) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 65.7 534.0 Td (blocks,) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 99.3 534.0 Td (locations,) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 144.2 534.0 Td (proxy) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 170.8 534.0 Td (headers) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 207.5 534.0 Td (and) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 225.6 534.0 Td (TLS) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 248.4 534.0 Td (on) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 261.5 534.0 Td (one) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 279.6 534.0 Td (page) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 302.8 534.0 Td (\227) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 310.8 534.0 Td (find) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 330.1 534.0 Td (the) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 346.6 534.0 Td (directive,) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 390.0 534.0 Td (copy) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 413.1 534.0 Td (one) Tj ET
+BT /F2 10.50 Tf 0.969 0.722 0.267 rg 0 Tc 386.4 550.0 Td (Layout > Server block > Location > Files / Proxy > TLS > nginx -t > Reload) Tj ET
+0.949 0.953 0.965 rg 34.0 340.7 171.3 167.3 re f
+0.043 0.114 0.227 rg 34.0 497.8 171.3 10.2 re f
+0.969 0.722 0.267 rg 34.0 495.8 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 37.4 501.1 Td (SERVICE AND CLI COMMANDS) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 488.7 Td (sudo) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 52.7 488.7 Td (systemctl) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 85.2 488.7 Td (reload) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 107.4 488.7 Td (nginx) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 126.2 488.7 Td (Apply) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 142.5 488.7 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 147.2 488.7 Td (new) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 160.0 488.7 Td (configuration) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 481.5 Td (without) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 59.1 481.5 Td (dropping) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 82.6 481.5 Td (connections) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 474.3 Td (sudo) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 52.7 474.3 Td (systemctl) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 85.2 474.3 Td (start) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 104.0 474.3 Td (nginx) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 122.8 474.3 Td (Start) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 137.7 474.3 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 147.5 474.3 Td (service) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 467.1 Td (sudo) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 52.7 467.1 Td (systemctl) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 85.2 467.1 Td (stop) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 100.6 467.1 Td (nginx) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 119.3 467.1 Td (Stop) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 133.1 467.1 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 142.9 467.1 Td (service) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 163.4 467.1 Td (immediately) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 459.9 Td (sudo) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 52.7 459.9 Td (systemctl) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 85.2 459.9 Td (restart) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 110.8 459.9 Td (nginx) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 129.6 459.9 Td (Stop) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 143.4 459.9 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 154.1 459.9 Td (start) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 168.1 459.9 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 177.8 459.9 Td (service) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 452.6 Td (sudo) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 52.7 452.6 Td (systemctl) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 85.2 452.6 Td (status) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 107.4 452.6 Td (nginx) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 126.2 452.6 Td (Show) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 143.0 452.6 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 152.7 452.6 Td (service) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 173.3 452.6 Td (state) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 188.2 452.6 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 445.4 Td (recent) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 55.3 445.4 Td (log) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 64.7 445.4 Td (lines) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 438.2 Td (sudo) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 52.7 438.2 Td (systemctl) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 85.2 438.2 Td (enable) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 107.4 438.2 Td (--now) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 126.2 438.2 Td (nginx) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 144.9 438.2 Td (Start) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 159.9 438.2 Td (now) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 172.7 438.2 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 183.4 438.2 Td (at) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 431.0 Td (every) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 53.2 431.0 Td (boot) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 423.8 Td (sudo) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 52.7 423.8 Td (nginx) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 71.5 423.8 Td (-t) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 80.0 423.8 Td (Test) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 93.7 423.8 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 103.5 423.8 Td (configuration) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 139.0 423.8 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 147.8 423.8 Td (syntax) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 166.7 423.8 Td (errors) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 416.6 Td (sudo) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 52.7 416.6 Td (nginx) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 71.5 416.6 Td (-T) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 80.0 416.6 Td (Test) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 93.7 416.6 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 104.5 416.6 Td (print) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 118.0 416.6 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 127.8 416.6 Td (full) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 137.8 416.6 Td (merged) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 158.8 416.6 Td (configuration) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 409.4 Td (sudo) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 52.7 409.4 Td (nginx) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 71.5 409.4 Td (-s) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 80.0 409.4 Td (reload) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 102.2 409.4 Td (Reload) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 121.5 409.4 Td (through) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 142.5 409.4 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 152.3 409.4 Td (master) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 172.3 409.4 Td (process) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 402.2 Td (signal) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 395.0 Td (sudo) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 52.7 395.0 Td (nginx) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 71.5 395.0 Td (-s) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 80.0 395.0 Td (quit) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 95.3 395.0 Td (Shut) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 109.1 395.0 Td (down) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 124.9 395.0 Td (gracefully) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 152.2 395.0 Td (after) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 166.2 395.0 Td (current) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 387.8 Td (requests) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 61.4 387.8 Td (finish) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 380.6 Td (sudo) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 52.7 380.6 Td (nginx) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 71.5 380.6 Td (-s) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 80.0 380.6 Td (reopen) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 102.2 380.6 Td (Reopen) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 122.9 380.6 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 132.7 380.6 Td (log) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 142.0 380.6 Td (files) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 155.1 380.6 Td (after) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 169.1 380.6 Td (rotation) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 373.4 Td (nginx) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 56.2 373.4 Td (-V) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 64.7 373.4 Td (Print) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 79.1 373.4 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 88.9 373.4 Td (version) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 109.4 373.4 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 120.1 373.4 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 129.9 373.4 Td (configure) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 155.5 373.4 Td (arguments) Tj ET
+0.973 0.918 0.859 rg 37.4 345.4 164.4 25.7 re f
+0.886 0.741 0.612 RG 0.6 w 37.4 345.4 164.4 25.7 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 362.6 Td (Always) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 63.8 362.6 Td (run) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 73.6 362.6 Td (nginx) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 89.0 362.6 Td (-t) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 94.8 362.6 Td (before) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 112.8 362.6 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 117.4 362.6 Td (reload.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 136.6 362.6 Td (A) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 142.1 362.6 Td (failed) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 158.2 362.6 Td (reload) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 175.7 362.6 Td (leaves) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 355.4 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 52.2 355.4 Td (old) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 61.5 355.4 Td (configuration) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 96.9 355.4 Td (running,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 119.1 355.4 Td (but) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 128.9 355.4 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 133.5 355.4 Td (restart) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 152.6 355.4 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 166.1 355.4 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 170.8 355.4 Td (broken) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 189.7 355.4 Td (file) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 348.2 Td (leaves) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 60.8 348.2 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 70.6 348.2 Td (service) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 91.1 348.2 Td (down.) Tj ET
+0.949 0.953 0.965 rg 34.0 173.6 171.3 160.1 re f
+0.043 0.114 0.227 rg 34.0 323.5 171.3 10.2 re f
+0.969 0.722 0.267 rg 34.0 321.5 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 37.4 326.8 Td (CONFIGURATION LAYOUT) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 314.4 Td (/etc/nginx/nginx.conf) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 111.0 314.4 Td (Main) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 125.5 314.4 Td (configuration) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 160.9 314.4 Td (file) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 307.2 Td (/etc/nginx/conf.d/*.conf) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 121.3 307.2 Td (Common) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 146.2 307.2 Td (include) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 166.3 307.2 Td (pattern;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 300.0 Td (verify) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 53.9 300.0 Td (it) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 59.3 300.0 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 65.6 300.0 Td (nginx.conf) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 292.8 Td (/etc/nginx/sites-available/) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 131.6 292.8 Td (Site) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 143.9 292.8 Td (definitions) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 172.8 292.8 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 180.5 292.8 Td (Ubuntu) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 285.6 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 48.1 285.6 Td (Debian) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 278.4 Td (/etc/nginx/sites-enabled/) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 124.7 278.4 Td (Symlinks) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 150.8 278.4 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 157.6 278.4 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 167.4 278.4 Td (active) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 184.8 278.4 Td (sites) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 271.2 Td (/etc/nginx/snippets/) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 107.6 271.2 Td (Reusable) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 133.0 271.2 Td (fragments) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 161.2 271.2 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 168.9 271.2 Td (Ubuntu) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 188.7 271.2 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 264.0 Td (Debian) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 256.7 Td (/var/www/html) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 83.6 256.7 Td (Default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 104.1 256.7 Td (document) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 131.1 256.7 Td (root) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 143.0 256.7 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 150.7 256.7 Td (Ubuntu) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 170.5 256.7 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 181.2 256.7 Td (Debian) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 249.5 Td (/usr/share/nginx/html) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 111.0 249.5 Td (Default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 131.5 249.5 Td (document) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 158.5 249.5 Td (root) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 170.4 249.5 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 178.1 249.5 Td (Fedora) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 242.3 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 48.1 242.3 Td (RHEL) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 235.1 Td (/var/log/nginx/) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 90.4 235.1 Td (Access) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 111.2 235.1 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 121.9 235.1 Td (error) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 135.9 235.1 Td (logs) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 227.9 Td (sudo) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 52.7 227.9 Td (ln) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 61.2 227.9 Td (-s) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 69.7 227.9 Td (/etc/nginx/sites-available/example.com) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 220.7 Td (/etc/nginx/sites-enabled/) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 124.7 220.7 Td (Enable) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 144.1 220.7 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 148.7 220.7 Td (site) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 160.1 220.7 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 167.8 220.7 Td (Ubuntu) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 187.6 220.7 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 213.5 Td (Debian) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 206.3 Td (sudo) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 52.7 206.3 Td (unlink) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 74.9 206.3 Td (/etc/nginx/sites-enabled/default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 199.1 Td (Disable) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 58.4 199.1 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 68.2 199.1 Td (default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 87.7 199.1 Td (site) Tj ET
+0.973 0.918 0.859 rg 37.4 178.3 164.4 18.5 re f
+0.886 0.741 0.612 RG 0.6 w 37.4 178.3 164.4 18.5 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 188.4 Td (Fedora) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 62.2 188.4 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 72.9 188.4 Td (RHEL) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 90.4 188.4 Td (have) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 104.2 188.4 Td (no) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 111.8 188.4 Td (sites-available) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 151.5 188.4 Td (directory.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 177.8 188.4 Td (Put) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 188.5 188.4 Td (each) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 181.2 Td (site) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 53.8 181.2 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 60.1 181.2 Td (its) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 68.5 181.2 Td (own) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 81.3 181.2 Td (file) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 91.3 181.2 Td (under) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 107.2 181.2 Td (/etc/nginx/conf.d/) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 155.0 181.2 Td (instead.) Tj ET
+0.949 0.953 0.965 rg 218.3 369.6 171.3 138.4 re f
+0.043 0.114 0.227 rg 218.3 497.8 171.3 10.2 re f
+0.969 0.722 0.267 rg 218.3 495.8 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 221.7 501.1 Td (SERVER BLOCKS) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 488.7 Td (listen) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 243.8 488.7 Td (80;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 255.8 488.7 Td (Listen) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 274.2 488.7 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 281.9 488.7 Td (IPv4) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 297.4 488.7 Td (port) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 309.2 488.7 Td (80) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 481.5 Td (listen) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 243.8 481.5 Td ([::]:80;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 272.9 481.5 Td (Listen) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 291.3 481.5 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 299.0 481.5 Td (IPv6) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 314.5 481.5 Td (port) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 326.4 481.5 Td (80) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 474.3 Td (listen) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 243.8 474.3 Td (80) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 252.3 474.3 Td (default_server;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 305.4 474.3 Td (Serve) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 322.1 474.3 Td (requests) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 346.2 474.3 Td (matching) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 371.8 474.3 Td (no) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 467.1 Td (other) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 236.6 467.1 Td (server) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 254.5 467.1 Td (name) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 459.9 Td (server_name) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 261.0 459.9 Td (example.com) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 300.3 459.9 Td (www.example.com;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 356.8 459.9 Td (Match) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 452.6 Td (these) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 237.5 452.6 Td (host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 250.3 452.6 Td (names) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 445.4 Td (server_name) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 261.0 445.4 Td (*.example.com;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 310.6 445.4 Td (Match) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 328.5 445.4 Td (any) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 339.3 445.4 Td (subdomain) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 438.2 Td (server_name) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 261.0 438.2 Td (_;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 269.5 438.2 Td (Invalid) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 290.4 438.2 Td (name) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 306.3 438.2 Td (used) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 320.0 438.2 Td (as) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 327.7 438.2 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 332.4 438.2 Td (catch-all) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 431.0 Td (placeholder) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 423.8 Td (root) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 237.0 423.8 Td (/var/www/example.com;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 310.6 423.8 Td (Set) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 321.3 423.8 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 331.1 423.8 Td (document) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 358.1 423.8 Td (root) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 416.6 Td (index) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 240.4 416.6 Td (index.html) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 276.3 416.6 Td (index.htm;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 312.2 416.6 Td (File) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 324.1 416.6 Td (served) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 343.0 416.6 Td (when) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 358.8 416.6 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 409.4 Td (directory) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 246.4 409.4 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 252.6 409.4 Td (requested) Tj ET
+0.973 0.918 0.859 rg 221.7 374.2 164.4 32.9 re f
+0.886 0.741 0.612 RG 0.6 w 221.7 374.2 164.4 32.9 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 398.7 Td (Nginx) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 243.0 398.7 Td (matches) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 267.0 398.7 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 276.8 398.7 Td (exact) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 292.6 398.7 Td (name) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 308.5 398.7 Td (first,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 322.7 398.7 Td (then) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 335.5 398.7 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 345.3 398.7 Td (longest) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 391.5 Td (wildcard) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 250.9 391.5 Td (starting) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 272.6 391.5 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 286.1 391.5 Td (an) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 293.8 391.5 Td (asterisk,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 318.0 391.5 Td (then) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 330.8 391.5 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 340.6 391.5 Td (longest) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 361.1 391.5 Td (wildcard) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 384.3 Td (ending) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 245.1 384.3 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 258.6 384.3 Td (one,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 270.9 384.3 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 281.6 384.3 Td (finally) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 299.4 384.3 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 309.1 384.3 Td (first) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 321.7 384.3 Td (matching) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 347.4 384.3 Td (regular) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 377.1 Td (expression.) Tj ET
+0.949 0.953 0.965 rg 218.3 216.9 171.3 145.7 re f
+0.043 0.114 0.227 rg 218.3 352.4 171.3 10.2 re f
+0.969 0.722 0.267 rg 218.3 350.4 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 221.7 355.6 Td (LOCATION MATCHING) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 343.2 Td (location) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 250.7 343.2 Td (=) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 255.8 343.2 Td (/health) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 281.4 343.2 Td ({) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 286.4 343.2 Td (...) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 298.4 343.2 Td (}) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 303.4 343.2 Td (Exact) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 320.2 343.2 Td (match,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 339.8 343.2 Td (checked) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 362.6 343.2 Td (first) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 375.2 343.2 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 336.0 Td (wins) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 236.1 336.0 Td (immediately) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 328.8 Td (location) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 250.7 328.8 Td (^~) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 259.2 328.8 Td (/static/) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 288.2 328.8 Td ({) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 293.3 328.8 Td (...) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 305.2 328.8 Td (}) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 310.3 328.8 Td (Prefix) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 327.7 328.8 Td (match) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 345.7 328.8 Td (that) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 321.6 Td (suppresses) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 252.6 321.6 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 262.4 321.6 Td (regex) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 278.3 321.6 Td (pass) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 314.4 Td (location) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 250.7 314.4 Td (~) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 255.8 314.4 Td (\\.php$) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 278.0 314.4 Td ({) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 283.0 314.4 Td (...) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 294.9 314.4 Td (}) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 300.0 314.4 Td (Case-sensitive) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 340.3 314.4 Td (regular) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 307.2 Td (expression) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 300.0 Td (location) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 250.7 300.0 Td (~*) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 259.2 300.0 Td (\\.css$) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 281.4 300.0 Td ({) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 286.4 300.0 Td (...) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 298.4 300.0 Td (}) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 303.4 300.0 Td (Case-insensitive) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 348.4 300.0 Td (regular) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 292.8 Td (expression) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 285.6 Td (location) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 250.7 285.6 Td (/images/) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 279.7 285.6 Td ({) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 284.8 285.6 Td (...) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 296.7 285.6 Td (}) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 301.8 285.6 Td (Plain) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 316.7 285.6 Td (prefix) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 333.2 285.6 Td (match) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 278.4 Td (location) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 250.7 278.4 Td (/) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 255.8 278.4 Td ({) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 260.8 278.4 Td (...) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 272.7 278.4 Td (}) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 277.8 278.4 Td (Fallback) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 301.8 278.4 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 310.6 278.4 Td (every) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 326.5 278.4 Td (request) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 271.2 Td (location) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 250.7 271.2 Td (@fallback) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 283.2 271.2 Td ({) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 288.2 271.2 Td (...) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 300.1 271.2 Td (}) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 305.2 271.2 Td (Named) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 325.0 271.2 Td (location,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 348.8 271.2 Td (reachable) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 375.4 271.2 Td (only) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 264.0 Td (from) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 235.6 264.0 Td (error_page) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 264.8 264.0 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 271.5 264.0 Td (try_files) Tj ET
+0.973 0.918 0.859 rg 221.7 221.5 164.4 40.1 re f
+0.886 0.741 0.612 RG 0.6 w 221.7 221.5 164.4 40.1 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 253.2 Td (Nginx) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 243.0 253.2 Td (checks) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 262.8 253.2 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 272.6 253.2 Td (exact) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 288.4 253.2 Td (match) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 306.4 253.2 Td (first,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 320.6 253.2 Td (then) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 333.4 253.2 Td (stores) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 351.3 253.2 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 361.1 253.2 Td (longest) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 246.0 Td (matching) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 252.3 246.0 Td (prefix.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 270.5 246.0 Td (If) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 278.2 246.0 Td (that) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 290.0 246.0 Td (prefix) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 306.6 246.0 Td (uses) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 320.3 246.0 Td (^~,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 329.7 246.0 Td (it) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 335.0 246.0 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 341.3 246.0 Td (used) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 355.1 246.0 Td (right) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 368.6 246.0 Td (away.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 238.8 Td (Otherwise) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 255.3 238.8 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 265.1 238.8 Td (regular) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 284.7 238.8 Td (expressions) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 317.3 238.8 Td (are) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 327.1 238.8 Td (tried) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 340.6 238.8 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 346.9 238.8 Td (file) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 356.9 238.8 Td (order) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 371.8 238.8 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 231.6 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 236.4 231.6 Td (first) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 249.0 231.6 Td (match) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 267.0 231.6 Td (wins.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 283.0 231.6 Td (The) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 294.7 231.6 Td (stored) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 312.6 231.6 Td (prefix) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 329.2 231.6 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 335.5 231.6 Td (used) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 349.2 231.6 Td (only) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 361.6 231.6 Td (when) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 377.4 231.6 Td (no) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 224.4 Td (regular) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 246.2 224.4 Td (expression) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 275.8 224.4 Td (matches.) Tj ET
+0.949 0.953 0.965 rg 402.5 347.9 171.3 160.1 re f
+0.043 0.114 0.227 rg 402.5 497.8 171.3 10.2 re f
+0.969 0.722 0.267 rg 402.5 495.8 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 405.9 501.1 Td (SERVING FILES) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 488.7 Td (root) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 421.2 488.7 Td (/var/www/example.com;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 494.8 488.7 Td (Append) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 515.6 488.7 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 525.4 488.7 Td (current) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 481.5 Td (normalized) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 436.2 481.5 Td (URI) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 449.7 481.5 Td (path,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 464.2 481.5 Td (without) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 485.8 481.5 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 495.6 481.5 Td (query) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 511.5 481.5 Td (string) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 474.3 Td (alias) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 424.7 474.3 Td (/srv/media/;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 467.4 474.3 Td (Replace) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 489.8 474.3 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 499.6 474.3 Td (matched) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 523.6 474.3 Td (location) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 545.7 474.3 Td (prefix) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 467.1 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 419.4 467.1 Td (this) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 430.8 467.1 Td (path) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 459.9 Td (try_files) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 438.4 459.9 Td ($uri) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 453.7 459.9 Td ($uri/) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 472.5 459.9 Td (=404;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 491.3 459.9 Td (Try) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 502.0 459.9 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 511.8 459.9 Td (file,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 523.4 459.9 Td (then) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 536.2 459.9 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 452.6 Td (directory,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 432.2 452.6 Td (then) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 445.1 452.6 Td (return) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 462.1 452.6 Td (404) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 445.4 Td (try_files) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 438.4 445.4 Td ($uri) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 453.7 445.4 Td ($uri/) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 472.5 445.4 Td (/index.html;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 515.2 445.4 Td (Single-page) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 438.2 Td (application) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 435.7 438.2 Td (fallback) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 431.0 Td (try_files) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 438.4 431.0 Td ($uri) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 453.7 431.0 Td ($uri/) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 472.5 431.0 Td (/index.php?$query_string;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 423.8 Td (WordPress) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 436.0 423.8 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 446.7 423.8 Td (PHP) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 460.2 423.8 Td (framework) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 490.5 423.8 Td (fallback) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 416.6 Td (autoindex) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 438.4 416.6 Td (on;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 450.3 416.6 Td (Generate) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 475.2 416.6 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 479.9 416.6 Td (directory) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 504.6 416.6 Td (listing) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 409.4 Td (error_page) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 441.8 409.4 Td (404) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 453.7 409.4 Td (/404.html;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 489.6 409.4 Td (Serve) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 506.4 409.4 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 511.1 409.4 Td (custom) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 532.0 409.4 Td (error) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 546.0 409.4 Td (page) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 402.2 Td (error_page) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 441.8 402.2 Td (502) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 453.7 402.2 Td (503) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 465.6 402.2 Td (504) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 477.5 402.2 Td (/5xx.html;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 513.4 402.2 Td (One) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 525.1 402.2 Td (page) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 538.8 402.2 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 547.7 402.2 Td (several) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 395.0 Td (statuses) Tj ET
+0.973 0.918 0.859 rg 405.9 352.6 164.4 40.1 re f
+0.886 0.741 0.612 RG 0.6 w 405.9 352.6 164.4 40.1 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 384.3 Td (With) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 424.4 384.3 Td (root,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 437.9 384.3 Td (location) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 460.1 384.3 Td (/images/) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 484.8 384.3 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 498.3 384.3 Td (root) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 510.2 384.3 Td (/data) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 525.1 384.3 Td (serves) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 377.1 Td (/data/images/cat.png.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 469.4 377.1 Td (With) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 482.9 377.1 Td (alias,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 498.5 377.1 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 508.3 377.1 Td (matched) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 532.3 377.1 Td (prefix) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 548.9 377.1 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 369.9 Td (replaced,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 436.1 369.9 Td (so) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 443.8 369.9 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 453.5 369.9 Td (same) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 469.4 369.9 Td (location) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 491.5 369.9 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 505.1 369.9 Td (alias) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 519.0 369.9 Td (/data/pictures/) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 362.6 Td (serves) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 429.8 362.6 Td (/data/pictures/cat.png.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 490.4 362.6 Td (Keep) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 505.1 362.6 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 514.8 362.6 Td (trailing) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 534.6 362.6 Td (slash) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 550.0 362.6 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 557.7 362.6 Td (both) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 355.4 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 420.7 355.4 Td (location) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 442.8 355.4 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 453.5 355.4 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 463.3 355.4 Td (alias.) Tj ET
+0.949 0.953 0.965 rg 402.5 137.6 171.3 203.3 re f
+0.043 0.114 0.227 rg 402.5 330.7 171.3 10.2 re f
+0.969 0.722 0.267 rg 402.5 328.7 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 405.9 334.0 Td (REVERSE PROXY) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 321.6 Td (proxy_pass) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 441.8 321.6 Td (http://127.0.0.1:3000;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 518.8 321.6 Td (Forward) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 542.8 321.6 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 549.6 321.6 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 554.3 321.6 Td (local) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 314.4 Td (application) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 307.2 Td (proxy_pass) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 441.8 307.2 Td (http://backend;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 494.8 307.2 Td (Forward) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 518.8 307.2 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 525.6 307.2 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 530.3 307.2 Td (named) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 300.0 Td (upstream) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 432.0 300.0 Td (group) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 292.8 Td (proxy_set_header) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 462.4 292.8 Td (Host) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 477.7 292.8 Td ($host;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 499.9 292.8 Td (Pass) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 514.6 292.8 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 524.4 292.8 Td (original) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 545.1 292.8 Td (host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 285.6 Td (name) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 278.4 Td (proxy_set_header) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 462.4 278.4 Td (X-Real-IP) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 494.8 278.4 Td ($remote_addr;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 541.0 278.4 Td (Pass) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 555.7 278.4 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 271.2 Td (client) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 422.0 271.2 Td (address) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 264.0 Td (proxy_set_header) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 462.4 264.0 Td (X-Forwarded-For) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 256.7 Td ($proxy_add_x_forwarded_for;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 500.1 256.7 Td (Append) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 520.8 256.7 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 530.6 256.7 Td (client) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 546.7 256.7 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 553.4 256.7 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 249.5 Td (forwarding) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 435.7 249.5 Td (chain) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 242.3 Td (proxy_set_header) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 462.4 242.3 Td (X-Forwarded-Proto) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 522.3 242.3 Td ($scheme;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 551.3 242.3 Td (Tell) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 235.1 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 415.7 235.1 Td (application) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 445.5 235.1 Td (whether) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 468.6 235.1 Td (TLS) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 482.1 235.1 Td (was) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 494.9 235.1 Td (used) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 227.9 Td (proxy_http_version) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 469.2 227.9 Td (1.1;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 484.6 227.9 Td (Use) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 496.2 227.9 Td (HTTP/1.1) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 523.2 227.9 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 532.1 227.9 Td (upstream) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 220.7 Td (keepalive) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 432.0 220.7 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 442.7 220.7 Td (WebSocket) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 473.7 220.7 Td (upgrades) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 213.5 Td (proxy_set_header) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 462.4 213.5 Td (Upgrade) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 488.0 213.5 Td ($http_upgrade;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 537.6 213.5 Td (Pass) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 552.3 213.5 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 206.3 Td (WebSocket) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 436.9 206.3 Td (upgrade) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 458.8 206.3 Td (request) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 199.1 Td (proxy_set_header) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 462.4 199.1 Td (Connection) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 498.3 199.1 Td ("upgrade";) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 534.2 199.1 Td (Complete) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 560.7 199.1 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 191.9 Td (WebSocket) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 436.9 191.9 Td (handshake) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 184.7 Td (proxy_read_timeout) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 469.2 184.7 Td (300s;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 488.0 184.7 Td (Wait) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 501.5 184.7 Td (longer) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 519.0 184.7 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 527.8 184.7 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 532.5 184.7 Td (slow) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 546.9 184.7 Td (response) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 177.5 Td (proxy_buffering) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 458.9 177.5 Td (off;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 474.3 177.5 Td (Stream) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 495.3 177.5 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 505.0 177.5 Td (response) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 530.0 177.5 Td (as) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 537.7 177.5 Td (it) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 543.0 177.5 Td (arrives) Tj ET
+0.973 0.918 0.859 rg 405.9 142.3 164.4 32.9 re f
+0.886 0.741 0.612 RG 0.6 w 405.9 142.3 164.4 32.9 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 166.7 Td (The) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 422.6 166.7 Td (trailing) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 442.4 166.7 Td (slash) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 457.7 166.7 Td (changes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 480.6 166.7 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 490.4 166.7 Td (result.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 508.5 166.7 Td (proxy_pass) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 159.5 Td (http://127.0.0.1:3000;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 465.9 159.5 Td (forwards) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 491.1 159.5 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 500.9 159.5 Td (full) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 510.9 159.5 Td (request) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 531.9 159.5 Td (URI,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 547.0 159.5 Td (while) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 152.3 Td (proxy_pass) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 441.9 152.3 Td (http://127.0.0.1:3000/;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 499.0 152.3 Td (replaces) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 522.5 152.3 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 532.3 152.3 Td (matched) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 145.1 Td (location) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 433.0 145.1 Td (prefix) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 449.6 145.1 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 463.1 145.1 Td (/.) Tj ET
+0.949 0.953 0.965 rg 586.8 297.5 171.3 210.5 re f
+0.043 0.114 0.227 rg 586.8 497.8 171.3 10.2 re f
+0.969 0.722 0.267 rg 586.8 495.8 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 590.1 501.1 Td (LOAD BALANCING) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 488.7 Td (upstream) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 619.2 488.7 Td (backend) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 644.8 488.7 Td ({) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 649.9 488.7 Td (server) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 672.1 488.7 Td (10.0.0.1:8080;) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 721.7 488.7 Td (server) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 481.5 Td (10.0.0.2:8080;) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 639.8 481.5 Td (}) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 644.8 481.5 Td (Define) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 663.2 481.5 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 667.9 481.5 Td (pool,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 681.9 481.5 Td (round-robin) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 712.6 481.5 Td (by) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 720.3 481.5 Td (default) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 474.3 Td (least_conn;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 629.5 474.3 Td (Send) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 644.2 474.3 Td (each) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 657.9 474.3 Td (request) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 678.9 474.3 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 685.6 474.3 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 695.4 474.3 Td (least) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 709.9 474.3 Td (busy) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 723.6 474.3 Td (server) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 467.1 Td (ip_hash;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 619.2 467.1 Td (Pin) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 629.5 467.1 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 634.1 467.1 Td (client) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 650.2 467.1 Td (address) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 672.1 467.1 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 678.9 467.1 Td (one) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 689.6 467.1 Td (server) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 459.9 Td (hash) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 605.5 459.9 Td ($request_uri) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 648.2 459.9 Td (consistent;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 687.6 459.9 Td (Distribute) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 714.8 459.9 Td (by) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 722.5 459.9 Td (key) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 733.3 459.9 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 452.6 Td (minimal) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 613.0 452.6 Td (reshuffling) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 445.4 Td (server) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 612.3 445.4 Td (10.0.0.1:8080) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 658.5 445.4 Td (weight=3;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 691.0 445.4 Td (Take) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 705.7 445.4 Td (three) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 720.6 445.4 Td (times) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 737.1 445.4 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 438.2 Td (usual) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 605.5 438.2 Td (share) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 431.0 Td (server) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 612.3 431.0 Td (10.0.0.2:8080) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 658.5 431.0 Td (max_fails=3) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 423.8 Td (fail_timeout=30s;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 650.0 423.8 Td (After) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 665.0 423.8 Td (three) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 679.9 423.8 Td (qualifying) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 706.7 423.8 Td (failures) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 727.9 423.8 Td (within) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 746.1 423.8 Td (30) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 416.6 Td (seconds,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 614.6 416.6 Td (mark) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 629.5 416.6 Td (unavailable) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 660.3 416.6 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 669.2 416.6 Td (30) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 676.6 416.6 Td (seconds) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 409.4 Td (server) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 612.3 409.4 Td (10.0.0.3:8080) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 658.5 409.4 Td (backup;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 684.2 409.4 Td (Use) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 695.8 409.4 Td (only) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 708.2 409.4 Td (when) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 724.0 409.4 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 733.8 409.4 Td (others) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 402.2 Td (are) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 599.9 402.2 Td (down) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 395.0 Td (server) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 612.3 395.0 Td (10.0.0.4:8080) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 658.5 395.0 Td (down;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 677.3 395.0 Td (Take) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 692.0 395.0 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 696.6 395.0 Td (server) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 714.6 395.0 Td (out) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 724.4 395.0 Td (of) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 731.1 395.0 Td (rotation) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 387.8 Td (server) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 612.3 387.8 Td (unix:/run/app.sock;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 679.1 387.8 Td (Proxy) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 695.9 387.8 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 702.6 387.8 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 707.3 387.8 Td (Unix) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 720.6 387.8 Td (socket) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 380.6 Td (keepalive) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 622.6 380.6 Td (32;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 634.5 380.6 Td (Cache) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 652.3 380.6 Td (up) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 659.9 380.6 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 666.7 380.6 Td (32) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 674.2 380.6 Td (idle) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 685.1 380.6 Td (upstream) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 711.2 380.6 Td (connections) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 743.8 380.6 Td (per) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 373.4 Td (worker) Tj ET
+0.973 0.918 0.859 rg 590.1 302.1 164.4 69.0 re f
+0.886 0.741 0.612 RG 0.6 w 590.1 302.1 164.4 69.0 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 362.6 Td (Define) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 613.6 362.6 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 623.3 362.6 Td (pool) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 635.7 362.6 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 642.0 362.6 Td (http) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 653.9 362.6 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 664.6 362.6 Td (put) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 674.4 362.6 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 684.2 362.6 Td (other) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 699.1 362.6 Td (directives) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 726.4 362.6 Td (inside) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 355.4 Td (upstream.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 622.9 355.4 Td (Choose) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 643.6 355.4 Td (only) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 656.0 355.4 Td (one) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 666.7 355.4 Td (of) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 673.5 355.4 Td (least_conn,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 704.7 355.4 Td (ip_hash,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 727.8 355.4 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 734.5 355.4 Td (hash;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 348.2 Td (round-robin) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 625.9 348.2 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 632.2 348.2 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 642.0 348.2 Td (default.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 663.2 348.2 Td (backup) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 683.0 348.2 Td (cannot) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 701.9 348.2 Td (be) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 709.6 348.2 Td (combined) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 736.1 348.2 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 341.0 Td (hash) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 608.9 341.0 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 615.7 341.0 Td (ip_hash.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 638.7 341.0 Td (On) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 647.4 341.0 Td (nginx) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 662.7 341.0 Td (older) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 677.2 341.0 Td (than) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 690.0 341.0 Td (1.29.7,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 708.2 341.0 Td (set) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 333.8 Td (proxy_http_version) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 646.2 333.8 Td (1.1;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 656.9 333.8 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 667.6 333.8 Td (proxy_set_header) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 714.9 333.8 Td (Connection) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 745.5 333.8 Td ("";) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 326.6 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 601.4 326.6 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 611.2 326.6 Td (proxy) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 627.1 326.6 Td (location) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 649.2 326.6 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 658.1 326.6 Td (HTTP/1.1) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 685.1 326.6 Td (upstream) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 711.2 326.6 Td (keepalive.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 319.4 Td (Since) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 611.5 319.4 Td (1.29.7,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 629.6 319.4 Td (HTTP/1.1) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 656.7 319.4 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 667.4 319.4 Td (upstream) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 693.5 319.4 Td (keepalive) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 719.6 319.4 Td (are) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 729.4 319.4 Td (enabled) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 312.2 Td (by) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 602.8 312.2 Td (default,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 624.0 312.2 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 634.8 312.2 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 644.6 312.2 Td (default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 664.1 312.2 Td (proxy) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 680.0 312.2 Td (configuration) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 715.4 312.2 Td (no) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 723.1 312.2 Td (longer) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 305.0 Td (sends) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 611.9 305.0 Td (Connection:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 644.1 305.0 Td (close.) Tj ET
+0.949 0.953 0.965 rg 586.8 87.2 171.3 203.3 re f
+0.043 0.114 0.227 rg 586.8 280.3 171.3 10.2 re f
+0.969 0.722 0.267 rg 586.8 278.3 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 590.1 283.5 Td (HTTPS AND TLS) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 271.2 Td (listen) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 612.3 271.2 Td (443) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 624.3 271.2 Td (ssl;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 639.6 271.2 Td (Accept) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 659.4 271.2 Td (TLS) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 672.9 271.2 Td (connections) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 264.0 Td (http2) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 608.9 264.0 Td (on;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 620.8 264.0 Td (Enable) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 640.2 264.0 Td (HTTP/2) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 662.7 264.0 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 670.4 264.0 Td (nginx) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 685.7 264.0 Td (1.25.1) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 702.3 264.0 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 713.0 264.0 Td (later) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 256.7 Td (listen) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 612.3 256.7 Td (443) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 624.3 256.7 Td (ssl) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 636.2 256.7 Td (http2;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 658.4 256.7 Td (Enable) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 677.7 256.7 Td (HTTP/2) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 700.2 256.7 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 707.9 256.7 Td (older) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 722.3 256.7 Td (releases) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 249.5 Td (ssl_certificate) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 242.3 Td (/etc/letsencrypt/live/example.com/fullchain.pem) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 235.1 Td (;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.2 235.1 Td (Certificate) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 624.6 235.1 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 635.3 235.1 Td (intermediate) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 669.8 235.1 Td (chain) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 227.9 Td (ssl_certificate_key) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 220.7 Td (/etc/letsencrypt/live/example.com/privkey.pem;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 213.5 Td (Private) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 610.7 213.5 Td (key) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 206.3 Td (ssl_protocols) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 636.3 206.3 Td (TLSv1.2) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 662.0 206.3 Td (TLSv1.3;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 691.0 206.3 Td (Allow) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 708.0 206.3 Td (only) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 720.4 206.3 Td (modern) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 199.1 Td (protocol) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 612.8 199.1 Td (versions) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 191.9 Td (ssl_prefer_server_ciphers) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 677.5 191.9 Td (off;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 692.8 191.9 Td (Let) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 703.5 191.9 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 713.3 191.9 Td (client) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 729.4 191.9 Td (pick) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 741.7 191.9 Td (from) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 184.7 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 599.9 184.7 Td (allowed) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 622.1 184.7 Td (ciphers) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 177.5 Td (ssl_session_cache) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 650.0 177.5 Td (shared:SSL:10m;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 703.1 177.5 Td (Share) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 719.9 177.5 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 729.7 177.5 Td (session) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 170.2 Td (cache) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 606.9 170.2 Td (between) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 630.9 170.2 Td (workers) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 163.0 Td (ssl_session_timeout) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 656.9 163.0 Td (1d;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 668.8 163.0 Td (Keep) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 683.5 163.0 Td (sessions) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 708.0 163.0 Td (resumable) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 736.6 163.0 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 745.5 163.0 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 155.8 Td (day) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 148.6 Td (add_header) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 626.1 148.6 Td (Strict-Transport-Security) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 141.4 Td ("max-age=63072000") Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 653.5 141.4 Td (always;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 679.1 141.4 Td (Send) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 693.8 141.4 Td (HSTS) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 711.3 141.4 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 718.9 141.4 Td (every) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 134.2 Td (response) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 127.0 Td (sudo) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 605.5 127.0 Td (certbot) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 631.1 127.0 Td (--nginx) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 656.7 127.0 Td (-d) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 665.2 127.0 Td (example.com) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 704.5 127.0 Td (-d) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 119.8 Td (www.example.com) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 643.2 119.8 Td (Issue) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 660.9 119.8 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 671.6 119.8 Td (install) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 689.3 119.8 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 694.0 119.8 Td (certificate) Tj ET
+0.973 0.918 0.859 rg 590.1 91.8 164.4 25.7 re f
+0.886 0.741 0.612 RG 0.6 w 590.1 91.8 164.4 25.7 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 109.1 Td (Keep) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 609.8 109.1 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 619.6 109.1 Td (private) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 639.2 109.1 Td (key) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 649.9 109.1 Td (readable) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 673.5 109.1 Td (by) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 681.1 109.1 Td (root) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 693.0 109.1 Td (only.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 707.0 109.1 Td (Never) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 723.8 109.1 Td (copy) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 737.5 109.1 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 742.2 109.1 Td (key) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 101.9 Td (into) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 606.6 101.9 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 611.2 101.9 Td (repository) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 639.0 101.9 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 645.7 101.9 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 650.4 101.9 Td (document) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 677.4 101.9 Td (root,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 690.9 101.9 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 701.7 101.9 Td (add) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 712.4 101.9 Td (*.pem) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 729.9 101.9 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 94.7 Td (.gitignore) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 621.0 94.7 Td (when) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 636.9 94.7 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 646.7 94.7 Td (configuration) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 682.1 94.7 Td (lives) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 696.1 94.7 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 702.4 94.7 Td (version) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 722.9 94.7 Td (control.) Tj ET
+0.83 0.83 0.83 RG 0.7 w 34.0 37.0 m 758.0 37.0 l S
+BT /F2 8.20 Tf 0.067 0.067 0.067 rg 0 Tc 34.0 26.0 Td (Damara Carlentine, Founder of Boots On The Ground AI, LLC) Tj ET
+BT /F2 7.80 Tf 0.706 0.290 0.118 rg 0 Tc 589.2 26.0 Td (v1.0 \267 Dec 17, 2026 \267 bootsagentai.com \267 1 / 2) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 34.0 16.0 Td (A) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 41.8 16.0 Td (one-page) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 76.0 16.0 Td (Nginx) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 98.5 16.0 Td (reference) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 134.3 16.0 Td (for) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 146.6 16.0 Td (service) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 174.7 16.0 Td (commands,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 218.2 16.0 Td (server) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 242.9 16.0 Td (and) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 257.7 16.0 Td (location) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 288.1 16.0 Td (blocks,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 315.6 16.0 Td (reverse) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 344.4 16.0 Td (proxying,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 379.0 16.0 Td (TLS,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 399.8 16.0 Td (limits,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 425.2 16.0 Td (caching,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 456.8 16.0 Td (logging,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 486.6 16.0 Td (and) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 501.4 16.0 Td (variables) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 536.0 16.0 Td (to) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 545.4 16.0 Td (reach) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 567.2 16.0 Td (for) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 579.4 16.0 Td (while) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 601.6 16.0 Td (configuring) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 643.1 16.0 Td (a) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 649.6 16.0 Td (site.) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Contents 11 0 R /Resources << /Font << /F5 9 0 R /F4 8 0 R /F3 7 0 R /F2
+6 0 R /F1 5 0 R >> >> /MediaBox [ 0 0 792 612 ] /Parent 2 0 R /Type /Page
+>>
+endobj
+11 0 obj
+<< /Length 43538 >> 
+stream
+0.043 0.114 0.227 rg 0.0 572.0 792.0 40.0 re f
+0.13 0.22 0.40 RG 0.4 w 0.0 572.0 m 0.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 44.0 572.0 m 44.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 88.0 572.0 m 88.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 132.0 572.0 m 132.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 176.0 572.0 m 176.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 220.0 572.0 m 220.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 264.0 572.0 m 264.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 308.0 572.0 m 308.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 352.0 572.0 m 352.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 396.0 572.0 m 396.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 440.0 572.0 m 440.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 484.0 572.0 m 484.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 528.0 572.0 m 528.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 572.0 572.0 m 572.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 616.0 572.0 m 616.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 660.0 572.0 m 660.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 704.0 572.0 m 704.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 748.0 572.0 m 748.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 0.0 572.0 m 792.0 572.0 l S
+0.969 0.722 0.267 rg 0.0 569.0 792.0 3.0 re f
+BT /F2 8.50 Tf 0.969 0.722 0.267 rg 1.6 Tc 34.0 588.0 Td (FIELD CARD / WEB SERVER CONFIG) Tj ET
+BT /F2 15.00 Tf 1 1 1 rg 0 Tc 34.0 574.0 Td (Nginx \(continued\)) Tj ET
+0.949 0.953 0.965 rg 34.0 410.3 171.3 145.7 re f
+0.043 0.114 0.227 rg 34.0 545.8 171.3 10.2 re f
+0.969 0.722 0.267 rg 34.0 543.8 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 37.4 549.1 Td (REDIRECTS AND REWRITES) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 536.7 Td (return) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 59.6 536.7 Td (301) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 71.5 536.7 Td (https://$host$request_uri;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 162.2 536.7 Td (Redirect) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 185.8 536.7 Td (every) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 529.5 Td (request) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 58.4 529.5 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 65.1 529.5 Td (HTTPS) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 522.3 Td (return) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 59.6 522.3 Td (301) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 71.5 522.3 Td (https://www.example.com$request_uri;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 515.1 Td (Redirect) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 60.9 515.1 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 67.7 515.1 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 77.5 515.1 Td (www) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 94.5 515.1 Td (host) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 507.9 Td (return) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 59.6 507.9 Td (302) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 71.5 507.9 Td (/maintenance.html;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 134.8 507.9 Td (Temporary) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 164.9 507.9 Td (redirect) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 500.6 Td (return) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 59.6 500.6 Td (444;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 74.9 500.6 Td (Close) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 91.2 500.6 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 101.0 500.6 Td (connection) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 130.6 500.6 Td (without) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 152.3 500.6 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 157.0 500.6 Td (response) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 493.4 Td (rewrite) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 63.0 493.4 Td (^/old/\(.*\)$) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 102.4 493.4 Td (/new/$1) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 128.0 493.4 Td (permanent;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 163.9 493.4 Td (301) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 174.2 493.4 Td (rewrite) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 486.2 Td (that) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 49.3 486.2 Td (keeps) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 66.1 486.2 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 75.9 486.2 Td (path) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 88.7 486.2 Td (tail) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 479.0 Td (rewrite) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 63.0 479.0 Td (^/old/\(.*\)$) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 102.4 479.0 Td (/new/$1) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 128.0 479.0 Td (redirect;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 160.5 479.0 Td (The) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 172.1 479.0 Td (same) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 471.8 Td (rewrite) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 58.1 471.8 Td (as) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 65.8 471.8 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 70.5 471.8 Td (302) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 464.6 Td (rewrite) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 63.0 464.6 Td (^/blog/\(.*\)$) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 105.8 464.6 Td (/$1) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 117.7 464.6 Td (last;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 136.5 464.6 Td (Rewrite) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 159.1 464.6 Td (internally) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 184.9 464.6 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 457.4 Td (restart) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 56.5 457.4 Td (location) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 78.6 457.4 Td (matching) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 450.2 Td (rewrite) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 63.0 450.2 Td (^/api/\(.*\)$) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 102.4 450.2 Td (/$1) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 114.3 450.2 Td (break;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 136.5 450.2 Td (Rewrite) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 159.1 450.2 Td (internally) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 184.9 450.2 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 443.0 Td (stop) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 50.2 443.0 Td (processing) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 79.8 443.0 Td (rewrites) Tj ET
+0.973 0.918 0.859 rg 37.4 415.0 164.4 25.7 re f
+0.886 0.741 0.612 RG 0.6 w 37.4 415.0 164.4 25.7 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 432.3 Td (Prefer) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 60.3 432.3 Td (return) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 77.4 432.3 Td (over) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 90.2 432.3 Td (rewrite) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 110.9 432.3 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 119.8 432.3 Td (plain) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 133.8 432.3 Td (redirects.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 160.1 432.3 Td (It) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 167.8 432.3 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 174.1 432.3 Td (faster,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 425.1 Td (easier) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 59.9 425.1 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 66.6 425.1 Td (read,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 81.1 425.1 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 91.8 425.1 Td (it) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 97.2 425.1 Td (skips) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 112.5 425.1 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 122.3 425.1 Td (regular) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 141.9 425.1 Td (expression) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 171.5 425.1 Td (evaluation) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 417.9 Td (that) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 54.3 417.9 Td (rewrite) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 75.0 417.9 Td (performs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 100.2 417.9 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 107.9 417.9 Td (every) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 123.7 417.9 Td (request.) Tj ET
+0.949 0.953 0.965 rg 34.0 192.8 171.3 210.5 re f
+0.043 0.114 0.227 rg 34.0 393.1 171.3 10.2 re f
+0.969 0.722 0.267 rg 34.0 391.1 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 37.4 396.4 Td (ACCESS CONTROL AND LIMITS) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 384.0 Td (client_max_body_size) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 107.6 384.0 Td (64m;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 122.9 384.0 Td (Raise) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 139.2 384.0 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 149.0 384.0 Td (upload) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 167.4 384.0 Td (size) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 179.8 384.0 Td (limit) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 376.8 Td (allow) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 56.2 376.8 Td (10.0.0.0/8;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 95.5 376.8 Td (Permit) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 115.1 376.8 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 119.7 376.8 Td (network) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 369.6 Td (deny) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 52.7 369.6 Td (all;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 68.1 369.6 Td (Block) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 84.4 369.6 Td (everything) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 113.1 369.6 Td (else) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 362.4 Td (auth_basic) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 73.3 362.4 Td ("Restricted";) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 119.5 362.4 Td (Turn) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 133.2 362.4 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 140.9 362.4 Td (HTTP) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 158.4 362.4 Td (basic) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 355.2 Td (authentication) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 348.0 Td (auth_basic_user_file) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 107.6 348.0 Td (/etc/nginx/.htpasswd;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 181.2 348.0 Td (Point) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 196.6 348.0 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 340.8 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 47.2 340.8 Td (password) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 74.2 340.8 Td (file) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 333.6 Td (sudo) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 52.7 333.6 Td (htpasswd) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 81.8 333.6 Td (-c) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 90.3 333.6 Td (/etc/nginx/.htpasswd) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 160.5 333.6 Td (admin) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 179.2 333.6 Td (Create) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 198.1 333.6 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 326.4 Td (new) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 50.2 326.4 Td (password) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 77.3 326.4 Td (file,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 88.9 326.4 Td (first) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 101.5 326.4 Td (creation) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 124.1 326.4 Td (only) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 319.2 Td (sudo) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 52.7 319.2 Td (htpasswd) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 81.8 319.2 Td (/etc/nginx/.htpasswd) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 152.0 319.2 Td (editor) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 174.2 319.2 Td (Add) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 185.8 319.2 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 312.0 Td (update) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 56.3 312.0 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 60.9 312.0 Td (user) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 73.8 312.0 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 80.0 312.0 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 89.8 312.0 Td (existing) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 112.0 312.0 Td (file) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 304.7 Td (limit_req_zone) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 87.0 304.7 Td ($binary_remote_addr) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 153.8 304.7 Td (zone=req:10m) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 297.5 Td (rate=10r/s;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 76.7 297.5 Td (Define) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 95.1 297.5 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 99.8 297.5 Td (rate) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 111.7 297.5 Td (limit) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 125.4 297.5 Td (zone) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 139.2 297.5 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 145.5 297.5 Td (http) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 290.3 Td (limit_req) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 69.9 290.3 Td (zone=req) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 98.9 290.3 Td (burst=20) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 128.0 290.3 Td (nodelay;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 157.0 290.3 Td (Apply) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 173.3 290.3 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 183.1 290.3 Td (zone) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 283.1 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 50.9 283.1 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 55.6 283.1 Td (burst) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 70.5 283.1 Td (allowance) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 275.9 Td (limit_conn_zone) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 90.4 275.9 Td ($binary_remote_addr) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 268.7 Td (zone=conn:10m;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 87.0 268.7 Td (Define) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 105.4 268.7 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 110.1 268.7 Td (connection) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 139.7 268.7 Td (limit) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 153.4 268.7 Td (zone) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 167.2 268.7 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 173.5 268.7 Td (http) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 261.5 Td (limit_conn) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 73.3 261.5 Td (conn) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 88.6 261.5 Td (10;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 100.6 261.5 Td (Limit) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 116.6 261.5 Td (active) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 134.1 261.5 Td (connections) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 166.7 261.5 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 173.5 261.5 Td (ten) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 183.3 261.5 Td (per) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 254.3 Td (address) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 247.1 Td (server_tokens) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 83.6 247.1 Td (off;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 98.9 247.1 Td (Hide) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 112.2 247.1 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 122.0 247.1 Td (version) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 142.5 247.1 Td (number) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 163.5 247.1 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 169.8 247.1 Td (responses) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 239.9 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 48.1 239.9 Td (error) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 62.1 239.9 Td (pages) Tj ET
+0.973 0.918 0.859 rg 37.4 197.5 164.4 40.1 re f
+0.886 0.741 0.612 RG 0.6 w 37.4 197.5 164.4 40.1 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 229.2 Td (Use) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 54.1 229.2 Td (htpasswd) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 81.1 229.2 Td (-c) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 87.8 229.2 Td (only) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 100.2 229.2 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 109.1 229.2 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 113.7 229.2 Td (new) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 126.5 229.2 Td (password) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 153.6 229.2 Td (file,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 165.2 229.2 Td (because) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 188.1 229.2 Td (it) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 221.9 Td (overwrites) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 72.2 221.9 Td (an) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 79.9 221.9 Td (existing) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 102.1 221.9 Td (one.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 114.4 221.9 Td (The) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 126.1 221.9 Td (.htpasswd) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 154.7 221.9 Td (file) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 164.8 221.9 Td (holds) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 180.1 221.9 Td (hashed) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 214.7 Td (credentials) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 72.7 214.7 Td (\227) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 77.4 214.7 Td (keep) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 91.1 214.7 Td (it) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 96.5 214.7 Td (outside) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 117.0 214.7 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 126.8 214.7 Td (document) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 153.8 214.7 Td (root) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 165.7 214.7 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 176.4 214.7 Td (out) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 186.2 214.7 Td (of) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 207.5 Td (version) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 62.9 207.5 Td (control.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 84.1 207.5 Td (In) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 92.7 207.5 Td (HTTP/2) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 115.2 207.5 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 125.9 207.5 Td (HTTP/3,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 150.1 207.5 Td (limit_conn) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 179.0 207.5 Td (counts) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 200.3 Td (each) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 56.1 200.3 Td (concurrent) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 85.3 200.3 Td (request) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 106.3 200.3 Td (as) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 113.9 200.3 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 118.6 200.3 Td (separate) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 142.6 200.3 Td (connection.) Tj ET
+0.949 0.953 0.965 rg 218.3 395.9 171.3 160.1 re f
+0.043 0.114 0.227 rg 218.3 545.8 171.3 10.2 re f
+0.969 0.722 0.267 rg 218.3 543.8 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 221.7 549.1 Td (COMPRESSION AND CACHING) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 536.7 Td (gzip) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 237.0 536.7 Td (on;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 248.9 536.7 Td (Compress) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 276.9 536.7 Td (responses) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 529.5 Td (gzip_types) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 257.6 529.5 Td (text/css) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 286.6 529.5 Td (application/javascript) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 522.3 Td (application/json;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 281.5 522.3 Td (Compress) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 309.5 522.3 Td (these) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 325.4 522.3 Td (types) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 341.2 522.3 Td (beyond) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 361.0 522.3 Td (text/html) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 515.1 Td (gzip_min_length) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 274.7 515.1 Td (256;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 290.0 515.1 Td (Skip) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 303.3 515.1 Td (responses) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 331.3 515.1 Td (too) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 341.1 515.1 Td (small) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 357.1 515.1 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 363.9 515.1 Td (benefit) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 507.9 Td (expires) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 247.3 507.9 Td (30d;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 262.6 507.9 Td (Set) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 273.3 507.9 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 278.0 507.9 Td (far-future) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 304.3 507.9 Td (expiry) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 321.8 507.9 Td (inside) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 338.8 507.9 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 343.5 507.9 Td (static) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 360.0 507.9 Td (location) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 500.6 Td (add_header) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 257.6 500.6 Td (Cache-Control) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 303.7 500.6 Td ("public,) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 332.8 500.6 Td (immutable";) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 372.1 500.6 Td (Mark) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 493.4 Td (fingerprinted) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 256.1 493.4 Td (assets) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 275.0 493.4 Td (as) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 282.7 493.4 Td (cacheable) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 486.2 Td (proxy_cache_path) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 278.1 486.2 Td (/var/cache/nginx) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 479.0 Td (keys_zone=cache:10m) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 288.4 479.0 Td (max_size=1g;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 331.2 479.0 Td (Define) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 349.6 479.0 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 354.2 479.0 Td (proxy) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 370.1 479.0 Td (cache) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 471.8 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 227.9 471.8 Td (http) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 464.6 Td (proxy_cache) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 261.0 464.6 Td (cache;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 283.2 464.6 Td (Turn) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 296.9 464.6 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 306.7 464.6 Td (cache) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 323.5 464.6 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 331.2 464.6 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 340.0 464.6 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 344.7 464.6 Td (location) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 457.4 Td (proxy_cache_valid) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 281.5 457.4 Td (200) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 293.5 457.4 Td (10m;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 308.8 457.4 Td (Cache) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 326.5 457.4 Td (successful) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 356.1 457.4 Td (responses) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 450.2 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 230.5 450.2 Td (ten) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 240.3 450.2 Td (minutes) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 443.0 Td (add_header) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 257.6 443.0 Td (X-Cache-Status) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 307.2 443.0 Td ($upstream_cache_status;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 435.8 Td (Expose) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 242.4 435.8 Td (cache) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 259.2 435.8 Td (hits) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 270.6 435.8 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 281.3 435.8 Td (misses) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 301.8 435.8 Td (while) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 317.9 435.8 Td (debugging) Tj ET
+0.973 0.918 0.859 rg 221.7 400.6 164.4 32.9 re f
+0.886 0.741 0.612 RG 0.6 w 221.7 400.6 164.4 32.9 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 425.1 Td (By) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 235.3 425.1 Td (default,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 256.5 425.1 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 261.1 425.1 Td (block) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 276.5 425.1 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 290.0 425.1 Td (its) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 298.4 425.1 Td (own) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 311.2 425.1 Td (add_header) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 342.2 425.1 Td (directives) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 369.5 425.1 Td (does) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 417.9 Td (not) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 236.4 417.9 Td (inherit) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 254.6 417.9 Td (its) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 263.0 417.9 Td (parent's) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 285.6 417.9 Td (add_header) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 316.6 417.9 Td (directives.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 345.5 417.9 Td (Repeat) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 365.3 417.9 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 410.6 Td (ones) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 240.4 410.6 Td (you) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 251.1 410.6 Td (still) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 262.8 410.6 Td (need,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 278.2 410.6 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 284.9 410.6 Td (use) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 295.6 410.6 Td (add_header_inherit) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 346.2 410.6 Td (merge;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 365.8 410.6 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 403.4 Td (nginx) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 242.0 403.4 Td (1.29.3) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 258.6 403.4 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 269.3 403.4 Td (later.) Tj ET
+0.949 0.953 0.965 rg 218.3 243.3 171.3 145.7 re f
+0.043 0.114 0.227 rg 218.3 378.7 171.3 10.2 re f
+0.969 0.722 0.267 rg 218.3 376.7 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 221.7 382.0 Td (LOGGING) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 369.6 Td (access_log) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 257.6 369.6 Td (/var/log/nginx/access.log) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 344.9 369.6 Td (combined;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 362.4 Td (Write) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 237.3 362.4 Td (access) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 257.1 362.4 Td (logs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 269.4 362.4 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 275.7 362.4 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 285.5 362.4 Td (default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 305.1 362.4 Td (format) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 355.2 Td (access_log) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 257.6 355.2 Td (off;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 272.9 355.2 Td (Disable) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 293.9 355.2 Td (access) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 313.7 355.2 Td (logging) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 333.7 355.2 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 342.6 355.2 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 347.2 355.2 Td (location) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 348.0 Td (error_log) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 254.1 348.0 Td (/var/log/nginx/error.log) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 338.0 348.0 Td (warn;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 356.8 348.0 Td (Set) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 367.5 348.0 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 340.8 Td (error) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 235.6 340.8 Td (log) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 245.0 340.8 Td (file) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 255.0 340.8 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 265.7 340.8 Td (level) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 333.6 Td (log_format) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 257.6 333.6 Td (main) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 272.9 333.6 Td ('$remote_addr) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 319.1 333.6 Td ($status) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 344.7 333.6 Td ("$request") Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 326.4 Td ($request_time';) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 274.7 326.4 Td (Define) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 293.1 326.4 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 297.8 326.4 Td (custom) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 318.7 326.4 Td (format) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 337.8 326.4 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 344.1 326.4 Td (http) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 319.2 Td (access_log) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 257.6 319.2 Td (/var/log/nginx/api.log) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 334.6 319.2 Td (main;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 353.4 319.2 Td (Use) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 365.0 319.2 Td (that) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 312.0 Td (custom) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 242.6 312.0 Td (format) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 304.7 Td (sudo) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 237.0 304.7 Td (tail) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 252.3 304.7 Td (-f) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 260.8 304.7 Td (/var/log/nginx/error.log) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 344.7 304.7 Td (Follow) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 364.7 304.7 Td (errors) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 297.5 Td (live) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 290.3 Td (sudo) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 237.0 290.3 Td (journalctl) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 272.9 290.3 Td (-u) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 281.4 290.3 Td (nginx) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 300.1 290.3 Td (-f) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 308.6 290.3 Td (Follow) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 328.7 290.3 Td (service-level) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 283.1 Td (messages) Tj ET
+0.973 0.918 0.859 rg 221.7 247.9 164.4 32.9 re f
+0.886 0.741 0.612 RG 0.6 w 221.7 247.9 164.4 32.9 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 272.4 Td (Error) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 241.6 272.4 Td (log) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 250.9 272.4 Td (levels) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 267.9 272.4 Td (run) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 277.7 272.4 Td (debug,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 296.1 272.4 Td (info,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 309.1 272.4 Td (notice,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 328.3 272.4 Td (warn,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 344.8 272.4 Td (error,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 360.4 272.4 Td (crit,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 265.2 Td (alert,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 241.8 265.2 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 252.5 265.2 Td (emerg,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 272.1 265.2 Td (from) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 286.1 265.2 Td (most) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 301.0 265.2 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 307.8 265.2 Td (least) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 322.2 265.2 Td (verbose,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 345.7 265.2 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 356.5 265.2 Td (each) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 370.2 265.2 Td (level) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 258.0 Td (includes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 249.7 258.0 Td (everything) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 278.4 258.0 Td (more) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 293.3 258.0 Td (severe.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 313.8 258.0 Td (The) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 325.5 258.0 Td (debug) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 342.2 258.0 Td (level) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 356.2 258.0 Td (needs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 373.0 258.0 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 250.8 Td (build) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 240.6 250.8 Td (configured) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 269.3 250.8 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 282.8 250.8 Td (--with-debug.) Tj ET
+0.949 0.953 0.965 rg 218.3 97.8 171.3 138.4 re f
+0.043 0.114 0.227 rg 218.3 226.1 171.3 10.2 re f
+0.969 0.722 0.267 rg 218.3 224.1 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 221.7 229.3 Td (COMMON VARIABLES) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 217.0 Td ($host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 240.4 217.0 Td (Host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 254.2 217.0 Td (from) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 268.2 217.0 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 277.9 217.0 Td (request) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 298.9 217.0 Td (line,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 311.5 217.0 Td (then) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 324.3 217.0 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 334.1 217.0 Td (Host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 347.9 217.0 Td (header,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 368.4 217.0 Td (then) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 209.8 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 231.4 209.8 Td (matching) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 257.1 209.8 Td (server) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 275.0 209.8 Td (name) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 202.5 Td ($remote_addr) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 264.4 202.5 Td (Client) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 281.4 202.5 Td (IP) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 291.0 202.5 Td (address) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 195.3 Td ($request_uri) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 264.4 195.3 Td (Full) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 276.3 195.3 Td (original) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 297.0 195.3 Td (URI) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 310.6 195.3 Td (including) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 335.3 195.3 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 345.0 195.3 Td (query) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 360.9 195.3 Td (string) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 188.1 Td ($uri) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 237.0 188.1 Td (Current) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 258.0 188.1 Td (URI) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 271.5 188.1 Td (after) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 285.5 188.1 Td (rewrites,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 310.9 188.1 Td (without) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 332.5 188.1 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 342.3 188.1 Td (query) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 358.2 188.1 Td (string) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 180.9 Td ($args) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 240.4 180.9 Td (Query) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 257.2 180.9 Td (string) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 173.7 Td ($scheme) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 247.3 173.7 Td (http) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 259.2 173.7 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 265.9 173.7 Td (https) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 166.5 Td ($request_method) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 274.7 166.5 Td (GET,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 289.8 166.5 Td (POST,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 308.9 166.5 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 319.7 166.5 Td (so) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 327.4 166.5 Td (on) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 159.3 Td ($status) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 247.3 159.3 Td (Response) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 274.1 159.3 Td (status) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 292.0 159.3 Td (code) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 152.1 Td ($request_time) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 267.8 152.1 Td (Request) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 290.7 152.1 Td (duration) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 313.3 152.1 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 319.6 152.1 Td (seconds) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 144.9 Td ($proxy_add_x_forwarded_for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 312.4 144.9 Td (Existing) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 335.5 144.9 Td (X-Forwarded-For) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 137.7 Td (plus) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 234.0 137.7 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 243.8 137.7 Td (client) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 259.9 137.7 Td (address) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 130.5 Td ($upstream_addr) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 271.3 130.5 Td (Backend) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 295.0 130.5 Td (that) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 306.9 130.5 Td (served) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 325.8 130.5 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 335.6 130.5 Td (request) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 123.3 Td ($upstream_response_time) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 302.1 123.3 Td (Backend) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 325.9 123.3 Td (response) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 350.8 123.3 Td (time) Tj ET
+0.973 0.918 0.859 rg 221.7 102.5 164.4 18.5 re f
+0.886 0.741 0.612 RG 0.6 w 221.7 102.5 164.4 18.5 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 112.5 Td (Values) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 246.0 112.5 Td (available) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 270.7 112.5 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 277.0 112.5 Td (log) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 286.3 112.5 Td (formats,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 310.1 112.5 Td (proxy) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 325.9 112.5 Td (headers,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 349.5 112.5 Td (redirects,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 375.8 112.5 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 105.3 Td (conditions.) Tj ET
+0.83 0.83 0.83 RG 0.7 w 34.0 37.0 m 758.0 37.0 l S
+BT /F2 8.20 Tf 0.067 0.067 0.067 rg 0 Tc 34.0 26.0 Td (Damara Carlentine, Founder of Boots On The Ground AI, LLC) Tj ET
+BT /F2 7.80 Tf 0.706 0.290 0.118 rg 0 Tc 589.2 26.0 Td (v1.0 \267 Dec 17, 2026 \267 bootsagentai.com \267 2 / 2) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 34.0 16.0 Td (A) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 41.8 16.0 Td (one-page) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 76.0 16.0 Td (Nginx) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 98.5 16.0 Td (reference) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 134.3 16.0 Td (for) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 146.6 16.0 Td (service) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 174.7 16.0 Td (commands,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 218.2 16.0 Td (server) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 242.9 16.0 Td (and) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 257.7 16.0 Td (location) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 288.1 16.0 Td (blocks,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 315.6 16.0 Td (reverse) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 344.4 16.0 Td (proxying,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 379.0 16.0 Td (TLS,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 399.8 16.0 Td (limits,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 425.2 16.0 Td (caching,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 456.8 16.0 Td (logging,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 486.6 16.0 Td (and) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 501.4 16.0 Td (variables) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 536.0 16.0 Td (to) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 545.4 16.0 Td (reach) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 567.2 16.0 Td (for) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 579.4 16.0 Td (while) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 601.6 16.0 Td (configuring) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 643.1 16.0 Td (a) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 649.6 16.0 Td (site.) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Author (Damara Carlentine, Boots On The Ground AI, LLC) /Title (Nginx \024 Boots field card)
+>>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000022 00000 n 
+0000000071 00000 n 
+0000000635 00000 n 
+0000076632 00000 n 
+0000000136 00000 n 
+0000000233 00000 n 
+0000000335 00000 n 
+0000000440 00000 n 
+0000000535 00000 n 
+0000000804 00000 n 
+0000076801 00000 n 
+0000120394 00000 n 
+
+trailer
+<< /Info 12 0 R /ID [ <e4cc2db59cfbd3567bcbd036e988292e> <e4cc2db59cfbd3567bcbd036e988292e>
+] /Root 1 0 R /Size 13 >> 
+startxref
+120510
+%%EOF

@@ -1,0 +1,1185 @@
+%PDF-1.4
+%Äåòåë§ó ÐÄÆ
+1 0 obj
+<< /Pages 2 0 R /Type /Catalog >>
+endobj
+2 0 obj
+<< /Count 1 /Kids [ 3 0 R ] /Type /Pages >>
+endobj
+4 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Helvetica /Subtype /Type1 /Type /Font
+>>
+endobj
+5 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Helvetica-Bold /Subtype /Type1 /Type
+/Font >>
+endobj
+6 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Helvetica-Oblique /Subtype /Type1
+/Type /Font >>
+endobj
+7 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Courier /Subtype /Type1 /Type /Font
+>>
+endobj
+8 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Courier-Bold /Subtype /Type1 /Type
+/Font >>
+endobj
+3 0 obj
+<< /Contents 9 0 R /Resources << /Font << /F5 8 0 R /F4 7 0 R /F3 6 0 R /F2
+5 0 R /F1 4 0 R >> >> /MediaBox [ 0 0 792 612 ] /Parent 2 0 R /Type /Page
+>>
+endobj
+9 0 obj
+<< /Length 77337 >> 
+stream
+0.043 0.114 0.227 rg 0.0 524.0 792.0 88.0 re f
+0.13 0.22 0.40 RG 0.4 w 0.0 524.0 m 0.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 44.0 524.0 m 44.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 88.0 524.0 m 88.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 132.0 524.0 m 132.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 176.0 524.0 m 176.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 220.0 524.0 m 220.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 264.0 524.0 m 264.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 308.0 524.0 m 308.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 352.0 524.0 m 352.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 396.0 524.0 m 396.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 440.0 524.0 m 440.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 484.0 524.0 m 484.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 528.0 524.0 m 528.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 572.0 524.0 m 572.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 616.0 524.0 m 616.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 660.0 524.0 m 660.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 704.0 524.0 m 704.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 748.0 524.0 m 748.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 0.0 524.0 m 792.0 524.0 l S
+0.13 0.22 0.40 RG 0.4 w 0.0 568.0 m 792.0 568.0 l S
+0.969 0.722 0.267 rg 0.0 521.0 792.0 3.0 re f
+BT /F2 8.50 Tf 0.969 0.722 0.267 rg 1.6 Tc 34.0 592.0 Td (FIELD CARD / SSH CLIENT CONFIG) Tj ET
+BT /F2 8.80 Tf 1 1 1 rg 0 Tc 34.0 578.0 Td (Boots On The Ground AI) Tj ET
+BT /F1 8.80 Tf 0.85 0.89 0.96 rg 0 Tc 137.8 578.0 Td ( \227 Founder, AI Applied Software Engineer \267 25 years experience building enterprise agentic AI systems) Tj ET
+BT /F2 27.00 Tf 1 1 1 rg 0 Tc 34.0 550.0 Td (SSH Config) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 34.0 534.0 Td (Per-host) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 74.2 534.0 Td (settings) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 112.1 534.0 Td (so) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 125.2 534.0 Td (ssh) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 143.3 534.0 Td (myserver) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 187.0 534.0 Td (replaces) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 226.4 534.0 Td (a) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 234.5 534.0 Td (long) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 255.3 534.0 Td (command) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 300.5 534.0 Td (with) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 323.3 534.0 Td (flags.) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 350.3 534.0 Td (Copy) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 375.0 534.0 Td (one) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 393.2 534.0 Td (block) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 419.0 534.0 Td (at) Tj ET
+BT /F2 10.50 Tf 0.969 0.722 0.267 rg 0 Tc 416.7 550.0 Td (Config file > Host / Match block > Directives > ssh -G host > Connect) Tj ET
+0.949 0.953 0.965 rg 34.0 398.4 171.3 109.6 re f
+0.043 0.114 0.227 rg 34.0 497.8 171.3 10.2 re f
+0.969 0.722 0.267 rg 34.0 495.8 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 37.4 501.1 Td (FILE LOCATIONS) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 488.7 Td (~/.ssh/config) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 83.6 488.7 Td (Per-user) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 107.6 488.7 Td (client) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 123.7 488.7 Td (config) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 481.5 Td (/etc/ssh/ssh_config) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 104.1 481.5 Td (System-wide) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 141.0 481.5 Td (client) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 157.1 481.5 Td (config) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 174.5 481.5 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 183.4 481.5 Td (every) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 474.3 Td (user) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 467.1 Td (/etc/ssh/ssh_config.d/*.conf) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 135.0 467.1 Td (System) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 156.9 467.1 Td (drop-ins,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 181.1 467.1 Td (loaded) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 459.9 Td (by) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 45.1 459.9 Td (Include) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 67.5 459.9 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 75.2 459.9 Td (Ubuntu) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 95.0 459.9 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 105.7 459.9 Td (Debian) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 452.6 Td (chmod) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 56.2 452.6 Td (600) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 68.1 452.6 Td (~/.ssh/config) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 114.3 452.6 Td (Recommended) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 154.3 452.6 Td (permissions;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 189.3 452.6 Td (ssh) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 445.4 Td (rejects) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 57.0 445.4 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 61.6 445.4 Td (file) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 71.7 445.4 Td (others) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 89.6 445.4 Td (can) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 100.3 445.4 Td (write) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 438.2 Td (ssh) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 49.3 438.2 Td (-F) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 57.8 438.2 Td (~/alt-config) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 100.6 438.2 Td (host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 115.9 438.2 Td (Use) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 127.5 438.2 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 132.2 438.2 Td (different) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 156.0 438.2 Td (config) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 173.5 438.2 Td (file) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 183.5 438.2 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 431.0 Td (skip) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 49.8 431.0 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 59.5 431.0 Td (defaults) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 423.8 Td (ssh) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 49.3 423.8 Td (-F) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 57.8 423.8 Td (none) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 73.1 423.8 Td (host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 88.5 423.8 Td (Ignore) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 108.3 423.8 Td (every) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 124.1 423.8 Td (config) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 141.6 423.8 Td (file) Tj ET
+0.973 0.918 0.859 rg 37.4 403.0 164.4 18.5 re f
+0.886 0.741 0.612 RG 0.6 w 37.4 403.0 164.4 18.5 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 413.1 Td (ssh) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 53.1 413.1 Td (reads) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 69.0 413.1 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 78.8 413.1 Td (command) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 105.8 413.1 Td (line) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 116.7 413.1 Td (first,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 131.0 413.1 Td (then) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 143.8 413.1 Td (your) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 156.6 413.1 Td (config,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 175.7 413.1 Td (then) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 188.5 413.1 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 405.9 Td (system) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 63.4 405.9 Td (config.) Tj ET
+0.949 0.953 0.965 rg 34.0 310.6 171.3 80.8 re f
+0.043 0.114 0.227 rg 34.0 381.2 171.3 10.2 re f
+0.969 0.722 0.267 rg 34.0 379.2 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 37.4 384.4 Td (INSPECT THE EFFECTIVE CONFIG) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 372.1 Td (ssh) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 49.3 372.1 Td (-G) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 57.8 372.1 Td (host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 73.1 372.1 Td (Print) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 87.6 372.1 Td (every) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 103.4 372.1 Td (option) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 120.9 372.1 Td (that) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 132.8 372.1 Td (applies) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 152.8 372.1 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 159.6 372.1 Td (host,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 174.0 372.1 Td (then) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 186.9 372.1 Td (exit) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 364.9 Td (ssh) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 49.3 364.9 Td (-G) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 57.8 364.9 Td (host) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 73.1 364.9 Td (|) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 78.2 364.9 Td (grep) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 93.5 364.9 Td (-i) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 102.0 364.9 Td (proxyjump) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 134.5 364.9 Td (Check) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 152.2 364.9 Td (one) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 162.9 364.9 Td (option) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 357.7 Td (ssh) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 49.3 357.7 Td (-v) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 57.8 357.7 Td (host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 73.1 357.7 Td (Show) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 89.9 357.7 Td (which) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 107.4 357.7 Td (config) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 124.9 357.7 Td (lines) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 138.9 357.7 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 149.6 357.7 Td (keys) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 163.3 357.7 Td (are) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 173.1 357.7 Td (applied) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 350.4 Td (while) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 53.5 350.4 Td (connecting) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 343.2 Td (ssh) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 49.3 343.2 Td (-o) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 57.8 343.2 Td (User=admin) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 93.7 343.2 Td (host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 109.0 343.2 Td (Override) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 132.6 343.2 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 137.2 343.2 Td (config) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 154.7 343.2 Td (value) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 170.1 343.2 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 179.0 343.2 Td (one) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 336.0 Td (connection) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 328.8 Td (ssh) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 49.3 328.8 Td (-T) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 57.8 328.8 Td (git@github.com) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 107.4 328.8 Td (Test) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 121.2 328.8 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 125.8 328.8 Td (host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 138.6 328.8 Td (without) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 160.3 328.8 Td (opening) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 181.8 328.8 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 186.4 328.8 Td (shell) Tj ET
+0.973 0.918 0.859 rg 37.4 315.3 164.4 11.3 re f
+0.886 0.741 0.612 RG 0.6 w 37.4 315.3 164.4 11.3 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 318.1 Td (Check) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 60.1 318.1 Td (what) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 75.0 318.1 Td (ssh) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 85.7 318.1 Td (will) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 97.4 318.1 Td (use) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 108.1 318.1 Td (before) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 126.1 318.1 Td (you) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 136.8 318.1 Td (connect.) Tj ET
+0.949 0.953 0.965 rg 34.0 201.2 171.3 102.4 re f
+0.043 0.114 0.227 rg 34.0 293.4 171.3 10.2 re f
+0.969 0.722 0.267 rg 34.0 291.4 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 37.4 296.7 Td (HOST PATTERNS) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 284.3 Td (Host) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 52.7 284.3 Td (web) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 64.7 284.3 Td (The) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 76.3 284.3 Td (alias) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 90.3 284.3 Td (web) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 103.1 284.3 Td (only) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 277.1 Td (Host) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 52.7 277.1 Td (web1) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 68.1 277.1 Td (web2) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 83.4 277.1 Td (db) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 91.9 277.1 Td (Any) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 103.6 277.1 Td (of) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 110.3 277.1 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 120.1 277.1 Td (listed) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 136.2 277.1 Td (names) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 269.9 Td (Host) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 52.7 269.9 Td (*.example.com) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 98.9 269.9 Td (Every) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 115.7 269.9 Td (host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 128.5 269.9 Td (under) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 144.4 269.9 Td (example.com) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 262.7 Td (Host) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 52.7 262.7 Td (192.168.1.?) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 92.1 262.7 Td (Single-character) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 136.6 262.7 Td (wildcard) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 255.5 Td (Host) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 52.7 255.5 Td (*.example.com) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 98.9 255.5 Td (!legacy.example.com) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 165.7 255.5 Td (All) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 174.5 255.5 Td (but) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 184.3 255.5 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 248.2 Td (negated) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 59.3 248.2 Td (host) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 241.0 Td (Host) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 52.7 241.0 Td (*) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 57.8 241.0 Td (Every) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 74.6 241.0 Td (host;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 89.0 241.0 Td (put) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 98.8 241.0 Td (it) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 104.2 241.0 Td (at) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 110.9 241.0 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 120.7 241.0 Td (end) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 131.4 241.0 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 140.3 241.0 Td (defaults) Tj ET
+0.973 0.918 0.859 rg 37.4 205.8 164.4 32.9 re f
+0.886 0.741 0.612 RG 0.6 w 37.4 205.8 164.4 32.9 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 230.3 Td (A) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 48.0 230.3 Td (Host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 61.7 230.3 Td (line) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 72.7 230.3 Td (starts) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 89.7 230.3 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 94.4 230.3 Td (block) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 109.8 230.3 Td (that) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 121.6 230.3 Td (runs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 134.5 230.3 Td (until) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 147.5 230.3 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 157.3 230.3 Td (next) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 170.1 230.3 Td (Host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 183.9 230.3 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 223.1 Td (Match) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 60.3 223.1 Td (line.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 72.9 223.1 Td (The) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 84.6 223.1 Td (first) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 97.2 223.1 Td (value) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 112.5 223.1 Td (wins) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 127.0 223.1 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 135.9 223.1 Td (most) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 150.8 223.1 Td (directives;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 215.9 Td (repeated) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 66.4 215.9 Td (IdentityFile) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 100.2 215.9 Td (entries) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 119.8 215.9 Td (accumulate.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 153.1 215.9 Td (Put) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 163.8 215.9 Td (specific) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 208.7 Td (blocks) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 60.8 208.7 Td (above) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 77.6 208.7 Td (general) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 98.1 208.7 Td (ones) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 111.8 208.7 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 122.6 208.7 Td (Host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 136.3 208.7 Td (*) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 141.0 208.7 Td (last.) Tj ET
+0.949 0.953 0.965 rg 34.0 91.8 171.3 102.4 re f
+0.043 0.114 0.227 rg 34.0 184.0 171.3 10.2 re f
+0.969 0.722 0.267 rg 34.0 182.0 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 37.4 187.3 Td (MATCH BLOCKS) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 174.9 Td (Match) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 56.2 174.9 Td (host) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 71.5 174.9 Td (db*) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 83.4 174.9 Td (Hostname) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 111.4 174.9 Td (after) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 125.4 174.9 Td (HostName) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 154.3 174.9 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 160.6 174.9 Td (applied) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 167.7 Td (Match) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 56.2 167.7 Td (originalhost) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 98.9 167.7 Td (db*) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 110.8 167.7 Td (Name) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 127.6 167.7 Td (as) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 135.3 167.7 Td (typed) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 151.2 167.7 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 158.8 167.7 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 168.6 167.7 Td (command) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 160.5 Td (line) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 153.3 Td (Match) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 56.2 153.3 Td (user) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 71.5 153.3 Td (root) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 86.8 153.3 Td (Remote) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 108.8 153.3 Td (user) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 146.0 Td (Match) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 56.2 146.0 Td (localuser) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 88.6 146.0 Td (alice) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 107.4 146.0 Td (Local) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 123.7 146.0 Td (account) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 145.6 146.0 Td (running) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 166.1 146.0 Td (ssh) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 138.8 Td (Match) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 56.2 138.8 Td (host) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 71.5 138.8 Td (*.corp) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 93.7 138.8 Td (exec) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 109.0 138.8 Td ("nc) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 121.0 138.8 Td (-z) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 129.4 138.8 Td (vpn.corp) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 158.5 138.8 Td (22") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 170.4 138.8 Td (Apply) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 186.7 138.8 Td (only) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 131.6 Td (when) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 53.2 131.6 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 57.9 131.6 Td (command) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 84.9 131.6 Td (exits) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 99.4 131.6 Td (0) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 124.4 Td (Match) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 56.2 124.4 Td (all) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 68.1 124.4 Td (Close) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 84.4 124.4 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 89.1 124.4 Td (conditional) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 118.9 124.4 Td (block) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 134.3 124.4 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 145.0 124.4 Td (match) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 162.9 124.4 Td (everything) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 117.2 Td (again) Tj ET
+0.973 0.918 0.859 rg 37.4 96.4 164.4 18.5 re f
+0.886 0.741 0.612 RG 0.6 w 37.4 96.4 164.4 18.5 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 106.5 Td (Match) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 60.3 106.5 Td (applies) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 80.4 106.5 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 85.0 106.5 Td (block) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 100.4 106.5 Td (based) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 117.2 106.5 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 124.9 106.5 Td (conditions,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 154.7 106.5 Td (not) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 164.5 106.5 Td (just) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 175.9 106.5 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 99.3 Td (name.) Tj ET
+0.949 0.953 0.965 rg 218.3 420.0 171.3 88.0 re f
+0.043 0.114 0.227 rg 218.3 497.8 171.3 10.2 re f
+0.969 0.722 0.267 rg 218.3 495.8 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 221.7 501.1 Td (CONNECTION BASICS) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 488.7 Td (HostName) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 250.7 488.7 Td (203.0.113.10) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 293.5 488.7 Td (Real) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 306.7 488.7 Td (hostname) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 333.8 488.7 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 340.5 488.7 Td (IP) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 350.1 488.7 Td (behind) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 368.5 488.7 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 481.5 Td (alias) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 474.3 Td (User) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 237.0 474.3 Td (admin) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 255.8 474.3 Td (Remote) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 277.7 474.3 Td (login) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 291.6 474.3 Td (name) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 467.1 Td (Port) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 237.0 467.1 Td (2222) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 252.3 467.1 Td (Remote) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 274.2 467.1 Td (port;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 287.8 467.1 Td (default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 307.3 467.1 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 313.6 467.1 Td (22) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 459.9 Td (AddressFamily) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 267.8 459.9 Td (inet) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 283.2 459.9 Td (Force) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 300.0 459.9 Td (IPv4) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 315.5 459.9 Td (\(inet6) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 331.9 459.9 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 340.7 459.9 Td (IPv6\)) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 452.6 Td (ConnectTimeout) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 271.3 452.6 Td (10) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 279.7 452.6 Td (Give) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 293.0 452.6 Td (up) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 300.7 452.6 Td (after) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 314.7 452.6 Td (10) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 322.2 452.6 Td (seconds) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 445.4 Td (ConnectionAttempts) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 285.0 445.4 Td (3) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 290.0 445.4 Td (Retry) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 305.9 445.4 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 315.7 445.4 Td (connection) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 345.3 445.4 Td (before) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 363.2 445.4 Td (failing) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 438.2 Td (Compression) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 261.0 438.2 Td (yes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 272.9 438.2 Td (Compress) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 300.9 438.2 Td (traffic) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 318.6 438.2 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 326.3 438.2 Td (slow) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 340.7 438.2 Td (links) Tj ET
+0.973 0.918 0.859 rg 221.7 424.7 164.4 11.3 re f
+0.886 0.741 0.612 RG 0.6 w 221.7 424.7 164.4 11.3 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 427.5 Td (The) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 238.3 427.5 Td (directives) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 265.6 427.5 Td (most) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 280.5 427.5 Td (host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 293.3 427.5 Td (blocks) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 311.7 427.5 Td (need.) Tj ET
+0.949 0.953 0.965 rg 218.3 238.5 171.3 174.5 re f
+0.043 0.114 0.227 rg 218.3 402.8 171.3 10.2 re f
+0.969 0.722 0.267 rg 218.3 400.8 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 221.7 406.1 Td (KEYS AND AUTHENTICATION) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 393.7 Td (IdentityFile) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 264.4 393.7 Td (~/.ssh/id_ed25519_work) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 341.4 393.7 Td (Private) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 361.9 393.7 Td (key) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 372.7 393.7 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 386.5 Td (this) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 233.1 386.5 Td (host) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 379.3 Td (IdentitiesOnly) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 271.3 379.3 Td (yes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 283.2 379.3 Td (Offer) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 298.1 379.3 Td (only) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 310.4 379.3 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 320.2 379.3 Td (configured) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 348.9 379.3 Td (keys,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 364.3 379.3 Td (not) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 372.1 Td (every) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 237.5 372.1 Td (agent) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 253.3 372.1 Td (key) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 364.9 Td (AddKeysToAgent) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 271.3 364.9 Td (yes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 283.2 364.9 Td (Add) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 294.8 364.9 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 304.6 364.9 Td (key) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 315.3 364.9 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 322.1 364.9 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 331.9 364.9 Td (running) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 352.4 364.9 Td (agent) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 368.2 364.9 Td (after) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 357.7 Td (first) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 234.2 357.7 Td (use) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 350.4 Td (CertificateFile) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 274.7 350.4 Td (~/.ssh/id_ed25519-cert.pub) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 365.4 350.4 Td (SSH) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 343.2 Td (certificate) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 250.1 343.2 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 256.8 343.2 Td (present) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 336.0 Td (PreferredAuthentications) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 305.5 336.0 Td (publickey) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 338.0 336.0 Td (Try) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 348.7 336.0 Td (public-key) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 328.8 Td (authentication) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 260.1 328.8 Td (only) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 321.6 Td (PasswordAuthentication) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 298.7 321.6 Td (no) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 307.2 321.6 Td (Disable) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 328.1 321.6 Td (password) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 314.4 Td (authentication;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 261.7 314.4 Td (keyboard-interactive) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 316.5 314.4 Td (prompts) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 339.6 314.4 Td (can) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 350.3 314.4 Td (still) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 361.9 314.4 Td (occur) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 307.2 Td (KbdInteractiveAuthentication) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 319.2 307.2 Td (no) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 327.7 307.2 Td (Disable) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 300.0 Td (keyboard-interactive) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 276.4 300.0 Td (authentication,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 316.5 300.0 Td (including) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 341.2 300.0 Td (its) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 349.6 300.0 Td (password) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 292.8 Td (prompts) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 285.6 Td (IgnoreUnknown) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 267.8 285.6 Td (UseKeychain) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 307.2 285.6 Td (Skip) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 320.4 285.6 Td (options) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 341.0 285.6 Td (that) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 352.8 285.6 Td (this) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 364.3 285.6 Td (ssh) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 278.4 Td (build) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 235.6 278.4 Td (does) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 249.4 278.4 Td (not) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 259.2 278.4 Td (know) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 271.2 Td (UseKeychain) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 261.0 271.2 Td (yes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 272.9 271.2 Td (macOS) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 293.6 271.2 Td (only:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 307.6 271.2 Td (store) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 322.5 271.2 Td (key) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 333.3 271.2 Td (passphrases) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 367.3 271.2 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 373.6 271.2 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 264.0 Td (keychain) Tj ET
+0.973 0.918 0.859 rg 221.7 243.2 164.4 18.5 re f
+0.886 0.741 0.612 RG 0.6 w 221.7 243.2 164.4 18.5 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 253.2 Td (Pick) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 239.9 253.2 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 249.7 253.2 Td (key) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 260.4 253.2 Td (per) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 270.2 253.2 Td (host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 283.0 253.2 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 293.8 253.2 Td (stop) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 306.6 253.2 Td (ssh) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 317.3 253.2 Td (from) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 331.3 253.2 Td (trying) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 347.8 253.2 Td (every) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 363.7 253.2 Td (key) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 374.4 253.2 Td (it) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 246.0 Td (has.) Tj ET
+0.949 0.953 0.965 rg 218.3 121.9 171.3 109.6 re f
+0.043 0.114 0.227 rg 218.3 221.3 171.3 10.2 re f
+0.969 0.722 0.267 rg 218.3 219.3 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 221.7 224.6 Td (JUMP HOSTS) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 212.2 Td (ProxyJump) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 254.1 212.2 Td (bastion) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 279.7 212.2 Td (Connect) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 302.6 212.2 Td (through) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 323.6 212.2 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 333.3 212.2 Td (bastion) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 353.9 212.2 Td (alias) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 205.0 Td (ProxyJump) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 254.1 205.0 Td (admin@bastion.example.com:2222) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 358.6 205.0 Td (Jump) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 197.8 Td (host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 234.5 197.8 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 248.0 197.8 Td (user) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 260.8 197.8 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 271.5 197.8 Td (port) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 190.6 Td (ProxyJump) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 254.1 190.6 Td (bastion1,bastion2) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 314.0 190.6 Td (Chain) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 330.3 190.6 Td (several) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 350.8 190.6 Td (jump) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 365.3 190.6 Td (hosts) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 381.1 190.6 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 183.4 Td (order) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 176.2 Td (ProxyJump) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 254.1 176.2 Td (none) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 269.5 176.2 Td (Disable) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 290.4 176.2 Td (jumping;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 314.2 176.2 Td (place) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 329.6 176.2 Td (this) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 341.0 176.2 Td (before) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 359.0 176.2 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 169.0 Td (matching) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 247.3 169.0 Td (broader) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 268.3 169.0 Td (block) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 161.8 Td (ProxyCommand) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 264.4 161.8 Td (ssh) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 276.3 161.8 Td (-W) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 284.8 161.8 Td (%h:%p) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 303.6 161.8 Td (bastion) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 329.2 161.8 Td (Older) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 344.6 161.8 Td (equivalent) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 372.8 161.8 Td (of) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 154.5 Td (ProxyJump) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 147.3 Td (ssh) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 233.6 147.3 Td (-J) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 242.0 147.3 Td (bastion) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 267.7 147.3 Td (internal) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 296.7 147.3 Td (Same) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 313.5 147.3 Td (jump) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 327.9 147.3 Td (from) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 341.9 147.3 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 351.7 147.3 Td (command) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 140.1 Td (line) Tj ET
+0.973 0.918 0.859 rg 221.7 126.6 164.4 11.3 re f
+0.886 0.741 0.612 RG 0.6 w 221.7 126.6 164.4 11.3 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 129.4 Td (Reach) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 244.4 129.4 Td (private) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 263.9 129.4 Td (hosts) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 279.8 129.4 Td (through) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 300.8 129.4 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 305.4 129.4 Td (bastion.) Tj ET
+0.949 0.953 0.965 rg 218.3 48.5 171.3 66.4 re f
+0.043 0.114 0.227 rg 218.3 104.7 171.3 10.2 re f
+0.969 0.722 0.267 rg 218.3 102.7 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 221.7 108.0 Td (KEEPALIVES) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 95.6 Td (ServerAliveInterval) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 288.4 95.6 Td (60) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 296.9 95.6 Td (Send) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 311.6 95.6 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 316.2 95.6 Td (keepalive) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 342.3 95.6 Td (after) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 356.3 95.6 Td (60) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 363.8 95.6 Td (seconds) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 88.4 Td (without) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 243.3 88.4 Td (server) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 261.3 88.4 Td (data) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 81.2 Td (ServerAliveCountMax) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 288.4 81.2 Td (3) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 293.5 81.2 Td (Disconnect) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 324.0 81.2 Td (after) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 338.0 81.2 Td (3) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 342.5 81.2 Td (unanswered) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 74.0 Td (keepalives) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 66.8 Td (TCPKeepAlive) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 264.4 66.8 Td (yes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 276.3 66.8 Td (TCP-level) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 304.3 66.8 Td (keepalives;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 335.0 66.8 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 342.7 66.8 Td (by) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 350.4 66.8 Td (default) Tj ET
+0.973 0.918 0.859 rg 221.7 53.2 164.4 11.3 re f
+0.886 0.741 0.612 RG 0.6 w 221.7 53.2 164.4 11.3 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 56.0 Td (Stop) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 240.4 56.0 Td (idle) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 251.4 56.0 Td (sessions) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 275.8 56.0 Td (from) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 289.8 56.0 Td (being) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 305.2 56.0 Td (dropped) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 327.1 56.0 Td (by) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 334.8 56.0 Td (NAT) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 348.3 56.0 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 355.1 56.0 Td (firewalls.) Tj ET
+0.949 0.953 0.965 rg 402.5 405.6 171.3 102.4 re f
+0.043 0.114 0.227 rg 402.5 497.8 171.3 10.2 re f
+0.969 0.722 0.267 rg 402.5 495.8 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 405.9 501.1 Td (MULTIPLEXING) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 488.7 Td (ControlMaster) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 452.1 488.7 Td (auto) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 467.4 488.7 Td (Open) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 482.1 488.7 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 486.8 488.7 Td (master) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 506.8 488.7 Td (connection,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 538.0 488.7 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 544.8 488.7 Td (reuse) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 560.6 488.7 Td (an) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 481.5 Td (existing) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 428.0 481.5 Td (one) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 474.3 Td (ControlPath) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 445.2 474.3 Td (~/.ssh/cm-%C) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 488.0 474.3 Td (Socket) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 507.8 474.3 Td (path;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 522.2 474.3 Td (%C) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 530.9 474.3 Td (keeps) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 547.6 474.3 Td (it) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 553.0 474.3 Td (short) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 467.1 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 416.6 467.1 Td (unique) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 459.9 Td (ControlPersist) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 455.5 459.9 Td (10m) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 467.4 459.9 Td (Keep) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 482.1 459.9 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 491.9 459.9 Td (master) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 511.9 459.9 Td (open) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 525.7 459.9 Td (10) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 533.1 459.9 Td (minutes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 555.8 459.9 Td (after) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 452.6 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 415.7 452.6 Td (last) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 427.1 452.6 Td (session) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 445.4 Td (ssh) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 417.8 445.4 Td (-O) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 426.3 445.4 Td (check) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 445.1 445.4 Td (host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 460.4 445.4 Td (Check) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 478.1 445.4 Td (whether) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 501.2 445.4 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 505.9 445.4 Td (master) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 525.9 445.4 Td (connection) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 555.5 445.4 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 438.2 Td (running) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 431.0 Td (ssh) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 417.8 431.0 Td (-O) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 426.3 431.0 Td (exit) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 441.6 431.0 Td (host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 457.0 431.0 Td (Close) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 473.3 431.0 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 483.1 431.0 Td (master) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 503.1 431.0 Td (connection) Tj ET
+0.973 0.918 0.859 rg 405.9 410.2 164.4 18.5 re f
+0.886 0.741 0.612 RG 0.6 w 405.9 410.2 164.4 18.5 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 420.3 Td (Reuse) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 428.6 420.3 Td (one) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 439.3 420.3 Td (TCP) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 452.8 420.3 Td (connection) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 482.4 420.3 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 491.3 420.3 Td (later) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 504.8 420.3 Td (sessions) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 529.3 420.3 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 536.0 420.3 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 545.8 420.3 Td (same) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 413.1 Td (host.) Tj ET
+0.949 0.953 0.965 rg 402.5 274.6 171.3 124.0 re f
+0.043 0.114 0.227 rg 402.5 388.4 171.3 10.2 re f
+0.969 0.722 0.267 rg 402.5 386.4 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 405.9 391.7 Td (PORT FORWARDING) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 379.3 Td (LocalForward) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 448.7 379.3 Td (8080) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 464.0 379.3 Td (localhost:80) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 506.8 379.3 Td (Local) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 523.1 379.3 Td (port) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 535.0 379.3 Td (8080) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 548.2 379.3 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 555.0 379.3 Td (port) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 372.1 Td (80) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 413.4 372.1 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 421.0 372.1 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 430.8 372.1 Td (remote) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 450.9 372.1 Td (side) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 364.9 Td (LocalForward) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 448.7 364.9 Td (3307) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 464.0 364.9 Td (db.internal:3306) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 520.5 364.9 Td (Reach) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 538.2 364.9 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 542.8 364.9 Td (host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 555.7 364.9 Td (that) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 357.7 Td (only) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 418.3 357.7 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 428.0 357.7 Td (server) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 446.0 357.7 Td (can) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 456.7 357.7 Td (see) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 350.4 Td (RemoteForward) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 452.1 350.4 Td (9000) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 467.4 350.4 Td (localhost:3000) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 517.0 350.4 Td (Remote) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 538.9 350.4 Td (port) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 550.8 350.4 Td (9000) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 564.1 350.4 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 343.2 Td (local) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 419.9 343.2 Td (port) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 431.8 343.2 Td (3000) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 336.0 Td (DynamicForward) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 455.5 336.0 Td (1080) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 470.9 336.0 Td (SOCKS) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 492.3 336.0 Td (proxy) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 508.1 336.0 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 515.8 336.0 Td (local) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 529.8 336.0 Td (port) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 541.7 336.0 Td (1080) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 328.8 Td (ExitOnForwardFailure) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 476.1 328.8 Td (yes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 488.0 328.8 Td (Abort) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 503.8 328.8 Td (if) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 509.2 328.8 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 513.9 328.8 Td (forward) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 536.0 328.8 Td (cannot) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 554.9 328.8 Td (be) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 321.6 Td (set) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 415.7 321.6 Td (up) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 314.4 Td (ForwardAgent) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 448.7 314.4 Td (yes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 460.6 314.4 Td (Forward) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 484.6 314.4 Td (your) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 497.4 314.4 Td (agent;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 514.9 314.4 Td (set) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 524.7 314.4 Td (it) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 530.0 314.4 Td (only) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 542.4 314.4 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 551.2 314.4 Td (trusted) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 307.2 Td (hosts) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 300.0 Td (ForwardX11) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 441.8 300.0 Td (yes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 453.7 300.0 Td (Forward) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 477.7 300.0 Td (X11) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 489.1 300.0 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 498.0 300.0 Td (GUI) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 511.5 300.0 Td (applications) Tj ET
+0.973 0.918 0.859 rg 405.9 279.2 164.4 18.5 re f
+0.886 0.741 0.612 RG 0.6 w 405.9 279.2 164.4 18.5 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 289.3 Td (Set) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 421.6 289.3 Td (up) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 429.3 289.3 Td (tunnels) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 449.8 289.3 Td (every) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 465.7 289.3 Td (time) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 479.2 289.3 Td (you) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 489.9 289.3 Td (connect) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 511.8 289.3 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 518.6 289.3 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 523.2 289.3 Td (host.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 282.1 Td (ForwardAgent:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 451.7 282.1 Td (set) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 461.5 282.1 Td (it) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 466.8 282.1 Td (only) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 479.2 282.1 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 488.0 282.1 Td (trusted) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 508.1 282.1 Td (hosts.) Tj ET
+0.949 0.953 0.965 rg 402.5 129.1 171.3 138.4 re f
+0.043 0.114 0.227 rg 402.5 257.4 171.3 10.2 re f
+0.969 0.722 0.267 rg 402.5 255.4 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 405.9 260.6 Td (HOST KEY CHECKING) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 248.2 Td (StrictHostKeyChecking) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 479.5 248.2 Td (ask) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 491.4 248.2 Td (Prompt) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 512.4 248.2 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 521.2 248.2 Td (new) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 534.1 248.2 Td (hosts;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 551.5 248.2 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 241.0 Td (default) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 233.8 Td (StrictHostKeyChecking) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 479.5 233.8 Td (accept-new) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 515.4 233.8 Td (Trust) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 531.3 233.8 Td (new) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 544.1 233.8 Td (hosts,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 226.6 Td (still) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 417.6 226.6 Td (refuse) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 435.5 226.6 Td (changed) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 458.3 226.6 Td (keys) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 219.4 Td (StrictHostKeyChecking) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 479.5 219.4 Td (yes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 491.4 219.4 Td (Refuse) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 511.2 219.4 Td (any) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 521.9 219.4 Td (host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 534.8 219.4 Td (not) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 544.6 219.4 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 212.2 Td (known_hosts) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 205.0 Td (UserKnownHostsFile) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 469.2 205.0 Td (~/.ssh/known_hosts_lab) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 546.3 205.0 Td (Separate) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 197.8 Td (known_hosts) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 442.0 197.8 Td (file) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 452.0 197.8 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 460.9 197.8 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 465.6 197.8 Td (group) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 481.4 197.8 Td (of) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 488.2 197.8 Td (hosts) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 190.6 Td (UserKnownHostsFile) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 469.2 190.6 Td (/dev/null) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 501.7 190.6 Td (Do) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 510.3 190.6 Td (not) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 520.1 190.6 Td (record) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 538.1 190.6 Td (keys;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 553.4 190.6 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 183.4 Td (throwaway) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 437.1 183.4 Td (VMs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 450.9 183.4 Td (only) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 176.2 Td (HashKnownHosts) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 455.5 176.2 Td (yes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 467.4 176.2 Td (Hash) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 482.1 176.2 Td (hostnames) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 512.2 176.2 Td (written) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 532.9 176.2 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 169.0 Td (known_hosts) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 161.8 Td (UpdateHostKeys) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 455.5 161.8 Td (yes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 467.4 161.8 Td (Accept) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 487.2 161.8 Td (additional) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 514.0 161.8 Td (keys) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 527.8 161.8 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 537.6 161.8 Td (server) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 154.5 Td (announces) Tj ET
+0.973 0.918 0.859 rg 405.9 133.8 164.4 18.5 re f
+0.886 0.741 0.612 RG 0.6 w 405.9 133.8 164.4 18.5 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 143.8 Td (Control) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 431.4 143.8 Td (how) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 444.2 143.8 Td (ssh) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 454.9 143.8 Td (treats) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 472.0 143.8 Td (new) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 484.8 143.8 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 495.5 143.8 Td (changed) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 518.3 143.8 Td (server) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 536.3 143.8 Td (keys.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 136.6 Td (UserKnownHostsFile) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 468.2 136.6 Td (/dev/null) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 492.5 136.6 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 498.8 136.6 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 507.6 136.6 Td (throwaway) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 538.8 136.6 Td (VMs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 552.6 136.6 Td (only.) Tj ET
+0.949 0.953 0.965 rg 586.8 398.4 171.3 109.6 re f
+0.043 0.114 0.227 rg 586.8 497.8 171.3 10.2 re f
+0.969 0.722 0.267 rg 586.8 495.8 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 590.1 501.1 Td (SESSION AND ENVIRONMENT) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 488.7 Td (RemoteCommand) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 636.3 488.7 Td (tmux) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 651.7 488.7 Td (new) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 663.6 488.7 Td (-A) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 672.1 488.7 Td (-s) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 680.6 488.7 Td (main) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 695.9 488.7 Td (Run) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 707.6 488.7 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 712.2 488.7 Td (command) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 481.5 Td (instead) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 610.7 481.5 Td (of) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 617.4 481.5 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 622.1 481.5 Td (login) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 636.1 481.5 Td (shell) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 474.3 Td (RequestTTY) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 626.1 474.3 Td (yes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 638.0 474.3 Td (Allocate) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 661.0 474.3 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 665.7 474.3 Td (terminal;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 690.6 474.3 Td (needed) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 710.4 474.3 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 467.1 Td (RemoteCommand) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 638.4 467.1 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 647.2 467.1 Td (interactive) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 676.6 467.1 Td (tools) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 459.9 Td (SetEnv) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 612.3 459.9 Td (APP_ENV=prod) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 655.1 459.9 Td (Send) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 669.8 459.9 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 674.4 459.9 Td (variable;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 698.2 459.9 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 708.0 459.9 Td (server) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 725.9 459.9 Td (must) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 452.6 Td (allow) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 606.2 452.6 Td (it) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 611.6 452.6 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 625.1 452.6 Td (AcceptEnv) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 445.4 Td (SendEnv) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 615.8 445.4 Td (LANG) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 631.1 445.4 Td (LC_*) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 646.5 445.4 Td (Pass) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 661.1 445.4 Td (local) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 675.1 445.4 Td (variables) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 700.3 445.4 Td (by) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 708.0 445.4 Td (name) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 438.2 Td (LogLevel) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 619.2 438.2 Td (ERROR) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 638.0 438.2 Td (Hide) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 651.3 438.2 Td (warnings;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 678.5 438.2 Td (DEBUG) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 700.0 438.2 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 708.8 438.2 Td (troubleshooting) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 431.0 Td (Include) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 615.8 431.0 Td (~/.ssh/config.d/*) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 675.7 431.0 Td (Load) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 690.3 431.0 Td (more) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 705.3 431.0 Td (files;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 719.9 431.0 Td (put) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 729.7 431.0 Td (it) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 735.1 431.0 Td (at) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 741.9 431.0 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 423.8 Td (top) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 599.9 423.8 Td (of) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 606.7 423.8 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 616.5 423.8 Td (file) Tj ET
+0.973 0.918 0.859 rg 590.1 403.0 164.4 18.5 re f
+0.886 0.741 0.612 RG 0.6 w 590.1 403.0 164.4 18.5 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 413.1 Td (Change) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 615.9 413.1 Td (what) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 630.8 413.1 Td (happens) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 653.6 413.1 Td (after) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 667.6 413.1 Td (you) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 678.3 413.1 Td (log) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 687.7 413.1 Td (in.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 695.6 413.1 Td (Include) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 718.0 413.1 Td (goes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 731.7 413.1 Td (at) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 738.5 413.1 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 405.9 Td (top) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 604.9 405.9 Td (of) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 611.7 405.9 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 621.5 405.9 Td (file.) Tj ET
+0.949 0.953 0.965 rg 586.8 281.8 171.3 109.6 re f
+0.043 0.114 0.227 rg 586.8 381.2 171.3 10.2 re f
+0.969 0.722 0.267 rg 586.8 379.2 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 590.1 384.4 Td (TOKENS) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 372.1 Td (%h) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 598.6 372.1 Td (Remote) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 620.5 372.1 Td (hostname) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 647.6 372.1 Td (after) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 661.6 372.1 Td (HostName) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 364.9 Td (%n) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 598.6 364.9 Td (Hostname) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 626.6 364.9 Td (as) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 634.3 364.9 Td (typed) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 650.1 364.9 Td (on) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 657.8 364.9 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 667.6 364.9 Td (command) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 694.7 364.9 Td (line) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 357.7 Td (%p) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 598.6 357.7 Td (Remote) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 620.5 357.7 Td (port) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 350.4 Td (%r) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 598.6 350.4 Td (Remote) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 620.5 350.4 Td (user) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 343.2 Td (%u) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 598.6 343.2 Td (Local) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 614.9 343.2 Td (user) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 336.0 Td (%d) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 598.6 336.0 Td (Local) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 614.9 336.0 Td (home) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 630.8 336.0 Td (directory) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 328.8 Td (%C) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 598.6 328.8 Td (Hash) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 613.3 328.8 Td (of) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 620.1 328.8 Td (local) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 634.1 328.8 Td (host,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 648.5 328.8 Td (remote) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 668.6 328.8 Td (host,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 683.0 328.8 Td (port,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 696.5 328.8 Td (remote) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 716.6 328.8 Td (user,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 731.0 328.8 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 321.6 Td (jump-host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 617.9 321.6 Td (setting) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 314.4 Td (%%) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 598.6 314.4 Td (A) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 604.2 314.4 Td (literal) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 621.0 314.4 Td (%) Tj ET
+0.973 0.918 0.859 rg 590.1 286.4 164.4 25.7 re f
+0.886 0.741 0.612 RG 0.6 w 590.1 286.4 164.4 25.7 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 303.7 Td (Expanded) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 622.0 303.7 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 628.2 303.7 Td (ControlPath,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 662.5 303.7 Td (IdentityFile,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 697.9 303.7 Td (RemoteCommand,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 296.5 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 605.9 296.5 Td (similar) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 625.7 296.5 Td (directives.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 654.6 296.5 Td (Supported) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 682.5 296.5 Td (tokens) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 701.4 296.5 Td (vary) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 714.2 296.5 Td (by) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 721.9 296.5 Td (directive.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 289.3 Td (ProxyCommand) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 638.3 289.3 Td (accepts) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 660.2 289.3 Td (only) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 672.5 289.3 Td (%%,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 681.8 289.3 Td (%h,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 691.2 289.3 Td (%n,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 700.5 289.3 Td (%p,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 709.8 289.3 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 720.5 289.3 Td (%r.) Tj ET
+0.949 0.953 0.965 rg 586.8 164.1 171.3 110.7 re f
+0.043 0.114 0.227 rg 586.8 264.6 171.3 10.2 re f
+0.969 0.722 0.267 rg 586.8 262.6 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 590.1 267.8 Td (TROUBLESHOOTING) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 255.5 Td (Bad) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 602.1 255.5 Td (owner) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 620.8 255.5 Td (or) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 629.3 255.5 Td (permissions) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 668.6 255.5 Td (on) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 677.1 255.5 Td (~/.ssh/config) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 723.3 255.5 Td (Check) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 248.2 Td (ownership) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 618.8 248.2 Td (with) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 632.3 248.2 Td (ls) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 638.6 248.2 Td (-l) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 644.0 248.2 Td (~/.ssh/config;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 681.0 248.2 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 690.8 248.2 Td (owner) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 708.8 248.2 Td (must) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 723.7 248.2 Td (be) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 731.4 248.2 Td (you) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 742.1 248.2 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 241.0 Td (root.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 603.7 241.0 Td (Fix) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 613.9 241.0 Td (incorrect) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 638.6 241.0 Td (ownership,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 668.9 241.0 Td (then) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 681.7 241.0 Td (run) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 691.5 241.0 Td (chmod) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 710.4 241.0 Td (600) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 720.8 241.0 Td (~/.ssh/config) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 233.8 Td (Bad) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 602.1 233.8 Td (configuration) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 648.2 233.8 Td (option) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 670.4 233.8 Td (Typo,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 686.8 233.8 Td (or) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 693.5 233.8 Td (an) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 701.2 233.8 Td (option) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 718.7 233.8 Td (this) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 730.1 233.8 Td (ssh) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 226.6 Td (version) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 610.7 226.6 Td (lacks;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 627.7 226.6 Td (see) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 638.4 226.6 Td (man) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 651.2 226.6 Td (ssh_config) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 219.4 Td (Option) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 612.3 219.4 Td (is) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 620.8 219.4 Td (ignored) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 646.5 219.4 Td (An) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 655.1 219.4 Td (earlier) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 673.3 219.4 Td (block) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 688.6 219.4 Td (set) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 698.4 219.4 Td (it) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 703.8 219.4 Td (first;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 718.0 219.4 Td (check) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 734.8 219.4 Td (ssh) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 745.5 219.4 Td (-G) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 212.2 Td (host) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 205.0 Td (Too) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 602.1 205.0 Td (many) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 617.4 205.0 Td (authentication) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 667.0 205.0 Td (failures) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 696.1 205.0 Td (Add) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 707.7 205.0 Td (IdentitiesOnly) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 197.8 Td (yes) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 600.9 197.8 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 611.6 197.8 Td (an) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 619.3 197.8 Td (IdentityFile) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 190.6 Td (Permission) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 626.1 190.6 Td (denied) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 648.2 190.6 Td (\(publickey\)) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 687.6 190.6 Td (ssh) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 698.3 190.6 Td (-v) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 705.1 190.6 Td (host) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 717.9 190.6 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 728.6 190.6 Td (look) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 740.9 190.6 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 183.4 Td (Offering) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 612.8 183.4 Td (public) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 629.8 183.4 Td (key) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 176.2 Td (too) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 602.1 176.2 Td (long) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 617.4 176.2 Td (for) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 629.3 176.2 Td (Unix) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 644.7 176.2 Td (domain) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 666.9 176.2 Td (socket) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 689.0 176.2 Td (Shorten) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 711.0 176.2 Td (ControlPath;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 745.2 176.2 Td (use) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 169.0 Td (%C) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 598.8 169.0 Td (instead) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 619.3 169.0 Td (of) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 626.0 169.0 Td (%r@%h:%p) Tj ET
+0.83 0.83 0.83 RG 0.7 w 34.0 32.0 m 758.0 32.0 l S
+BT /F2 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 34.0 20.0 Td (Boots On The Ground AI \267 Network field card) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 210.9 20.0 Td (Verify) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 234.1 20.0 Td (the) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 247.3 20.0 Td (effective) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 280.0 20.0 Td (settings) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 309.9 20.0 Td (before) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 333.7 20.0 Td (connecting;) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 375.0 20.0 Td (for) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 386.9 20.0 Td (most) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 406.7 20.0 Td (directives,) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 444.9 20.0 Td (the) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 458.0 20.0 Td (first) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 474.8 20.0 Td (value) Tj ET
+BT /F1 7.50 Tf 0.42 0.42 0.42 rg 0 Tc 495.2 20.0 Td (wins.) Tj ET
+BT /F2 7.50 Tf 0.706 0.290 0.118 rg 0 Tc 678.6 20.0 Td (v1 \267 bootsagentai.com) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Author (Boots On The Ground AI) /Title (SSH Config \024 Boots field card)
+>>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000022 00000 n 
+0000000071 00000 n 
+0000000629 00000 n 
+0000000130 00000 n 
+0000000227 00000 n 
+0000000329 00000 n 
+0000000434 00000 n 
+0000000529 00000 n 
+0000000797 00000 n 
+0000078188 00000 n 
+
+trailer
+<< /Info 10 0 R /ID [ <fd02237b4833fa02881b1eb8c18c2761> <fd02237b4833fa02881b1eb8c18c2761>
+] /Root 1 0 R /Size 11 >> 
+startxref
+78285
+%%EOF

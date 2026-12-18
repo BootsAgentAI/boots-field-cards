@@ -1,0 +1,951 @@
+%PDF-1.4
+%Äåòåë§ó ÐÄÆ
+1 0 obj
+<< /Pages 2 0 R /Type /Catalog >>
+endobj
+2 0 obj
+<< /Count 1 /Kids [ 3 0 R ] /Type /Pages >>
+endobj
+4 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Helvetica /Subtype /Type1 /Type /Font
+>>
+endobj
+5 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Helvetica-Bold /Subtype /Type1 /Type
+/Font >>
+endobj
+6 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Helvetica-Oblique /Subtype /Type1
+/Type /Font >>
+endobj
+7 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Courier /Subtype /Type1 /Type /Font
+>>
+endobj
+8 0 obj
+<< /Encoding /WinAnsiEncoding /BaseFont /Courier-Bold /Subtype /Type1 /Type
+/Font >>
+endobj
+3 0 obj
+<< /Contents 9 0 R /Resources << /Font << /F5 8 0 R /F4 7 0 R /F3 6 0 R /F2
+5 0 R /F1 4 0 R >> >> /MediaBox [ 0 0 792 612 ] /Parent 2 0 R /Type /Page
+>>
+endobj
+9 0 obj
+<< /Length 61541 >> 
+stream
+0.043 0.114 0.227 rg 0.0 524.0 792.0 88.0 re f
+0.13 0.22 0.40 RG 0.4 w 0.0 524.0 m 0.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 44.0 524.0 m 44.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 88.0 524.0 m 88.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 132.0 524.0 m 132.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 176.0 524.0 m 176.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 220.0 524.0 m 220.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 264.0 524.0 m 264.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 308.0 524.0 m 308.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 352.0 524.0 m 352.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 396.0 524.0 m 396.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 440.0 524.0 m 440.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 484.0 524.0 m 484.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 528.0 524.0 m 528.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 572.0 524.0 m 572.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 616.0 524.0 m 616.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 660.0 524.0 m 660.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 704.0 524.0 m 704.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 748.0 524.0 m 748.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 0.0 524.0 m 792.0 524.0 l S
+0.13 0.22 0.40 RG 0.4 w 0.0 568.0 m 792.0 568.0 l S
+0.969 0.722 0.267 rg 0.0 521.0 792.0 3.0 re f
+BT /F2 8.50 Tf 0.969 0.722 0.267 rg 1.6 Tc 34.0 592.0 Td (FIELD CARD / TERMINAL PLAYBOOK) Tj ET
+BT /F2 8.80 Tf 1 1 1 rg 0 Tc 34.0 578.0 Td (Boots On The Ground AI) Tj ET
+BT /F1 8.80 Tf 0.85 0.89 0.96 rg 0 Tc 137.8 578.0 Td ( \227 Founder, AI Applied Software Engineer \267 25 years experience building enterprise agentic AI systems) Tj ET
+BT /F2 27.00 Tf 1 1 1 rg 0 Tc 34.0 550.0 Td (Zsh Terminal Playbook) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 34.0 534.0 Td (Your) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 57.2 534.0 Td (terminal) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 96.2 534.0 Td (shortcuts) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 139.9 534.0 Td (on) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 153.0 534.0 Td (one) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 171.1 534.0 Td (page) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 194.2 534.0 Td (\227) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 202.3 534.0 Td (find) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 221.6 534.0 Td (the) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 238.1 534.0 Td (alias,) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 264.4 534.0 Td (check) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 292.6 534.0 Td (its) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 306.8 534.0 Td (expansion,) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 355.6 534.0 Td (type) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 377.2 534.0 Td (it,) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 389.1 534.0 Td (and) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 407.2 534.0 Td (keep) Tj ET
+BT /F2 10.50 Tf 0.969 0.722 0.267 rg 0 Tc 374.2 550.0 Td (Navigate > Guides > Dev Shortcuts > n8n > Homebrew & Gemini > Credentials) Tj ET
+0.949 0.953 0.965 rg 34.0 426.1 171.3 81.9 re f
+0.043 0.114 0.227 rg 34.0 497.8 171.3 10.2 re f
+0.969 0.722 0.267 rg 34.0 495.8 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 37.4 501.1 Td (ZSH INIT & NPM PATH) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 488.7 Td (fpath=\(/usr/share/zsh/functions) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 481.5 Td (/usr/share/zsh/vendor-functions) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 145.3 481.5 Td ($fpath\)) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 170.9 481.5 Td (Add) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 182.5 481.5 Td (default) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 474.3 Td (Zsh) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 49.1 474.3 Td (function) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 71.7 474.3 Td (paths) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 467.1 Td (autoload) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 66.4 467.1 Td (-U) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 74.9 467.1 Td (compinit) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 104.0 467.1 Td (Initialize) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 130.3 467.1 Td (Zsh) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 142.0 467.1 Td (completion) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 172.3 467.1 Td (system) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 193.2 467.1 Td (\227) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 459.9 Td (followed) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 61.6 459.9 Td (by) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 69.3 459.9 Td (compinit) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 452.6 Td (compinit) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 66.4 452.6 Td (Initialize) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 92.8 452.6 Td (Zsh) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 104.4 452.6 Td (completion) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 134.7 452.6 Td (system) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 155.7 452.6 Td (\227) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 160.4 452.6 Td (after) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 174.4 452.6 Td (autoload) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 445.4 Td (-U) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 45.1 445.4 Td (compinit) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 438.2 Td (export) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 59.6 438.2 Td (PATH="$PATH:$\(npm) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 119.5 438.2 Td (config) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 141.7 438.2 Td (get) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 153.6 438.2 Td (prefix\)/bin") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 37.4 431.0 Td (Appends) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 61.2 431.0 Td ($\(npm) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 79.1 431.0 Td (config) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 96.6 431.0 Td (get) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 106.4 431.0 Td (prefix\)/bin) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 134.8 431.0 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 141.6 431.0 Td (PATH) Tj ET
+0.949 0.953 0.965 rg 34.0 316.7 171.3 102.4 re f
+0.043 0.114 0.227 rg 34.0 408.9 171.3 10.2 re f
+0.969 0.722 0.267 rg 34.0 406.9 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 37.4 412.2 Td (NAVIGATION & GUIDES) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 399.8 Td (projects) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 66.4 399.8 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 71.1 399.8 Td (cd) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 78.8 399.8 Td (~/Projects) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 107.5 399.8 Td (\227) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 112.1 399.8 Td (quick) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 127.5 399.8 Td (navigation) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 155.7 399.8 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 162.5 399.8 Td (Projects) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 186.0 399.8 Td (folder) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 392.6 Td (guide) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 56.2 392.6 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 60.8 392.6 Td (cat) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 70.6 392.6 Td (~/terminal-playbook.md) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 133.8 392.6 Td (|) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 137.0 392.6 Td (less) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 385.4 Td (playbook) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 66.4 385.4 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 71.1 385.4 Td (cat) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 80.9 385.4 Td (~/terminal-playbook.md) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 144.1 385.4 Td (|) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 147.3 385.4 Td (less) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 378.2 Td (dockerguide) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 76.7 378.2 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 81.4 378.2 Td (cat) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 91.2 378.2 Td (~/docker-quickstart.md) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 153.2 378.2 Td (|) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 156.4 378.2 Td (less) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 371.0 Td (autoguide) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 69.9 371.0 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 74.5 371.0 Td (cat) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 84.3 371.0 Td (~/automation-guide.md) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 145.9 371.0 Td (|) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 149.1 371.0 Td (less) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 363.8 Td (socialguide) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 76.7 363.8 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 81.4 363.8 Td (cat) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 91.2 363.8 Td (~/social-media-automation.md) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 172.3 363.8 Td (|) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 175.5 363.8 Td (less) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 356.6 Td (starthere) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 69.9 356.6 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 74.5 356.6 Td (cat) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 84.3 356.6 Td (~/START-HERE.md) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 138.6 356.6 Td (|) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 141.9 356.6 Td (less) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 349.4 Td (quickstart) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 73.3 349.4 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 78.0 349.4 Td (cat) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 87.8 349.4 Td (~/START-HERE.md) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 142.1 349.4 Td (|) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 145.3 349.4 Td (less) Tj ET
+0.973 0.918 0.859 rg 37.4 321.4 164.4 25.7 re f
+0.886 0.741 0.612 RG 0.6 w 37.4 321.4 164.4 25.7 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 338.6 Td (Duplicates) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 71.5 338.6 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 77.8 338.6 Td (source:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 98.3 338.6 Td (guide) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 113.7 338.6 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 118.4 338.6 Td (playbook) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 331.4 Td (\(~/terminal-playbook.md\);) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 111.4 331.4 Td (starthere) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 136.6 331.4 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 141.2 331.4 Td (quickstart) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 324.2 Td (\(~/START-HERE.md\).) Tj ET
+0.949 0.953 0.965 rg 34.0 228.9 171.3 80.8 re f
+0.043 0.114 0.227 rg 34.0 299.5 171.3 10.2 re f
+0.969 0.722 0.267 rg 34.0 297.5 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 37.4 302.8 Td (GIT SHORTCUTS) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 290.4 Td (gs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 45.9 290.4 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 50.5 290.4 Td (git) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 58.9 290.4 Td (status) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 283.2 Td (ga) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 45.9 283.2 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 50.5 283.2 Td (git) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 58.9 283.2 Td (add) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 69.7 283.2 Td (.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 276.0 Td (gc) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 45.9 276.0 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 50.5 276.0 Td (git) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 58.9 276.0 Td (commit) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 80.6 276.0 Td (-m) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 268.8 Td (gp) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 45.9 268.8 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 50.5 268.8 Td (git) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 58.9 268.8 Td (push) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 261.6 Td (gl) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 45.9 261.6 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 50.5 261.6 Td (git) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 58.9 261.6 Td (log) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 68.3 261.6 Td (--oneline) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 92.5 261.6 Td (--graph) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 112.5 261.6 Td (--decorate) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 140.7 261.6 Td (--all) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 152.9 261.6 Td (-10) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 254.4 Td (gd) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 45.9 254.4 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 50.5 254.4 Td (git) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 58.9 254.4 Td (diff) Tj ET
+0.973 0.918 0.859 rg 37.4 233.6 164.4 18.5 re f
+0.886 0.741 0.612 RG 0.6 w 37.4 233.6 164.4 18.5 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 243.7 Td (As) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 51.0 243.7 Td (written,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 73.4 243.7 Td (gc) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 81.1 243.7 Td (ends) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 94.8 243.7 Td (at) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 101.6 243.7 Td (git) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 110.0 243.7 Td (commit) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 131.7 243.7 Td (-m) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 140.5 243.7 Td (\227) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 145.2 243.7 Td (no) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 152.9 243.7 Td (message) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 177.8 243.7 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 236.4 Td (included) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 65.5 236.4 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 71.8 236.4 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 81.6 236.4 Td (alias.) Tj ET
+0.949 0.953 0.965 rg 34.0 141.2 171.3 80.8 re f
+0.043 0.114 0.227 rg 34.0 211.7 171.3 10.2 re f
+0.969 0.722 0.267 rg 34.0 209.7 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 37.4 215.0 Td (DOCKER SHORTCUTS) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 202.6 Td (dps) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 49.3 202.6 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 54.0 202.6 Td (docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 72.9 202.6 Td (ps) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 195.4 Td (dpsa) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 52.7 195.4 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 57.4 195.4 Td (docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 76.3 195.4 Td (ps) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 84.0 195.4 Td (-a) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 188.2 Td (di) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 45.9 188.2 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 50.5 188.2 Td (docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 69.4 188.2 Td (images) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 181.0 Td (dstop) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 56.2 181.0 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 60.8 181.0 Td (docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 79.7 181.0 Td (stop) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 173.8 Td (drm) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 49.3 173.8 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 54.0 173.8 Td (docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 72.9 173.8 Td (rm) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 37.4 166.6 Td (dlogs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 56.2 166.6 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 60.8 166.6 Td (docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 79.7 166.6 Td (logs) Tj ET
+0.973 0.918 0.859 rg 37.4 145.8 164.4 18.5 re f
+0.886 0.741 0.612 RG 0.6 w 37.4 145.8 164.4 18.5 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 155.9 Td (As) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 51.0 155.9 Td (written,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 73.4 155.9 Td (dstop,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 90.9 155.9 Td (drm,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 104.4 155.9 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 115.1 155.9 Td (dlogs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 130.5 155.9 Td (end) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 141.2 155.9 Td (at) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 148.0 155.9 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 157.8 155.9 Td (subcommand) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 193.9 155.9 Td (\227) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 42.4 148.7 Td (no) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 50.1 148.7 Td (container) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 75.7 148.7 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 82.0 148.7 Td (named) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 100.9 148.7 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 107.2 148.7 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 117.0 148.7 Td (alias.) Tj ET
+0.949 0.953 0.965 rg 218.3 427.2 171.3 80.8 re f
+0.043 0.114 0.227 rg 218.3 497.8 171.3 10.2 re f
+0.969 0.722 0.267 rg 218.3 495.8 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 221.7 501.1 Td (NPM SHORTCUTS) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 488.7 Td (ni) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 230.1 488.7 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 234.8 488.7 Td (npm) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 247.6 488.7 Td (install) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 481.5 Td (nid) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 233.6 481.5 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 238.2 481.5 Td (npm) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 251.0 481.5 Td (install) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 268.8 481.5 Td (--save-dev) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 474.3 Td (nr) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 230.1 474.3 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 234.8 474.3 Td (npm) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 247.6 474.3 Td (run) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 467.1 Td (ns) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 230.1 467.1 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 234.8 467.1 Td (npm) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 247.6 467.1 Td (start) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 459.9 Td (nb) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 230.1 459.9 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 234.8 459.9 Td (npm) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 247.6 459.9 Td (run) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 257.4 459.9 Td (build) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 452.6 Td (nt) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 230.1 452.6 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 234.8 452.6 Td (npm) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 247.6 452.6 Td (test) Tj ET
+0.973 0.918 0.859 rg 221.7 431.9 164.4 18.5 re f
+0.886 0.741 0.612 RG 0.6 w 221.7 431.9 164.4 18.5 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 441.9 Td (As) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 235.3 441.9 Td (written,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 257.6 441.9 Td (nr) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 264.4 441.9 Td (ends) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 278.2 441.9 Td (at) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 284.9 441.9 Td (npm) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 297.7 441.9 Td (run) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 307.5 441.9 Td (\227) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 312.2 441.9 Td (no) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 319.9 441.9 Td (script) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 336.4 441.9 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 342.7 441.9 Td (named) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 361.6 441.9 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 367.9 441.9 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 434.7 Td (alias.) Tj ET
+0.949 0.953 0.965 rg 218.3 317.8 171.3 102.4 re f
+0.043 0.114 0.227 rg 218.3 410.0 171.3 10.2 re f
+0.969 0.722 0.267 rg 218.3 408.0 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 221.7 413.3 Td (SYSTEM & SAFETY) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 400.9 Td (ll) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 230.1 400.9 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 234.8 400.9 Td (ls) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 241.1 400.9 Td (-lah) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 393.7 Td (..) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 230.1 393.7 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 234.8 393.7 Td (cd) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 242.5 393.7 Td (..) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 386.5 Td (...) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 233.6 386.5 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 238.2 386.5 Td (cd) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 245.9 386.5 Td (../..) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 379.3 Td (home) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 237.0 379.3 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 241.7 379.3 Td (cd) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 249.3 379.3 Td (~) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 372.1 Td (cls) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 233.6 372.1 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 238.2 372.1 Td (clear) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 364.9 Td (h) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 364.9 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 231.4 364.9 Td (history) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 357.7 Td (rm) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 230.1 357.7 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 234.8 357.7 Td (rm) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 243.7 357.7 Td (-i) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 350.4 Td (cp) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 230.1 350.4 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 234.8 350.4 Td (cp) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 242.5 350.4 Td (-i) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 343.2 Td (mv) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 230.1 343.2 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 234.8 343.2 Td (mv) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 244.6 343.2 Td (-i) Tj ET
+0.973 0.918 0.859 rg 221.7 322.5 164.4 18.5 re f
+0.886 0.741 0.612 RG 0.6 w 221.7 322.5 164.4 18.5 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 332.5 Td (Safety) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 245.5 332.5 Td (aliases) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 265.6 332.5 Td (\(source) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 286.5 332.5 Td (heading\):) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 311.7 332.5 Td (rm,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 322.2 332.5 Td (cp,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 331.5 332.5 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 342.2 332.5 Td (mv) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 352.0 332.5 Td (ask) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 362.8 332.5 Td (before) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 325.3 Td (destructive) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 257.4 325.3 Td (operations) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 286.1 325.3 Td (via) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 295.4 325.3 Td (-i.) Tj ET
+0.949 0.953 0.965 rg 218.3 186.8 171.3 124.0 re f
+0.043 0.114 0.227 rg 218.3 300.6 171.3 10.2 re f
+0.969 0.722 0.267 rg 218.3 298.6 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 221.7 303.9 Td (AUTOMATION \227 N8N) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 291.5 Td (n8n-start) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 254.1 291.5 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 258.8 291.5 Td (docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 277.7 291.5 Td (run) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 287.5 291.5 Td (-d) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 294.2 291.5 Td (--name) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 314.3 291.5 Td (n8n) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 324.9 291.5 Td (-p) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 331.6 291.5 Td (5678:5678) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 358.2 291.5 Td (-v) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 284.3 Td (~/.n8n:/home/node/.n8n) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 283.9 284.3 Td (n8nio/n8n) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 310.2 284.3 Td (&&) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 317.9 284.3 Td (echo) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 331.6 284.3 Td ('n8n) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 343.9 284.3 Td (started!) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 365.6 284.3 Td (Open) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 277.1 Td (http://localhost:5678') Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 277.8 277.1 Td (&&) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 285.5 277.1 Td (sleep) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 300.9 277.1 Td (3) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 305.4 277.1 Td (&&) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 313.1 277.1 Td (open) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 326.9 277.1 Td (http://localhost:5678) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 269.9 Td (n8n-stop) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 250.7 269.9 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 255.4 269.9 Td (docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 274.2 269.9 Td (stop) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 287.1 269.9 Td (n8n) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 297.7 269.9 Td (&&) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 305.3 269.9 Td (echo) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 319.1 269.9 Td ('n8n) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 331.3 269.9 Td (stopped') Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 262.7 Td (n8n-restart) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 261.0 262.7 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 265.6 262.7 Td (n8n-stop) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 289.5 262.7 Td (&&) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 297.2 262.7 Td (docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 316.1 262.7 Td (start) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 330.1 262.7 Td (n8n) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 340.7 262.7 Td (&&) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 348.4 262.7 Td (echo) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 362.1 262.7 Td ('n8n) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 255.5 Td (restarted!) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 248.5 255.5 Td (Open) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 263.1 255.5 Td (http://localhost:5678') Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 248.2 Td (n8n-logs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 250.7 248.2 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 255.4 248.2 Td (docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 274.2 248.2 Td (logs) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 286.6 248.2 Td (-f) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 292.4 248.2 Td (n8n) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 241.0 Td (n8n-remove) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 257.6 241.0 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 262.2 241.0 Td (docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 281.1 241.0 Td (stop) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 293.9 241.0 Td (n8n) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 304.5 241.0 Td (&&) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 312.2 241.0 Td (docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 331.1 241.0 Td (rm) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 339.9 241.0 Td (n8n) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 350.5 241.0 Td (&&) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 358.2 241.0 Td (echo) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 372.0 241.0 Td ('n8n) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 233.8 Td (container) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 247.3 233.8 Td (removed') Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 226.6 Td (n8n-update) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 257.6 226.6 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 262.2 226.6 Td (docker) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 281.1 226.6 Td (pull) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 292.0 226.6 Td (n8nio/n8n) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 318.4 226.6 Td (&&) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 326.1 226.6 Td (n8n-remove) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 358.1 226.6 Td (&&) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 221.7 219.4 Td (n8n-start) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 221.7 212.2 Td (n8n-open) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 250.7 212.2 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 255.4 212.2 Td (open) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 269.1 212.2 Td (http://localhost:5678) Tj ET
+0.973 0.918 0.859 rg 221.7 191.4 164.4 18.5 re f
+0.886 0.741 0.612 RG 0.6 w 221.7 191.4 164.4 18.5 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 201.5 Td (Source) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 246.5 201.5 Td (labels) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 263.5 201.5 Td (this) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 274.9 201.5 Td (n8n) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 285.5 201.5 Td (workflow) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 312.3 201.5 Td (automation) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 343.1 201.5 Td (\(Docker-based\);) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 226.7 194.3 Td (n8n-start) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 251.7 194.3 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 262.4 194.3 Td (n8n-open) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 287.2 194.3 Td (use) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 298.0 194.3 Td (http://localhost:5678.) Tj ET
+0.949 0.953 0.965 rg 402.5 354.0 171.3 154.0 re f
+0.043 0.114 0.227 rg 402.5 497.8 171.3 10.2 re f
+0.969 0.722 0.267 rg 402.5 495.8 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 405.9 501.1 Td (NVM, PYTHON & CLOUD SDK) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 488.7 Td (export) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 428.1 488.7 Td (NVM_DIR="$HOME/.nvm") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 498.3 488.7 Td (Sets) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 512.0 488.7 Td (NVM_DIR) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 541.6 488.7 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 481.5 Td ($HOME/.nvm) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 474.3 Td ([) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 411.0 474.3 Td (-s) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 419.4 474.3 Td ("/opt/homebrew/opt/nvm/nvm.sh") Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 523.9 474.3 Td (]) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 529.0 474.3 Td (&&) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 537.4 474.3 Td (\\.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 467.1 Td ("/opt/homebrew/opt/nvm/nvm.sh") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 510.3 467.1 Td (Loads) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 459.9 Td (/opt/homebrew/opt/nvm/nvm.sh) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 491.9 459.9 Td (when) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 507.7 459.9 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 517.5 459.9 Td ([) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 521.3 459.9 Td (-s) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 528.0 459.9 Td (...) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 534.5 459.9 Td (]) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 538.3 459.9 Td (test) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 550.2 459.9 Td (passes) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 452.6 Td ([) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 411.0 452.6 Td (-s) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 445.4 Td ("/opt/homebrew/opt/nvm/etc/bash_completion.d/nv) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 438.2 Td (m") Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 414.4 438.2 Td (]) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 419.4 438.2 Td (&&) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 427.9 438.2 Td (\\.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 431.0 Td ("/opt/homebrew/opt/nvm/etc/bash_completion.d/nv) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 423.8 Td (m") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 414.4 423.8 Td (Loads) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 432.1 423.8 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 441.9 423.8 Td (nvm) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 454.7 423.8 Td (bash_completion) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 500.1 423.8 Td (file) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 510.2 423.8 Td (when) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 526.0 423.8 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 535.8 423.8 Td ([) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 539.5 423.8 Td (-s) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 546.3 423.8 Td (...) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 552.8 423.8 Td (]) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 556.5 423.8 Td (test) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 416.6 Td (passes) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 409.4 Td (export) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 428.1 409.4 Td (PATH="$HOME/Library/Python/3.9/bin:$PATH") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 405.9 402.2 Td (Prepends) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 431.8 402.2 Td ($HOME/Library/Python/3.9/bin) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 514.0 402.2 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 520.8 402.2 Td (PATH) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 395.0 Td (source) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 387.8 Td ('/opt/homebrew/share/google-cloud-sdk/path.zsh.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 380.6 Td (inc') Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 421.2 380.6 Td (Google) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 440.6 380.6 Td (Cloud) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 456.9 380.6 Td (SDK) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 470.4 380.6 Td (path) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 483.2 380.6 Td (line) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 373.4 Td (source) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 366.2 Td ('/opt/homebrew/share/google-cloud-sdk/completio) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 358.9 Td (n.zsh.inc') Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 441.8 358.9 Td (Google) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 461.1 358.9 Td (Cloud) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 477.5 358.9 Td (SDK) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 491.0 358.9 Td (completion) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 521.3 358.9 Td (line) Tj ET
+0.949 0.953 0.965 rg 402.5 273.5 171.3 73.6 re f
+0.043 0.114 0.227 rg 402.5 336.8 171.3 10.2 re f
+0.969 0.722 0.267 rg 402.5 334.8 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 405.9 340.1 Td (HOMEBREW SHORTCUTS) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 327.7 Td (brewup) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 428.1 327.7 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 432.8 327.7 Td (brew) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 447.7 327.7 Td (update) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 466.5 327.7 Td (&&) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 474.2 327.7 Td (brew) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 489.2 327.7 Td (upgrade) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 320.5 Td (brewinst) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 434.9 320.5 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 439.6 320.5 Td (brew) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 454.5 320.5 Td (install) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 313.3 Td (brewun) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 428.1 313.3 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 432.8 313.3 Td (brew) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 447.7 313.3 Td (uninstall) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 306.1 Td (brewlist) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 434.9 306.1 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 439.6 306.1 Td (brew) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 454.5 306.1 Td (list) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 298.9 Td (brewsearch) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 441.8 298.9 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 446.5 298.9 Td (brew) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 461.4 298.9 Td (search) Tj ET
+0.973 0.918 0.859 rg 405.9 278.1 164.4 18.5 re f
+0.886 0.741 0.612 RG 0.6 w 405.9 278.1 164.4 18.5 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 288.2 Td (As) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 419.5 288.2 Td (written,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 441.9 288.2 Td (brewinst,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 468.2 288.2 Td (brewun,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 490.8 288.2 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 501.6 288.2 Td (brewsearch) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 533.7 288.2 Td (name) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 549.6 288.2 Td (no) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 410.9 281.0 Td (package) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 433.7 281.0 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 440.0 281.0 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 449.8 281.0 Td (alias.) Tj ET
+0.949 0.953 0.965 rg 402.5 191.8 171.3 74.7 re f
+0.043 0.114 0.227 rg 402.5 256.3 171.3 10.2 re f
+0.969 0.722 0.267 rg 402.5 254.3 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 405.9 259.5 Td (GEMINI CLI SHORTCUTS) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 247.2 Td (g) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 411.0 247.2 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 415.6 247.2 Td (gemini) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 240.0 Td (glogin) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 428.1 240.0 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 432.8 240.0 Td (gemini) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 451.9 240.0 Td (auth) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 464.7 240.0 Td (login) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 232.7 Td (glogout) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 431.5 232.7 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 436.2 232.7 Td (gemini) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 455.3 232.7 Td (auth) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 468.1 232.7 Td (logout) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 225.5 Td (gstatus) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 431.5 225.5 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 436.2 225.5 Td (gemini) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 455.3 225.5 Td (auth) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 468.1 225.5 Td (status) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 218.3 Td (gchat) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 424.7 218.3 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 429.3 218.3 Td (gemini) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 448.4 218.3 Td (chat) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 211.1 Td (gcode) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 424.7 211.1 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 429.3 211.1 Td (gemini) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 448.4 211.1 Td (code) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 203.9 Td (gquery) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 428.1 203.9 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 432.8 203.9 Td (gemini) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 451.9 203.9 Td (query) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 405.9 196.7 Td (ghelp) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 424.7 196.7 Td (=) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 429.3 196.7 Td (gemini) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 448.4 196.7 Td (--help) Tj ET
+0.949 0.953 0.965 rg 586.8 347.9 171.3 160.1 re f
+0.043 0.114 0.227 rg 586.8 497.8 171.3 10.2 re f
+0.969 0.722 0.267 rg 586.8 495.8 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 590.1 501.1 Td (PATH & SDK ADDITIONS) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 488.7 Td (export) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 481.5 Td (PATH="/Users/agentboots/.antigravity/antigravit) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 474.3 Td (y/bin:$PATH") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 632.9 474.3 Td (Added) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 650.6 474.3 Td (by) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 658.3 474.3 Td (Antigravity) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 467.1 Td (if) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 598.6 467.1 Td ([) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 603.7 467.1 Td (-f) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 459.9 Td ('/Users/agentboots/google-cloud-sdk/path.zsh.in) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 452.6 Td (c') Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 598.6 452.6 Td (];) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 607.1 452.6 Td (then) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 622.5 452.6 Td (.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 445.4 Td ('/Users/agentboots/google-cloud-sdk/path.zsh.in) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 438.2 Td (c';) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 602.1 438.2 Td (fi) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 610.5 438.2 Td (Updates) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 633.4 438.2 Td (PATH) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 650.9 438.2 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 659.7 438.2 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 669.5 438.2 Td (Google) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 688.9 438.2 Td (Cloud) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 705.2 438.2 Td (SDK) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 431.0 Td (if) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 598.6 431.0 Td ([) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 603.7 431.0 Td (-f) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 423.8 Td ('/Users/agentboots/google-cloud-sdk/completion.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 416.6 Td (zsh.inc') Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 619.2 416.6 Td (];) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 627.7 416.6 Td (then) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 643.0 416.6 Td (.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 409.4 Td ('/Users/agentboots/google-cloud-sdk/completion.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 402.2 Td (zsh.inc';) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 622.6 402.2 Td (fi) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 631.1 402.2 Td (Enables) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 653.5 402.2 Td (shell) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 667.5 402.2 Td (command) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 694.5 402.2 Td (completion) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 724.8 402.2 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 733.7 402.2 Td (gcloud) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 395.0 Td (.) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 595.2 395.0 Td ("$HOME/.local/bin/env") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 672.2 395.0 Td (Source) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 692.0 395.0 Td (line) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 703.0 395.0 Td (as) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 710.7 395.0 Td (written) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 387.8 Td (export) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 612.3 387.8 Td (PATH="$HOME/.local/bin:$PATH") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 713.4 387.8 Td (Prepends) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 380.6 Td ($HOME/.local/bin) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 637.7 380.6 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 644.5 380.6 Td (PATH) Tj ET
+0.973 0.918 0.859 rg 590.1 352.6 164.4 25.7 re f
+0.886 0.741 0.612 RG 0.6 w 590.1 352.6 164.4 25.7 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 369.9 Td (Source) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 615.0 369.9 Td (also) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 627.3 369.9 Td (exports) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 648.3 369.9 Td (OPENAI_API_KEY) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 703.5 369.9 Td (twice) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 720.1 369.9 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 726.4 369.9 Td (plaintext) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 362.6 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 601.4 362.6 Td (this) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 612.9 362.6 Td (block;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 629.9 362.6 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 639.7 362.6 Td (value) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 655.0 362.6 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 661.3 362.6 Td (intentionally) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 694.9 362.6 Td (omitted) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 716.6 362.6 Td (from) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 730.6 362.6 Td (this) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 355.4 Td (card.) Tj ET
+0.949 0.953 0.965 rg 586.8 123.2 171.3 217.7 re f
+0.043 0.114 0.227 rg 586.8 330.7 171.3 10.2 re f
+0.969 0.722 0.267 rg 586.8 328.7 171.3 2.0 re f
+BT /F2 6.26 Tf 1 1 1 rg 0.4 Tc 590.1 334.0 Td (CREDENTIALS FUNCTIONS) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 321.6 Td (CREDENTIALS_FILE="$HOME/Credentials/credentials) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 314.4 Td (") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.2 314.4 Td (Path) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 609.0 314.4 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 615.7 314.4 Td (your) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 628.5 314.4 Td (centralized) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 658.8 314.4 Td (credentials) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 689.1 314.4 Td (file) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 307.2 Td (keys) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 605.5 307.2 Td (View) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 620.9 307.2 Td (all) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 628.8 307.2 Td (credentials:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 660.7 307.2 Td (less) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 673.1 307.2 Td ("$CREDENTIALS_FILE") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 746.3 307.2 Td (if) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 300.0 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 599.9 300.0 Td (file) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 610.0 300.0 Td (exists) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 292.8 Td (editkeys) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 619.2 292.8 Td (Edit) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 631.6 292.8 Td (credentials) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 661.8 292.8 Td (file:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 673.5 292.8 Td (${EDITOR:-nano}) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 285.6 Td ("$CREDENTIALS_FILE") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 663.3 285.6 Td (if) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 668.7 285.6 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 678.5 285.6 Td (file) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 688.5 285.6 Td (exists) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 278.4 Td (showkey) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 615.8 278.4 Td (<key_name>) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 651.7 278.4 Td (Show) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 668.5 278.4 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 673.1 278.4 Td (specific) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 695.3 278.4 Td (key) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 706.0 278.4 Td (\(searches) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 733.0 278.4 Td (for) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 741.9 278.4 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 271.2 Td (key) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 600.9 271.2 Td (name\):) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 620.4 271.2 Td (grep) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 633.3 271.2 Td (-i) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 638.6 271.2 Td ("$1") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 652.3 271.2 Td ("$CREDENTIALS_FILE") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 725.4 271.2 Td (|) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 728.7 271.2 Td (grep) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 741.5 271.2 Td (-v) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 264.0 Td ("^#") Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 256.7 Td (showkey) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 615.8 256.7 Td (ANTHROPIC_API_KEY) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 675.7 256.7 Td (Example) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 700.1 256.7 Td (given) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 715.5 256.7 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 721.8 256.7 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 731.6 256.7 Td (source) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 249.5 Td (usage) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 606.9 249.5 Td (message) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 242.3 Td (copykey) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 615.8 242.3 Td (<key_name>) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 651.7 242.3 Td (Copy) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 666.4 242.3 Td (a) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 671.0 242.3 Td (specific) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 693.2 242.3 Td (key) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 703.9 242.3 Td (value) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 719.3 242.3 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 726.0 242.3 Td (clipboard) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 235.1 Td (copykey) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 615.8 235.1 Td (ANTHROPIC_API_KEY) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 675.7 235.1 Td (Example) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 700.1 235.1 Td (given) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 715.5 235.1 Td (in) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 721.8 235.1 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 731.6 235.1 Td (source) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 227.9 Td (usage) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 606.9 227.9 Td (message) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 220.7 Td (local) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 608.9 220.7 Td (value=$\(grep) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 651.7 220.7 Td (-i) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 660.2 220.7 Td ("^$1=") Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 682.4 220.7 Td ("$CREDENTIALS_FILE") Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 749.1 220.7 Td (|) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 213.5 Td (head) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 605.5 213.5 Td (-n) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 614.0 213.5 Td (1) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 619.0 213.5 Td (|) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 624.1 213.5 Td (cut) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 636.0 213.5 Td (-d'=') Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 654.8 213.5 Td (-f2-\)) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 673.5 213.5 Td (copykey) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 696.4 213.5 Td (extraction:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 725.7 213.5 Td (just) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 737.2 213.5 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 206.3 Td (value,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 607.2 206.3 Td (everything) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 635.8 206.3 Td (after) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 649.8 206.3 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 659.6 206.3 Td (=) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 199.1 Td (echo) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 605.5 199.1 Td ("$value") Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 634.5 199.1 Td (|) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 639.6 199.1 Td (pbcopy) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 661.8 199.1 Td (Then:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 678.1 199.1 Td (echo) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 691.9 199.1 Td ("\225) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 699.5 199.1 Td (Copied) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 718.9 199.1 Td (value) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 734.3 199.1 Td (of) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 741.0 199.1 Td ('$1') Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 191.9 Td (to) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 596.9 191.9 Td (clipboard") Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 590.1 184.7 Td (echo) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 605.5 184.7 Td ("Error:) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 631.1 184.7 Td (Key) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 643.0 184.7 Td ('$1') Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 658.4 184.7 Td (not) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 670.3 184.7 Td (found) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 689.0 184.7 Td (in) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 697.5 184.7 Td (credentials) Tj ET
+BT /F5 5.71 Tf 0.067 0.067 0.067 rg 0 Tc 736.9 184.7 Td (file") Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 177.5 Td (copykey) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 613.0 177.5 Td (prints) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 629.5 177.5 Td (this) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 641.0 177.5 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 651.7 177.5 Td (returns) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 671.7 177.5 Td (1) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 676.3 177.5 Td (if) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 681.6 177.5 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 691.4 177.5 Td (extracted) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 717.5 177.5 Td (value) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 732.9 177.5 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 590.1 170.2 Td (empty) Tj ET
+0.973 0.918 0.859 rg 590.1 127.8 164.4 40.1 re f
+0.886 0.741 0.612 RG 0.6 w 590.1 127.8 164.4 40.1 re S
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 159.5 Td (Without) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 616.8 159.5 Td (an) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 624.5 159.5 Td (argument,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 652.2 159.5 Td (showkey/copykey) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 700.5 159.5 Td (print) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 714.0 159.5 Td (their) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 727.5 159.5 Td (Usage) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 152.3 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 605.9 152.3 Td (Example) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 630.3 152.3 Td (lines) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 644.3 152.3 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 655.0 152.3 Td (return) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 672.1 152.3 Td (1.) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 678.2 152.3 Td (If) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 685.9 152.3 Td ($CREDENTIALS_FILE) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 145.1 Td (is) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 601.4 145.1 Td (absent,) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 622.0 145.1 Td (keys/editkeys) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 659.7 145.1 Td (print) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 673.2 145.1 Td ('Error:) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 691.4 145.1 Td (Credentials) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 722.6 145.1 Td (file) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 732.6 145.1 Td (not) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 137.9 Td (found) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 611.0 137.9 Td (at) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 617.8 137.9 Td ($CREDENTIALS_FILE') Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 686.5 137.9 Td (and) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 697.2 137.9 Td (return) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 714.2 137.9 Td (1;) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 595.1 130.7 Td (showkey/copykey) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 643.4 130.7 Td (do) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 651.1 130.7 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 660.9 130.7 Td (same) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 676.7 130.7 Td (after) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 690.7 130.7 Td (the) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 700.5 130.7 Td (argument) Tj ET
+BT /F1 5.71 Tf 0.145 0.145 0.145 rg 0 Tc 726.6 130.7 Td (check.) Tj ET
+0.83 0.83 0.83 RG 0.7 w 34.0 47.0 m 758.0 47.0 l S
+BT /F2 8.20 Tf 0.067 0.067 0.067 rg 0 Tc 34.0 36.0 Td (Damara Carlentine, Founder of Boots On The Ground AI, LLC) Tj ET
+BT /F2 7.80 Tf 0.706 0.290 0.118 rg 0 Tc 614.0 36.0 Td (v1.0 \267 Dec 17, 2026 \267 bootsagentai.com) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 34.0 26.0 Td (A) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 41.8 26.0 Td (one-page) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 76.0 26.0 Td (reference) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 111.8 26.0 Td (to) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 121.3 26.0 Td (this) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 137.0 26.0 Td (setup's) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 165.2 26.0 Td (Zsh) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 181.3 26.0 Td (init,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 197.4 26.0 Td (navigation) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 236.0 26.0 Td (and) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 250.9 26.0 Td (guide) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 272.0 26.0 Td (aliases,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 301.8 26.0 Td (Git/Docker/NPM/system) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 392.4 26.0 Td (shortcuts,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 430.4 26.0 Td (n8n,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 447.3 26.0 Td (Homebrew) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 488.5 26.0 Td (and) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 503.3 26.0 Td (Gemini) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 530.9 26.0 Td (aliases,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 560.6 26.0 Td (PATH) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 584.7 26.0 Td (additions,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 621.4 26.0 Td (and) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 636.2 26.0 Td (credentials) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 677.8 26.0 Td (functions) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 713.0 26.0 Td (for) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 725.2 26.0 Td (quick) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 34.0 16.0 Td (lookup) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 59.3 16.0 Td (mid-work.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Author (Damara Carlentine, Boots On The Ground AI, LLC) /Title (Zsh Terminal Playbook \024 Boots field card)
+>>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000022 00000 n 
+0000000071 00000 n 
+0000000629 00000 n 
+0000000130 00000 n 
+0000000227 00000 n 
+0000000329 00000 n 
+0000000434 00000 n 
+0000000529 00000 n 
+0000000797 00000 n 
+0000062392 00000 n 
+
+trailer
+<< /Info 10 0 R /ID [ <ab2d29f1cc48f6bf4089cf477bb104a4> <ab2d29f1cc48f6bf4089cf477bb104a4>
+] /Root 1 0 R /Size 11 >> 
+startxref
+62524
+%%EOF
