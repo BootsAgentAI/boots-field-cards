@@ -1,0 +1,495 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [8 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold /Encoding /WinAnsiEncoding >>
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R /F5 7 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 30050 >>
+stream
+0.043 0.114 0.227 rg 0.0 524.0 792.0 88.0 re f
+0.13 0.22 0.40 RG 0.4 w 0.0 524.0 m 0.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 44.0 524.0 m 44.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 88.0 524.0 m 88.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 132.0 524.0 m 132.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 176.0 524.0 m 176.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 220.0 524.0 m 220.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 264.0 524.0 m 264.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 308.0 524.0 m 308.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 352.0 524.0 m 352.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 396.0 524.0 m 396.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 440.0 524.0 m 440.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 484.0 524.0 m 484.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 528.0 524.0 m 528.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 572.0 524.0 m 572.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 616.0 524.0 m 616.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 660.0 524.0 m 660.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 704.0 524.0 m 704.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 748.0 524.0 m 748.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 0.0 524.0 m 792.0 524.0 l S
+0.13 0.22 0.40 RG 0.4 w 0.0 568.0 m 792.0 568.0 l S
+0.969 0.722 0.267 rg 0.0 521.0 792.0 3.0 re f
+BT /F2 8.50 Tf 0.969 0.722 0.267 rg 1.6 Tc 34.0 592.0 Td (FIELD CARD / README & DOCS) Tj ET
+BT /F2 8.80 Tf 1 1 1 rg 0 Tc 34.0 578.0 Td (Boots On The Ground AI) Tj ET
+BT /F1 8.80 Tf 0.85 0.89 0.96 rg 0 Tc 137.8 578.0 Td ( \227 Founder, AI Applied Software Engineer \267 25 years experience building enterprise agentic AI systems) Tj ET
+BT /F2 27.00 Tf 1 1 1 rg 0 Tc 34.0 550.0 Td (Markdown) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 34.0 534.0 Td (Copy) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 58.7 534.0 Td (the) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 75.3 534.0 Td (syntax) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 107.0 534.0 Td (you) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 125.1 534.0 Td (need) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 148.2 534.0 Td (while) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 175.3 534.0 Td (writing) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 209.3 534.0 Td (README) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 253.7 534.0 Td (files,) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 278.4 534.0 Td (documentation,) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 347.7 534.0 Td (comments,) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 399.2 534.0 Td (and) Tj ET
+BT /F2 10.50 Tf 0.969 0.722 0.267 rg 0 Tc 289.3 550.0 Td (Structure > Formatting > Links & Images > Lists > Code & Tables > Blockquotes > Extensions) Tj ET
+0.949 0.953 0.965 rg 34.0 399.8 171.3 108.2 re f
+0.043 0.114 0.227 rg 34.0 493.0 171.3 15.0 re f
+0.969 0.722 0.267 rg 34.0 491.0 171.3 2.0 re f
+BT /F2 9.20 Tf 1 1 1 rg 0.4 Tc 39.0 497.8 Td (DOCUMENT STRUCTURE) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 39.0 479.6 Td (#) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 46.4 479.6 Td (Heading) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 84.1 479.6 Td (1) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 91.6 479.6 Td (Top-level) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 129.9 479.6 Td (heading) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 39.0 469.0 Td (##) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 51.5 469.0 Td (Heading) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 89.2 469.0 Td (2) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 96.6 469.0 Td (Second-level) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 148.3 469.0 Td (heading) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 39.0 458.4 Td (###) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 56.5 458.4 Td (Heading) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 94.2 458.4 Td (3) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 101.6 458.4 Td (Third-level) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 145.5 458.4 Td (heading) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 39.0 447.8 Td (---) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 56.5 447.8 Td (Horizontal) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 98.0 447.8 Td (rule) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 39.0 437.2 Td (Blank) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 66.6 437.2 Td (line) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 89.2 437.2 Td (Separate) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 125.8 437.2 Td (paragraphs) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 39.0 426.6 Td (<!--) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 61.6 426.6 Td (comment) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 99.2 426.6 Td (-->) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 116.8 426.6 Td (HTML) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 144.2 426.6 Td (comment) Tj ET
+0.973 0.918 0.859 rg 39.0 406.6 161.3 16.6 re f
+0.886 0.741 0.612 RG 0.6 w 39.0 406.6 161.3 16.6 re S
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 44.0 410.8 Td (Create) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 71.8 410.8 Td (headings) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 107.7 410.8 Td (and) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 123.5 410.8 Td (separate) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 158.8 410.8 Td (sections.) Tj ET
+0.949 0.953 0.965 rg 34.0 205.1 171.3 187.8 re f
+0.043 0.114 0.227 rg 34.0 377.8 171.3 15.0 re f
+0.969 0.722 0.267 rg 34.0 375.8 171.3 2.0 re f
+BT /F2 9.20 Tf 1 1 1 rg 0.4 Tc 39.0 382.6 Td (CODE BLOCKS) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 39.0 364.4 Td (`command`) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 86.8 364.4 Td (Inline) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 113.1 364.4 Td (code) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 39.0 353.8 Td (```) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 56.5 353.8 Td (Start) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 78.5 353.8 Td (or) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 88.4 353.8 Td (end) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 104.2 353.8 Td (a) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 111.0 353.8 Td (fenced) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 138.8 353.8 Td (code) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 159.0 353.8 Td (block) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 39.0 343.2 Td (```bash) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 76.7 343.2 Td (Fenced) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 107.2 343.2 Td (Bash) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 128.8 343.2 Td (code) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 149.0 343.2 Td (block) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 39.0 332.6 Td (Four) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 61.6 332.6 Td (leading) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 99.2 332.6 Td (spaces) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 131.9 332.6 Td (Indented) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 169.9 332.6 Td (code) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 39.0 322.0 Td (block) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 39.0 311.4 Td (````) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 61.6 311.4 Td (Fence) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 87.6 311.4 Td (a) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 94.5 311.4 Td (block) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 117.1 311.4 Td (that) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 134.6 311.4 Td (contains) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 169.2 311.4 Td (triple) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 39.0 300.8 Td (backticks) Tj ET
+0.929 0.949 0.961 rg 39.0 241.1 161.3 56.3 re f
+0.969 0.722 0.267 rg 39.0 241.1 2.4 56.3 re f
+BT /F4 7.73 Tf 0.067 0.067 0.067 rg 0 Tc 45.0 285.7 Td (````) Tj ET
+BT /F4 7.73 Tf 0.067 0.067 0.067 rg 0 Tc 45.0 275.6 Td (```bash) Tj ET
+BT /F4 7.73 Tf 0.067 0.067 0.067 rg 0 Tc 45.0 265.6 Td (echo "hi") Tj ET
+BT /F4 7.73 Tf 0.067 0.067 0.067 rg 0 Tc 45.0 255.5 Td (```) Tj ET
+BT /F4 7.73 Tf 0.067 0.067 0.067 rg 0 Tc 45.0 245.4 Td (````) Tj ET
+0.973 0.918 0.859 rg 39.0 218.1 161.3 27.2 re f
+0.886 0.741 0.612 RG 0.6 w 39.0 218.1 161.3 27.2 re S
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 44.0 232.9 Td (Show) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 68.7 232.9 Td (commands,) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 115.3 232.9 Td (snippets,) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 152.3 232.9 Td (and) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 44.0 222.3 Td (configuration) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 96.1 222.3 Td (files.) Tj ET
+0.949 0.953 0.965 rg 218.3 378.6 171.3 129.4 re f
+0.043 0.114 0.227 rg 218.3 493.0 171.3 15.0 re f
+0.969 0.722 0.267 rg 218.3 491.0 171.3 2.0 re f
+BT /F2 9.20 Tf 1 1 1 rg 0.4 Tc 223.3 497.8 Td (TEXT FORMATTING) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 479.6 Td (**bold**) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 266.0 479.6 Td (Bold) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 285.5 479.6 Td (text) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 469.0 Td (*italic*) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 266.0 469.0 Td (Italic) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 291.0 469.0 Td (text) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 458.4 Td (***bold) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 260.9 458.4 Td (italic***) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 308.7 458.4 Td (Bold) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 328.2 458.4 Td (and) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 344.0 458.4 Td (italic) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 365.6 458.4 Td (text) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 447.8 Td (~~strikethrough~~) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 311.3 447.8 Td (Strikethrough) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 365.5 447.8 Td (text) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 437.2 Td (`code`) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 255.9 437.2 Td (Inline) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 282.3 437.2 Td (code) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 426.6 Td (<sub>sub</sub>) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 296.2 426.6 Td (Subscript) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 335.3 426.6 Td (with) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 355.2 426.6 Td (HTML) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 416.0 Td (<sup>sup</sup>) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 296.2 416.0 Td (Superscript) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 342.8 416.0 Td (with) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 223.3 405.4 Td (HTML) Tj ET
+0.973 0.918 0.859 rg 223.3 385.4 161.3 16.6 re f
+0.886 0.741 0.612 RG 0.6 w 223.3 385.4 161.3 16.6 re S
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 228.3 389.6 Td (Style) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 250.9 389.6 Td (words) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 277.3 389.6 Td (and) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 293.0 389.6 Td (phrases) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 325.2 389.6 Td (inline.) Tj ET
+0.949 0.953 0.965 rg 218.3 263.4 171.3 108.2 re f
+0.043 0.114 0.227 rg 218.3 356.6 171.3 15.0 re f
+0.969 0.722 0.267 rg 218.3 354.6 171.3 2.0 re f
+BT /F2 9.20 Tf 1 1 1 rg 0.4 Tc 223.3 361.4 Td (BLOCKQUOTES) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 343.2 Td (>) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 230.7 343.2 Td (Quote) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 258.3 343.2 Td (Single-line) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 301.5 343.2 Td (blockquote) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 332.6 Td (>) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 230.7 332.6 Td (Quote) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 258.3 332.6 Td (>) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 265.7 332.6 Td (>) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 273.2 332.6 Td (More) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 295.7 332.6 Td (Multi-paragraph) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 223.3 322.0 Td (blockquote) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 311.4 Td (>>) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 235.7 311.4 Td (Nested) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 268.4 311.4 Td (quote) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 296.0 311.4 Td (Nested) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 325.1 311.4 Td (blockquote) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 300.8 Td (>) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 230.7 300.8 Td (-) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 238.1 300.8 Td (Item) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 260.7 300.8 Td (List) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 278.9 300.8 Td (inside) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 303.9 300.8 Td (a) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 310.7 300.8 Td (blockquote) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 290.2 Td (>) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 230.7 290.2 Td (**Note:**) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 278.4 290.2 Td (Text) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 301.0 290.2 Td (Styled) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 328.1 290.2 Td (note) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 346.9 290.2 Td (in) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 356.2 290.2 Td (a) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 363.0 290.2 Td (quote) Tj ET
+0.973 0.918 0.859 rg 223.3 270.2 161.3 16.6 re f
+0.886 0.741 0.612 RG 0.6 w 223.3 270.2 161.3 16.6 re S
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 228.3 274.4 Td (Quote) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 252.9 274.4 Td (text) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 270.4 274.4 Td (and) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 286.2 274.4 Td (nest) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 305.0 274.4 Td (quoted) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 332.8 274.4 Td (lines.) Tj ET
+0.949 0.953 0.965 rg 218.3 127.0 171.3 129.4 re f
+0.043 0.114 0.227 rg 218.3 241.4 171.3 15.0 re f
+0.969 0.722 0.267 rg 218.3 239.4 171.3 2.0 re f
+BT /F2 9.20 Tf 1 1 1 rg 0.4 Tc 223.3 246.2 Td (COMMON EXTENSIONS) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 228.0 Td (-) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 230.7 228.0 Td ([x]) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 248.2 228.0 Td (Done) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 270.8 228.0 Td (Task) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 292.4 228.0 Td (list) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 307.1 228.0 Td (item) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 217.4 Td (~~deleted~~) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 281.1 217.4 Td (Strikethrough) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 206.8 Td (:smile:) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 260.9 206.8 Td (Emoji) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 285.9 206.8 Td (shortcode) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 196.2 Td ([^1]) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 245.8 196.2 Td (Footnote) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 282.5 196.2 Td (marker) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 185.6 Td ([^1]:) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 250.8 185.6 Td (Footnote) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 293.6 185.6 Td (text) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 316.1 185.6 Td (Footnote) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 223.3 175.0 Td (definition) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 164.4 Td (term) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 245.8 164.4 Td (:) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 253.2 164.4 Td (definition) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 306.0 164.4 Td (Definition) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 345.5 164.4 Td (list) Tj ET
+0.973 0.918 0.859 rg 223.3 133.8 161.3 27.2 re f
+0.886 0.741 0.612 RG 0.6 w 223.3 133.8 161.3 27.2 re S
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 228.3 148.6 Td (Use) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 245.4 148.6 Td (syntax) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 273.1 148.6 Td (supported) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 312.9 148.6 Td (by) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 324.2 148.6 Td (many) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 228.3 138.0 Td (Markdown) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 271.1 138.0 Td (renderers.) Tj ET
+0.949 0.953 0.965 rg 402.5 336.2 171.3 171.8 re f
+0.043 0.114 0.227 rg 402.5 493.0 171.3 15.0 re f
+0.969 0.722 0.267 rg 402.5 491.0 171.3 2.0 re f
+BT /F2 9.20 Tf 1 1 1 rg 0.4 Tc 407.5 497.8 Td (LINKS AND IMAGES) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 479.6 Td ([Linuxize]\(https://linuxize.com) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 469.0 Td (\)) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 414.9 469.0 Td (Link) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 434.5 469.0 Td (to) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 444.4 469.0 Td (a) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 451.3 469.0 Td (page) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 458.4 Td ([Heading]\(#heading\)) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 505.7 458.4 Td (Link) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 525.2 458.4 Td (to) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 535.1 458.4 Td (a) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 542.0 458.4 Td (page) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 407.5 447.8 Td (anchor) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 437.2 Td ([Reference][id]) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 485.5 437.2 Td (Reference-style) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 548.6 437.2 Td (link) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 426.6 Td ([id]:) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 435.1 426.6 Td (https://linuxize.com) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 407.5 416.0 Td (Reference) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 448.6 416.0 Td (link) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 464.7 416.0 Td (target) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 405.4 Td (![Alt) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 435.1 405.4 Td (text]\(image.jpg\)) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 518.1 405.4 Td (Image) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 547.3 405.4 Td (with) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 407.5 394.8 Td (alt) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 419.8 394.8 Td (text) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 384.2 Td ([![Alt]\(image.jpg\)]\(https://exa) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 373.6 Td (mple.com\)) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 455.3 373.6 Td (Linked) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 483.7 373.6 Td (image) Tj ET
+0.973 0.918 0.859 rg 407.5 343.0 161.3 27.2 re f
+0.886 0.741 0.612 RG 0.6 w 407.5 343.0 161.3 27.2 re S
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 412.5 357.8 Td (Point) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 435.1 357.8 Td (readers) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 466.0 357.8 Td (to) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 475.9 357.8 Td (pages,) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 503.0 357.8 Td (anchors,) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 537.6 357.8 Td (files,) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 412.5 347.2 Td (and) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 428.3 347.2 Td (media.) Tj ET
+0.949 0.953 0.965 rg 402.5 199.8 171.3 129.4 re f
+0.043 0.114 0.227 rg 402.5 314.2 171.3 15.0 re f
+0.969 0.722 0.267 rg 402.5 312.2 171.3 2.0 re f
+BT /F2 9.20 Tf 1 1 1 rg 0.4 Tc 407.5 319.0 Td (ESCAPING AND SPECIAL CHARACTERS) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 300.8 Td (\\*literal) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 455.3 300.8 Td (asterisk\\*) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 508.1 300.8 Td (Show) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 532.7 300.8 Td (asterisks) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 290.2 Td (\\#) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 420.0 290.2 Td (not) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 437.5 290.2 Td (a) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 444.9 290.2 Td (heading) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 482.6 290.2 Td (Show) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 507.3 290.2 Td (a) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 514.1 290.2 Td (hash) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 534.4 290.2 Td (at) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 544.3 290.2 Td (line) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 407.5 279.6 Td (start) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 269.0 Td (\\[text\\]) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 450.2 269.0 Td (Show) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 474.9 269.0 Td (square) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 502.7 269.0 Td (brackets) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 258.4 Td (\\\\) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 420.0 258.4 Td (Show) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 444.7 258.4 Td (a) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 451.5 258.4 Td (backslash) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 247.8 Td (&lt;tag&gt;) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 465.3 247.8 Td (Show) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 490.0 247.8 Td (angle) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 512.6 247.8 Td (brackets) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 237.2 Td (&amp;) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 435.1 237.2 Td (Show) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 459.8 237.2 Td (an) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 471.1 237.2 Td (ampersand) Tj ET
+0.973 0.918 0.859 rg 407.5 206.6 161.3 27.2 re f
+0.886 0.741 0.612 RG 0.6 w 407.5 206.6 161.3 27.2 re S
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 412.5 221.4 Td (Print) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 433.7 221.4 Td (Markdown) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 476.6 221.4 Td (control) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 505.4 221.4 Td (characters) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 548.2 221.4 Td (as) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 412.5 210.8 Td (literal) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 437.2 210.8 Td (text.) Tj ET
+0.949 0.953 0.965 rg 586.8 389.2 171.3 118.8 re f
+0.043 0.114 0.227 rg 586.8 493.0 171.3 15.0 re f
+0.969 0.722 0.267 rg 586.8 491.0 171.3 2.0 re f
+BT /F2 9.20 Tf 1 1 1 rg 0.4 Tc 591.8 497.8 Td (LISTS) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 591.8 479.6 Td (-) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 599.2 479.6 Td (Item) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 621.7 479.6 Td (Unordered) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 662.9 479.6 Td (list) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 677.6 479.6 Td (item) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 591.8 469.0 Td (*) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 599.2 469.0 Td (Item) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 621.7 469.0 Td (Unordered) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 662.9 469.0 Td (list) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 677.6 469.0 Td (item) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 591.8 458.4 Td (1.) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 604.2 458.4 Td (Item) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 626.8 458.4 Td (Ordered) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 659.0 458.4 Td (list) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 673.7 458.4 Td (item) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 591.8 447.8 Td (-) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 599.2 447.8 Td (Nested) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 631.8 447.8 Td (item) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 654.4 447.8 Td (Nested) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 683.5 447.8 Td (list) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 698.3 447.8 Td (item) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 591.8 437.2 Td (-) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 599.2 437.2 Td ([) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 606.6 437.2 Td (]) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 614.1 437.2 Td (Task) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 636.6 437.2 Td (Unchecked) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 680.5 437.2 Td (task) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 699.3 437.2 Td (item) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 591.8 426.6 Td (-) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 599.2 426.6 Td ([x]) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 616.7 426.6 Td (Task) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 639.3 426.6 Td (Checked) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 674.2 426.6 Td (task) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 693.1 426.6 Td (item) Tj ET
+0.973 0.918 0.859 rg 591.8 396.0 161.3 27.2 re f
+0.886 0.741 0.612 RG 0.6 w 591.8 396.0 161.3 27.2 re S
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 596.8 410.8 Td (Create) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 624.5 410.8 Td (ordered,) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 657.8 410.8 Td (unordered,) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 699.9 410.8 Td (and) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 715.7 410.8 Td (task) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 596.8 400.2 Td (lists.) Tj ET
+0.949 0.953 0.965 rg 586.8 225.2 171.3 157.0 re f
+0.043 0.114 0.227 rg 586.8 367.2 171.3 15.0 re f
+0.969 0.722 0.267 rg 586.8 365.2 171.3 2.0 re f
+BT /F2 9.20 Tf 1 1 1 rg 0.4 Tc 591.8 372.0 Td (TABLES) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 591.8 353.8 Td (|) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 599.2 353.8 Td (Name) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 621.7 353.8 Td (|) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 629.2 353.8 Td (Role) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 651.7 353.8 Td (|) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 659.2 353.8 Td (Header) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 688.3 353.8 Td (row) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 591.8 343.2 Td (|------|------|) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 669.7 343.2 Td (Separator) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 709.5 343.2 Td (row) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 591.8 332.6 Td (|) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 599.2 332.6 Td (a) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 606.6 332.6 Td (|) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 614.1 332.6 Td (b) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 621.5 332.6 Td (|) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 628.9 332.6 Td (Data) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 649.2 332.6 Td (row) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 591.8 322.0 Td (|:---|) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 624.4 322.0 Td (Left-align) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 664.5 322.0 Td (column) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 591.8 311.4 Td (|---:|) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 624.4 311.4 Td (Right-align) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 668.3 311.4 Td (column) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 591.8 300.8 Td (|:---:|) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 629.4 300.8 Td (Center-align) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 678.4 300.8 Td (column) Tj ET
+0.929 0.949 0.961 rg 591.8 261.2 161.3 36.2 re f
+0.969 0.722 0.267 rg 591.8 261.2 2.4 36.2 re f
+BT /F4 7.73 Tf 0.067 0.067 0.067 rg 0 Tc 597.8 285.7 Td (| Name | Role |) Tj ET
+BT /F4 7.73 Tf 0.067 0.067 0.067 rg 0 Tc 597.8 275.6 Td (|------|------|) Tj ET
+BT /F4 7.73 Tf 0.067 0.067 0.067 rg 0 Tc 597.8 265.6 Td (| a | b |) Tj ET
+0.973 0.918 0.859 rg 591.8 238.3 161.3 27.2 re f
+0.886 0.741 0.612 RG 0.6 w 591.8 238.3 161.3 27.2 re S
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 596.8 253.1 Td (Use) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 613.9 253.1 Td (pipes) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 636.5 253.1 Td (and) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 652.3 253.1 Td (dashes) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 681.4 253.1 Td (to) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 691.3 253.1 Td (build) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 711.9 253.1 Td (simple) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 596.8 242.5 Td (tables.) Tj ET
+0.83 0.83 0.83 RG 0.7 w 34.0 37.0 m 758.0 37.0 l S
+BT /F2 8.20 Tf 0.067 0.067 0.067 rg 0 Tc 34.0 26.0 Td (Damara Carlentine, Founder of Boots On The Ground AI, LLC) Tj ET
+BT /F2 7.80 Tf 0.706 0.290 0.118 rg 0 Tc 614.0 26.0 Td (v1.0 \267 Dec 17, 2026 \267 bootsagentai.com) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 34.0 16.0 Td (Copy) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 54.2 16.0 Td (the) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 67.8 16.0 Td (syntax) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 93.7 16.0 Td (you) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 108.5 16.0 Td (need) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 127.5 16.0 Td (while) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 149.6 16.0 Td (writing) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 177.5 16.0 Td (README) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 213.9 16.0 Td (files,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 234.1 16.0 Td (documentation,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 291.0 16.0 Td (comments,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 333.1 16.0 Td (and) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 347.9 16.0 Td (notes) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 369.8 16.0 Td (\227) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 376.3 16.0 Td (one) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 391.1 16.0 Td (block) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 412.3 16.0 Td (at) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 421.7 16.0 Td (a) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 428.2 16.0 Td (time.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Title (Markdown  Boots field card) /Author (Damara Carlentine, Boots On The Ground AI, LLC) >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000425 00000 n 
+0000000520 00000 n 
+0000000620 00000 n 
+0000000786 00000 n 
+0000030889 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R /Info 10 0 R >>
+startxref
+31005
+%%EOF

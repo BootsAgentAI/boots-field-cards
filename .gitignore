@@ -1,11 +1,22 @@
-# OS / editor noise
-.DS_Store
-*.swp
-.idea/
-.vscode/
-
-# Never commit secrets or local config
+# Secrets — never commit these
 .env
 .env.*
 !.env.example
+*.pem
+*.key
+credentials*.json
+
+# Dependencies & build output
+node_modules/
+dist/
+build/
+__pycache__/
+.venv/
+
+# Local junk
+.DS_Store
+*.log
+.idea/
+.vscode/
 secrets/
+*.swp

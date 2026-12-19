@@ -1,0 +1,509 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [8 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold /Encoding /WinAnsiEncoding >>
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R /F5 7 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 30677 >>
+stream
+0.043 0.114 0.227 rg 0.0 524.0 792.0 88.0 re f
+0.13 0.22 0.40 RG 0.4 w 0.0 524.0 m 0.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 44.0 524.0 m 44.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 88.0 524.0 m 88.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 132.0 524.0 m 132.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 176.0 524.0 m 176.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 220.0 524.0 m 220.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 264.0 524.0 m 264.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 308.0 524.0 m 308.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 352.0 524.0 m 352.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 396.0 524.0 m 396.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 440.0 524.0 m 440.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 484.0 524.0 m 484.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 528.0 524.0 m 528.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 572.0 524.0 m 572.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 616.0 524.0 m 616.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 660.0 524.0 m 660.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 704.0 524.0 m 704.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 748.0 524.0 m 748.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 0.0 524.0 m 792.0 524.0 l S
+0.13 0.22 0.40 RG 0.4 w 0.0 568.0 m 792.0 568.0 l S
+0.969 0.722 0.267 rg 0.0 521.0 792.0 3.0 re f
+BT /F2 8.50 Tf 0.969 0.722 0.267 rg 1.6 Tc 34.0 592.0 Td (FIELD CARD / REPOSITORIES, BRANCHES & REMOTES) Tj ET
+BT /F2 8.80 Tf 1 1 1 rg 0 Tc 34.0 578.0 Td (Boots On The Ground AI) Tj ET
+BT /F1 8.80 Tf 0.85 0.89 0.96 rg 0 Tc 137.8 578.0 Td ( \227 Founder, AI Applied Software Engineer \267 25 years experience building enterprise agentic AI systems) Tj ET
+BT /F2 27.00 Tf 1 1 1 rg 0 Tc 34.0 550.0 Td (Git) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 34.0 534.0 Td (Quick) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 61.4 534.0 Td (reference) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 105.1 534.0 Td (for) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 120.1 534.0 Td (common) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 160.3 534.0 Td (Git) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 176.1 534.0 Td (commands) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 226.4 534.0 Td (and) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 244.5 534.0 Td (workflows) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 294.4 534.0 Td (\227) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 302.5 534.0 Td (repositories,) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 359.4 534.0 Td (branches,) Tj ET
+BT /F2 10.50 Tf 0.969 0.722 0.267 rg 0 Tc 434.1 550.0 Td (Init / Clone > Status > Stage > Commit > Branch > Merge > Push) Tj ET
+0.949 0.953 0.965 rg 34.0 421.0 171.3 87.0 re f
+0.043 0.114 0.227 rg 34.0 493.0 171.3 15.0 re f
+0.969 0.722 0.267 rg 34.0 491.0 171.3 2.0 re f
+BT /F2 9.20 Tf 1 1 1 rg 0.4 Tc 39.0 497.8 Td (GETTING STARTED) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 39.0 479.6 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 56.5 479.6 Td (init) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 79.1 479.6 Td (Initialize) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 117.8 479.6 Td (a) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 124.7 479.6 Td (new) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 143.5 479.6 Td (repository) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 39.0 469.0 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 56.5 469.0 Td (clone) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 84.1 469.0 Td (url) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 101.6 469.0 Td (Clone) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 125.6 469.0 Td (a) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 132.5 469.0 Td (remote) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 39.0 458.4 Td (repository) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 39.0 447.8 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 56.5 447.8 Td (status) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 89.2 447.8 Td (Show) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 113.8 447.8 Td (working) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 147.1 447.8 Td (tree) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 164.6 447.8 Td (status) Tj ET
+0.973 0.918 0.859 rg 39.0 427.8 161.3 16.6 re f
+0.886 0.741 0.612 RG 0.6 w 39.0 427.8 161.3 16.6 re S
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 44.0 432.0 Td (Initialize) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 82.7 432.0 Td (and) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 98.5 432.0 Td (configure) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 136.2 432.0 Td (Git.) Tj ET
+0.949 0.953 0.965 rg 34.0 327.0 171.3 87.0 re f
+0.043 0.114 0.227 rg 34.0 399.0 171.3 15.0 re f
+0.969 0.722 0.267 rg 34.0 397.0 171.3 2.0 re f
+BT /F2 9.20 Tf 1 1 1 rg 0.4 Tc 39.0 403.8 Td (REMOTE REPOSITORIES) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 39.0 385.6 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 56.5 385.6 Td (remote) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 89.2 385.6 Td (-v) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 101.6 385.6 Td (List) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 119.8 385.6 Td (remotes) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 39.0 375.0 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 56.5 375.0 Td (fetch) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 84.1 375.0 Td (Fetch) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 108.8 375.0 Td (from) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 129.4 375.0 Td (remote) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 39.0 364.4 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 56.5 364.4 Td (pull) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 79.1 364.4 Td (Fetch) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 103.8 364.4 Td (and) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 119.5 364.4 Td (merge) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 39.0 353.8 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 56.5 353.8 Td (push) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 79.1 353.8 Td (Push) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 100.7 353.8 Td (to) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 110.6 353.8 Td (remote) Tj ET
+0.973 0.918 0.859 rg 39.0 333.8 161.3 16.6 re f
+0.886 0.741 0.612 RG 0.6 w 39.0 333.8 161.3 16.6 re S
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 44.0 338.0 Td (Work) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 65.9 338.0 Td (with) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 85.8 338.0 Td (remotes) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 119.7 338.0 Td (and) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 135.5 338.0 Td (synchronization.) Tj ET
+0.949 0.953 0.965 rg 34.0 243.6 171.3 76.4 re f
+0.043 0.114 0.227 rg 34.0 305.0 171.3 15.0 re f
+0.969 0.722 0.267 rg 34.0 303.0 171.3 2.0 re f
+BT /F2 9.20 Tf 1 1 1 rg 0.4 Tc 39.0 309.8 Td (UNDO AND CLEANUP) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 39.0 291.6 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 56.5 291.6 Td (restore) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 94.2 291.6 Td (file) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 116.8 291.6 Td (Discard) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 148.3 291.6 Td (local) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 168.9 291.6 Td (changes) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 39.0 281.0 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 56.5 281.0 Td (clean) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 84.1 281.0 Td (-fd) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 101.6 281.0 Td (Remove) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 135.2 281.0 Td (untracked) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 39.0 270.4 Td (files/dirs) Tj ET
+0.973 0.918 0.859 rg 39.0 250.4 161.3 16.6 re f
+0.886 0.741 0.612 RG 0.6 w 39.0 250.4 161.3 16.6 re S
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 44.0 254.6 Td (Discard) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 75.5 254.6 Td (or) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 85.5 254.6 Td (reset) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 107.4 254.6 Td (changes) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 141.0 254.6 Td (safely.) Tj ET
+0.949 0.953 0.965 rg 218.3 410.4 171.3 97.6 re f
+0.043 0.114 0.227 rg 218.3 493.0 171.3 15.0 re f
+0.969 0.722 0.267 rg 218.3 491.0 171.3 2.0 re f
+BT /F2 9.20 Tf 1 1 1 rg 0.4 Tc 223.3 497.8 Td (STAGING AND COMMITTING) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 479.6 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 240.8 479.6 Td (add) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 258.3 479.6 Td (file) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 280.8 479.6 Td (Stage) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 305.5 479.6 Td (a) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 312.4 479.6 Td (file) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 469.0 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 240.8 469.0 Td (add) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 258.3 469.0 Td (.) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 265.7 469.0 Td (Stage) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 290.4 469.0 Td (all) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 302.1 469.0 Td (changes) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 458.4 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 240.8 458.4 Td (commit) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 273.4 458.4 Td (--amend) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 311.1 458.4 Td (Amend) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 340.2 458.4 Td (last) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 223.3 447.8 Td (commit) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 437.2 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 240.8 437.2 Td (revert) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 273.4 437.2 Td (commit) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 306.0 437.2 Td (Revert) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 333.8 437.2 Td (a) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 340.7 437.2 Td (commit) Tj ET
+0.973 0.918 0.859 rg 223.3 417.2 161.3 16.6 re f
+0.886 0.741 0.612 RG 0.6 w 223.3 417.2 161.3 16.6 re S
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 228.3 421.4 Td (Add) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 245.4 421.4 Td (changes) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 279.0 421.4 Td (and) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 294.7 421.4 Td (create) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 321.1 421.4 Td (commits.) Tj ET
+0.949 0.953 0.965 rg 218.3 305.8 171.3 97.6 re f
+0.043 0.114 0.227 rg 218.3 388.4 171.3 15.0 re f
+0.969 0.722 0.267 rg 218.3 386.4 171.3 2.0 re f
+BT /F2 9.20 Tf 1 1 1 rg 0.4 Tc 223.3 393.2 Td (STASH) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 375.0 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 240.8 375.0 Td (stash) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 268.4 375.0 Td (Stash) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 293.0 375.0 Td (changes) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 364.4 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 240.8 364.4 Td (stash) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 268.4 364.4 Td (list) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 290.9 364.4 Td (List) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 309.1 364.4 Td (stashes) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 353.8 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 240.8 353.8 Td (stash) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 268.4 353.8 Td (pop) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 285.9 353.8 Td (Apply) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 309.9 353.8 Td (and) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 325.6 353.8 Td (remove) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 356.5 353.8 Td (latest) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 343.2 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 240.8 343.2 Td (stash) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 268.4 343.2 Td (clear) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 296.0 343.2 Td (Delete) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 323.0 343.2 Td (all) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 334.7 343.2 Td (stashes) Tj ET
+0.973 0.918 0.859 rg 223.3 312.6 161.3 27.2 re f
+0.886 0.741 0.612 RG 0.6 w 223.3 312.6 161.3 27.2 re S
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 228.3 327.4 Td (Temporarily) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 277.3 327.4 Td (save) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 297.5 327.4 Td (uncommitted) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 228.3 316.8 Td (changes.) Tj ET
+0.949 0.953 0.965 rg 218.3 201.2 171.3 97.6 re f
+0.043 0.114 0.227 rg 218.3 283.8 171.3 15.0 re f
+0.969 0.722 0.267 rg 218.3 281.8 171.3 2.0 re f
+BT /F2 9.20 Tf 1 1 1 rg 0.4 Tc 223.3 288.6 Td (TAGS) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 270.4 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 240.8 270.4 Td (tag) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 258.3 270.4 Td (List) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 276.5 270.4 Td (tags) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 259.8 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 240.8 259.8 Td (tag) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 258.3 259.8 Td (v1.0.0) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 290.9 259.8 Td (Create) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 318.7 259.8 Td (tag) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 249.2 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 240.8 249.2 Td (tag) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 258.3 249.2 Td (-a) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 270.8 249.2 Td (v1.0.0) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 303.4 249.2 Td (Annotated) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 344.5 249.2 Td (tag) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 238.6 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 240.8 238.6 Td (push) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 263.3 238.6 Td (--tags) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 296.0 238.6 Td (Push) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 317.6 238.6 Td (all) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 329.2 238.6 Td (tags) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 223.3 228.0 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 240.8 228.0 Td (tag) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 258.3 228.0 Td (-d) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 270.8 228.0 Td (v1.0.0) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 303.4 228.0 Td (Delete) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 330.5 228.0 Td (local) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 351.0 228.0 Td (tag) Tj ET
+0.973 0.918 0.859 rg 223.3 208.0 161.3 16.6 re f
+0.886 0.741 0.612 RG 0.6 w 223.3 208.0 161.3 16.6 re S
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 228.3 212.2 Td (Create) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 256.0 212.2 Td (and) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 271.8 212.2 Td (manage) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 304.0 212.2 Td (tags.) Tj ET
+0.949 0.953 0.965 rg 402.5 399.8 171.3 108.2 re f
+0.043 0.114 0.227 rg 402.5 493.0 171.3 15.0 re f
+0.969 0.722 0.267 rg 402.5 491.0 171.3 2.0 re f
+BT /F2 9.20 Tf 1 1 1 rg 0.4 Tc 407.5 497.8 Td (BRANCHES) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 479.6 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 425.0 479.6 Td (branch) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 457.7 479.6 Td (List) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 475.8 479.6 Td (branches) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 469.0 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 425.0 469.0 Td (branch) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 457.7 469.0 Td (name) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 480.2 469.0 Td (Create) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 508.0 469.0 Td (a) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 514.8 469.0 Td (branch) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 458.4 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 425.0 458.4 Td (switch) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 457.7 458.4 Td (name) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 480.2 458.4 Td (Switch) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 510.4 458.4 Td (branch) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 447.8 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 425.0 447.8 Td (switch) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 457.7 447.8 Td (-c) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 470.1 447.8 Td (name) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 492.7 447.8 Td (Create) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 520.5 447.8 Td (and) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 536.2 447.8 Td (switch) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 437.2 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 425.0 437.2 Td (branch) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 457.7 437.2 Td (-d) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 470.1 437.2 Td (name) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 492.7 437.2 Td (Delete) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 519.8 437.2 Td (local) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 540.3 437.2 Td (branch) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 426.6 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 425.0 426.6 Td (branch) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 457.7 426.6 Td (-D) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 470.1 426.6 Td (name) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 492.7 426.6 Td (Force) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 517.4 426.6 Td (delete) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 543.1 426.6 Td (branch) Tj ET
+0.973 0.918 0.859 rg 407.5 406.6 161.3 16.6 re f
+0.886 0.741 0.612 RG 0.6 w 407.5 406.6 161.3 16.6 re S
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 412.5 410.8 Td (Create,) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 442.7 410.8 Td (list,) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 459.8 410.8 Td (and) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 475.6 410.8 Td (switch) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 504.3 410.8 Td (branches.) Tj ET
+0.949 0.953 0.965 rg 402.5 305.8 171.3 87.0 re f
+0.043 0.114 0.227 rg 402.5 377.8 171.3 15.0 re f
+0.969 0.722 0.267 rg 402.5 375.8 171.3 2.0 re f
+BT /F2 9.20 Tf 1 1 1 rg 0.4 Tc 407.5 382.6 Td (WORKTREES) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 364.4 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 425.0 364.4 Td (worktree) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 467.7 364.4 Td (list) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 490.3 364.4 Td (List) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 508.5 364.4 Td (main) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 529.7 364.4 Td (and) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 545.5 364.4 Td (linked) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 407.5 353.8 Td (worktrees) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 343.2 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 425.0 343.2 Td (worktree) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 467.7 343.2 Td (prune) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 495.3 343.2 Td (Remove) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 528.9 343.2 Td (stale) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 407.5 332.6 Td (worktree) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 444.5 332.6 Td (entries) Tj ET
+0.973 0.918 0.859 rg 407.5 312.6 161.3 16.6 re f
+0.886 0.741 0.612 RG 0.6 w 407.5 312.6 161.3 16.6 re S
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 412.5 316.8 Td (Check) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 438.5 316.8 Td (out) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 452.9 316.8 Td (multiple) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 486.5 316.8 Td (branches) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 523.2 316.8 Td (at) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 533.1 316.8 Td (once.) Tj ET
+0.949 0.953 0.965 rg 402.5 190.6 171.3 108.2 re f
+0.043 0.114 0.227 rg 402.5 283.8 171.3 15.0 re f
+0.969 0.722 0.267 rg 402.5 281.8 171.3 2.0 re f
+BT /F2 9.20 Tf 1 1 1 rg 0.4 Tc 407.5 288.6 Td (.GITIGNORE) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 270.4 Td (*.log) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 435.1 270.4 Td (Ignore) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 464.2 270.4 Td (all) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 475.9 270.4 Td (.log) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 492.0 270.4 Td (files) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 259.8 Td (node_modules/) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 475.4 259.8 Td (Ignore) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 504.6 259.8 Td (directory) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 249.2 Td (!important.log) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 480.5 249.2 Td (Negate) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 509.6 249.2 Td (ignore) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 535.3 249.2 Td (rule) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 407.5 238.6 Td (**/build) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 450.2 238.6 Td (Ignore) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 479.4 238.6 Td (in) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 488.6 238.6 Td (any) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 504.4 238.6 Td (directory) Tj ET
+0.973 0.918 0.859 rg 407.5 197.4 161.3 37.8 re f
+0.886 0.741 0.612 RG 0.6 w 407.5 197.4 161.3 37.8 re S
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 412.5 222.8 Td (Exclude) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 445.4 222.8 Td (files) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 464.6 222.8 Td (from) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 485.2 222.8 Td (version) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 515.3 222.8 Td (control.) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 546.5 222.8 Td (For) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 412.5 212.2 Td (the) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 426.9 212.2 Td (full) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 441.6 212.2 Td (pattern) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 471.1 212.2 Td (syntax,) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 501.3 212.2 Td (see) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 517.0 212.2 Td (the) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 531.4 212.2 Td (.gitignore) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 412.5 201.6 Td (cheatsheet.) Tj ET
+0.949 0.953 0.965 rg 586.8 389.2 171.3 118.8 re f
+0.043 0.114 0.227 rg 586.8 493.0 171.3 15.0 re f
+0.969 0.722 0.267 rg 586.8 491.0 171.3 2.0 re f
+BT /F2 9.20 Tf 1 1 1 rg 0.4 Tc 591.8 497.8 Td (MERGE AND REBASE) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 591.8 479.6 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 609.3 479.6 Td (merge) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 636.9 479.6 Td (branch) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 669.5 479.6 Td (Merge) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 695.9 479.6 Td (branch) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 723.7 479.6 Td (into) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 591.8 469.0 Td (current) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 591.8 458.4 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 609.3 458.4 Td (merge) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 636.9 458.4 Td (--abort) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 674.5 458.4 Td (Abort) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 697.9 458.4 Td (merge) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 724.2 458.4 Td (in) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 591.8 447.8 Td (progress) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 591.8 437.2 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 609.3 437.2 Td (rebase) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 641.9 437.2 Td (branch) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 674.5 437.2 Td (Rebase) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 705.0 437.2 Td (onto) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 723.9 437.2 Td (branch) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 591.8 426.6 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 609.3 426.6 Td (rebase) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 641.9 426.6 Td (--abort) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 679.6 426.6 Td (Abort) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 702.9 426.6 Td (rebase) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 730.7 426.6 Td (in) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 591.8 416.0 Td (progress) Tj ET
+0.973 0.918 0.859 rg 591.8 396.0 161.3 16.6 re f
+0.886 0.741 0.612 RG 0.6 w 591.8 396.0 161.3 16.6 re S
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 596.8 400.2 Td (Combine) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 632.7 400.2 Td (branches) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 669.4 400.2 Td (and) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 685.2 400.2 Td (rewrite) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 715.7 400.2 Td (history.) Tj ET
+0.949 0.953 0.965 rg 586.8 221.0 171.3 161.2 re f
+0.043 0.114 0.227 rg 586.8 367.2 171.3 15.0 re f
+0.969 0.722 0.267 rg 586.8 365.2 171.3 2.0 re f
+BT /F2 9.20 Tf 1 1 1 rg 0.4 Tc 591.8 372.0 Td (HISTORY AND DIFF) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 591.8 353.8 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 609.3 353.8 Td (log) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 626.8 353.8 Td (View) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 649.4 353.8 Td (commit) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 681.3 353.8 Td (history) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 591.8 343.2 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 609.3 343.2 Td (log) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 626.8 343.2 Td (--oneline) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 674.5 343.2 Td (Compact) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 711.2 343.2 Td (graph) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 591.8 332.6 Td (view) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 591.8 322.0 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 609.3 322.0 Td (log) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 626.8 322.0 Td (-p) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 639.3 322.0 Td (file) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 661.8 322.0 Td (History) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 692.0 322.0 Td (of) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 701.9 322.0 Td (a) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 708.8 322.0 Td (file) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 591.8 311.4 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 609.3 311.4 Td (show) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 631.8 311.4 Td (commit) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 664.5 311.4 Td (Show) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 689.1 311.4 Td (a) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 696.0 311.4 Td (commit) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 591.8 300.8 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 609.3 300.8 Td (blame) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 636.9 300.8 Td (file) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 659.4 300.8 Td (Show) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 684.1 300.8 Td (who) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 703.0 300.8 Td (changed) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 591.8 290.2 Td (each) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 612.0 290.2 Td (line) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 591.8 279.6 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 609.3 279.6 Td (reflog) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 641.9 279.6 Td (Show) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 666.6 279.6 Td (reference) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 705.0 279.6 Td (log) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 591.8 269.0 Td (\(recovery\)) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 591.8 258.4 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 609.3 258.4 Td (diff) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 631.8 258.4 Td (Unstaged) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 669.9 258.4 Td (diff) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 591.8 247.8 Td (git) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 609.3 247.8 Td (diff) Tj ET
+BT /F5 8.40 Tf 0.067 0.067 0.067 rg 0 Tc 631.8 247.8 Td (--staged) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 674.5 247.8 Td (Staged) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 703.7 247.8 Td (diff) Tj ET
+0.973 0.918 0.859 rg 591.8 227.8 161.3 16.6 re f
+0.886 0.741 0.612 RG 0.6 w 591.8 227.8 161.3 16.6 re S
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 596.8 232.0 Td (Inspect) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 630.3 232.0 Td (history) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 659.1 232.0 Td (and) Tj ET
+BT /F1 8.40 Tf 0.145 0.145 0.145 rg 0 Tc 674.9 232.0 Td (changes.) Tj ET
+0.83 0.83 0.83 RG 0.7 w 34.0 37.0 m 758.0 37.0 l S
+BT /F2 8.20 Tf 0.067 0.067 0.067 rg 0 Tc 34.0 26.0 Td (Damara Carlentine, Founder of Boots On The Ground AI, LLC) Tj ET
+BT /F2 7.80 Tf 0.706 0.290 0.118 rg 0 Tc 614.0 26.0 Td (v1.0 \267 Dec 17, 2026 \267 bootsagentai.com) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 34.0 16.0 Td (Quick) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 56.4 16.0 Td (reference) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 92.3 16.0 Td (for) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 104.5 16.0 Td (common) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 137.5 16.0 Td (Git) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 150.4 16.0 Td (commands) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 191.6 16.0 Td (and) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 206.4 16.0 Td (workflows) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 247.3 16.0 Td (\227) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 253.9 16.0 Td (repositories,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 300.5 16.0 Td (branches,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 337.0 16.0 Td (commits,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 373.1 16.0 Td (and) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 387.9 16.0 Td (remote) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 415.4 16.0 Td (collaboration,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 465.6 16.0 Td (one) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 480.4 16.0 Td (copy-ready) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 521.6 16.0 Td (block) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 542.8 16.0 Td (at) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 552.2 16.0 Td (a) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 558.7 16.0 Td (time.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Title (Git  Boots field card) /Author (Damara Carlentine, Boots On The Ground AI, LLC) >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000425 00000 n 
+0000000520 00000 n 
+0000000620 00000 n 
+0000000786 00000 n 
+0000031516 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R /Info 10 0 R >>
+startxref
+31627
+%%EOF
