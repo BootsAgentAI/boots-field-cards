@@ -15,3 +15,4 @@ Public content repo: cheatsheets, playbooks and an architecture PDF. No applicat
 - Adding, renaming or removing a file means updating the README table. GitHub paths are case-sensitive.
 - Check model names and prices against Anthropic's docs before publishing them.
 - A `.md` card containing `{{` or `{%` needs `<!-- {% raw %} -->` on its first line and `<!-- {% endraw %} -->` on its last, or GitHub Pages blanks it.
+- `index.html` is the site homepage. Adding, renaming or removing a card or playbook means updating its `CARDS`/`PLAYBOOKS` list too.

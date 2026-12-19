@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boots On The Ground AI · Field Map for Production Agents</title>
+<meta name="description" content="Interactive map of field cards and playbooks for building AI agents that survive production: evals, red-teaming, permissions, human gates, governance.">
+<meta property="og:title" content="Boots On The Ground AI · Field Map for Production Agents">
+<meta property="og:description" content="Build the system that judges, watches, stops and hands over the agent before you give it tools.">
+<meta property="og:image" content="https://bootsagentai.github.io/boots-field-cards/assets/site-preview.png">
+<link rel="icon" href="assets/boots-logo.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#182848;--gold:#D4A840;--cyan:#0CB4EC;--teal:#2C84A8;--light:#F4F4F8;--standard:#FFF8E1;--text:#1A202C;--muted:#6C747C}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font:16px/1.55 "DM Sans",system-ui,sans-serif;color:var(--text);background:var(--navy);display:grid;grid-template-rows:auto 1fr}
+header{display:flex;align-items:center;gap:14px;padding:10px 20px;border-bottom:3px solid var(--gold);color:#fff;flex-wrap:wrap}
+header img{width:44px;height:44px}
+.brand{font:400 28px/1 "Bebas Neue",Impact,sans-serif;letter-spacing:.04em}
+.brand small{display:block;font:500 12px "DM Sans",system-ui,sans-serif;color:var(--cyan);letter-spacing:.02em}
+nav{margin-left:auto;display:flex;gap:18px}
+nav a{color:#fff;text-decoration:none;font-weight:500;font-size:14px}
+nav a:hover{color:var(--gold)}
+main{display:grid;grid-template-columns:1fr minmax(320px,430px);min-height:0}
+#stage{position:relative;min-height:0;overflow:hidden}
+canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+.controls{position:absolute;left:16px;top:14px;right:16px;display:flex;gap:10px;flex-wrap:wrap}
+.controls input,.controls button{font:500 14px "DM Sans",system-ui,sans-serif;border-radius:999px;border:1px solid var(--gold);padding:8px 16px}
+.controls input{background:transparent;color:#fff;min-width:220px}
+.controls input::placeholder{color:#aab3c8}
+.controls button{background:var(--gold);color:var(--navy);cursor:pointer;font-weight:700}
+.legend{position:absolute;left:16px;bottom:12px;color:#aab3c8;font:500 12px "JetBrains Mono",monospace;display:flex;gap:16px;flex-wrap:wrap}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+aside{background:#fff;overflow-y:auto;padding:26px 28px 40px;border-left:3px solid var(--gold)}
+.guide{display:flex;gap:12px;align-items:center;margin-bottom:20px}
+.guide img{width:68px;height:68px;border-radius:50%;border:3px solid var(--gold);object-fit:cover;background:#fff}
+.guide p{background:var(--standard);border-left:4px solid var(--gold);padding:8px 12px;font-size:13.5px}
+.kind{font:500 12px "JetBrains Mono",monospace;color:var(--teal);text-transform:uppercase;letter-spacing:.14em}
+h1{font:400 46px/1 "Bebas Neue",Impact,sans-serif;color:var(--navy);margin:6px 0 12px;letter-spacing:.02em}
+.open{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.open a{background:var(--navy);color:#fff;text-decoration:none;padding:10px 18px;border-radius:6px;font-weight:700;font-size:14px}
+.open a+a{background:var(--light);color:var(--navy)}
+h2{font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);margin:26px 0 10px;border-top:1px solid #e3e5ec;padding-top:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:500 13px "DM Sans",system-ui,sans-serif;background:#fff;border:1px solid var(--teal);color:var(--navy);border-radius:999px;padding:5px 12px;cursor:pointer}
+.chips button:hover{background:var(--navy);border-color:var(--navy);color:#fff}
+@media(max-width:860px){
+  html,body{height:auto}
+  main{grid-template-columns:1fr}
+  #stage{height:64vh}
+  aside{border-left:0;border-top:3px solid var(--gold)}
+  .legend{display:none}
+  nav{margin-left:0}
+}
+</style>
+</head>
+<body>
+<header>
+  <img src="assets/boots-logo.png" alt="Boots On The Ground AI logo">
+  <div class="brand">Boots On The Ground AI<small>Field map for production agents</small></div>
+  <nav>
+    <a href="https://github.com/BootsAgentAI/boots-field-cards#start-here">Full library</a>
+    <a href="https://github.com/BootsAgentAI/boots-field-cards">Star on GitHub</a>
+    <a href="https://bootsagentai.com">bootsagentai.com</a>
+  </nav>
+</header>
+<main>
+  <div id="stage">
+    <canvas aria-label="Interactive graph of field cards and playbooks. Use the search box or the buttons in the side panel to navigate."></canvas>
+    <div class="controls">
+      <input id="search" list="names" placeholder="Search: evals, Docker, RAG…" aria-label="Search the map">
+      <datalist id="names"></datalist>
+      <button id="tour">Walk the build order ▶</button>
+    </div>
+    <div class="legend">
+      <span><i style="background:var(--gold)"></i>Harness, in build order</span>
+      <span><i style="background:var(--cyan)"></i>Topic</span>
+      <span><i style="background:#fff"></i>Playbook</span>
+      <span><i style="background:var(--teal)"></i>Field card</span>
+      <span>drag to spin · scroll to zoom</span>
+    </div>
+  </div>
+  <aside>
+    <div class="guide"><img src="assets/agent-boots.jpg" alt="Agent Boots"><p id="says"></p></div>
+    <div aria-live="polite">
+      <div class="kind" id="kind"></div>
+      <h1 id="title"></h1>
+      <p id="body"></p>
+      <div class="open" id="open"></div>
+    </div>
+    <h2>Connects to</h2>
+    <div class="chips" id="links"></div>
+  </aside>
+</main>
+<script>
+"use strict";
+// Harness spine, in build order. The agent is added last.
+const SPINE = [
+  ["context","Context","Version what the model is told. If you cannot say which context produced an answer, you cannot debug it."],
+  ["contracts","Contracts","Type the inputs, outputs and tool calls before the first prompt. The model proposes; code validates."],
+  ["evals","Evals","Write the failure list before the agent, and set the pass threshold before the first prompt."],
+  ["traces","Traces","Log every trace, with a cost ceiling that stops the run instead of warning about it."],
+  ["permissions","Permissions","Least privilege, enforced in code and never in a prompt."],
+  ["gate","Human Gate","A person approves anything irreversible, costly or customer-facing."],
+  ["agent","The Agent","Add it last: the smallest agent that passes. Then shadow, gate and roll out in rings."]
+];
+const TOPICS = [
+  ["redteam","Red-Teaming","How the system fails: threat models, adversarial cases and what counts as a finding.",["evals","permissions"]],
+  ["governance","Governance","Who owns it: registry, approval gates, audit trail and evidence.",["gate","traces"]],
+  ["deploy","Ship It","Scoped identity, kill switches, rollback and the servers it runs on.",["permissions","agent"]],
+  ["rag","RAG","Retrieval with sources: a small service first, a dependable platform after.",["context","evals"]],
+  ["coding","Coding Agents","Directing agents to write code, with written specs and human review.",["agent","gate"]],
+  ["daily","Daily Tools","The commands used at the keyboard every day.",["deploy","coding"]]
+];
+// [number, title, what it covers, topics]
+const PLAYBOOKS = [
+  ["01-evaluations","Evaluations Playbook","Golden cases, rubrics, thresholds and regression gates in CI.",["evals"]],
+  ["02-red-teaming","Red-Teaming Playbook","Threat models, adversarial cases and findings.",["redteam"]],
+  ["03-secure-deployment","Secure Deployment","Scoped identity, permissions in code, kill switches, rollback.",["deploy","permissions"]],
+  ["04-governance","Governance Playbook","Registry, human approval gates, audit trail, NIST AI RMF mapping.",["governance"]],
+  ["05-boots-on-the-ground-ai-playbook","Build It For Real","A small production-grade RAG service: local, cloud sandbox and containers.",["rag"]],
+  ["06-defensible-agent-playbook","The Defensible Agent","Audit trail, scoped tool calls, a working kill switch and a human gate.",["gate","traces","governance"]],
+  ["07-defensive-ai-tool-landscape-map","Defensive AI Landscape","Platforms across evaluations, red-teaming and secure deployment.",["evals","redteam","deploy"]],
+  ["08-healthcare-client-implementation-plan","Healthcare Plan","Discovery to production for a compliance-first healthcare scenario.",["governance","gate"]],
+  ["09-own-your-ai-playbook","Own Your AI","The open-source route to AI you control.",["agent"]],
+  ["10-production-grade-rag-agent-ebook","Production RAG and Agents","From small prototype to dependable platform, with release gates.",["rag","evals"]],
+  ["12-python-superpowers","Python Superpowers","The hands-on-keyboard Python skills AI engineers use daily.",["daily","coding"]],
+  ["13-claude-models-playbook","Claude Model Cards","One page per model: pricing, strengths, watch-outs, when to call it.",["agent","context"]],
+  ["14-harness-first-playbook","Harness First, One Page","The whole build order on a single page.",["contracts","context"]]
+];
+// [file stem of .md, pdf stem, title, what it covers, topics]
+const CARDS = [
+  ["10b-Harness-First-Agents","10a-Harness-First-Agents","Harness-First Agents","What to build before you give an agent tools.",["contracts","agent","traces"]],
+  ["01b-AI-Red-Teaming","01a-AI-Red-Teaming","AI Red-Teaming","Scope, threat model, attack, measure, fix.",["redteam"]],
+  ["07b-Enterprise-AI-Governance","07a-Enterprise-AI-Governance","Enterprise AI Governance","Register, risk-tier, map obligations, link evidence, audit.",["governance"]],
+  ["18b-RAG-services","18a-RAG-services","RAG Service","Embed, search, answer with sources.",["rag"]],
+  ["11b-Langgraph-cli","11a-Langgraph-cli","LangGraph CLI","langgraph.json, local dev, build, deploy, logs.",["deploy","agent"]],
+  ["02b-Claude-Agents","02a-Claude-Agents","Claude Agents","Where an agent fits, what enables it, how big a task to give it.",["agent"]],
+  ["03b-Claude-Code","03a-Claude-Code","Claude Code","Sessions, tools, permissions, review, ship.",["coding","permissions"]],
+  ["04b-Claude-Desktop-Updates","04a-Claude-Desktop-Updates","Claude Desktop Updates","What changed Nov 5 to Dec 10, 2026.",["coding"]],
+  ["05b-Codex-CLI","05a-Codex-CLI","Codex CLI","Sign in, resume, permissions, review, exec and MCP.",["coding"]],
+  ["09b-git","09a-git","Git","Repositories, branches, remotes.",["daily"]],
+  ["06b-Docker","06a-Docker","Docker","Containers, images, volumes, networks, Compose.",["daily","deploy"]],
+  ["17b-Python","17a-Python","Python","Python 3 syntax essentials.",["daily"]],
+  ["14b-pip","14a-pip","pip","Install, pin, inspect, remove.",["daily"]],
+  ["15b-pnpm","15a-pnpm","pnpm","Install, run, filter, workspaces, store.",["daily"]],
+  ["16b-PostgreSQL","16a-PostgreSQL","PostgreSQL","Connections, roles, privileges, backups.",["daily","rag"]],
+  ["13b-Nginx","13a-Nginx-boots","Nginx","Server blocks, proxy headers, TLS.",["daily","deploy"]],
+  ["19b-ssh-config","19a-ssh-config","SSH Config","Per-host settings and how to check them.",["daily"]],
+  ["20b-sudo","20a-sudo","sudo","Privileges, sudoers rules, audit.",["daily","permissions"]],
+  ["08b-env","08a-env","env","Inspect and override environment variables.",["daily"]],
+  ["21b-wget","21a-wget","wget","Download, resume, mirror.",["daily"]],
+  ["23b-zsh-terminal","23a-zsh-terminal","Zsh Terminal","Aliases, shortcuts, PATH setup.",["daily"]],
+  ["12b-Markdown","12a-Markdown","Markdown","README and docs syntax.",["daily"]],
+  [null,"22a-Apple-Terminal","Apple Terminal","macOS system, files, network and package commands.",["daily"]]
+];
+
+const nodes = [], edges = [], byId = {};
+function add(n){ n.adj = new Set(); nodes.push(n); byId[n.id] = n; return n; }
+function link(a,b,spine){ edges.push({a:byId[a],b:byId[b],spine}); byId[a].adj.add(byId[b]); byId[b].adj.add(byId[a]); }
+
+// Layout: spine on a ring around the centre, topics outside it, documents orbiting their first topic.
+SPINE.forEach(([id,title,body],i)=>{
+  const t = i/6*Math.PI*2 - Math.PI/2;
+  add({id,title,body,type:"spine",step:i+1,r:id==="agent"?30:17,
+       x:id==="agent"?0:Math.cos(t)*190, y:id==="agent"?0:Math.sin(t)*190, z:0});
+});
+TOPICS.forEach(([id,title,body],i)=>{
+  const t = i/TOPICS.length*Math.PI*2 - Math.PI/3;
+  add({id,title,body,type:"topic",r:13,x:Math.cos(t)*330,y:Math.sin(t)*300,z:(i%2?1:-1)*130});
+});
+const orbit = {};
+function doc(id,title,body,topics,type,files){
+  const hub = byId[topics[0]], k = orbit[hub.id] = (orbit[hub.id]||0)+1;
+  const a = k*2.4, d = 62+(k%4)*22;
+  const out = hub.id==="agent" ? 2.2 : 1.18;
+  add({id,title,body,type,files,r:type==="playbook"?8:6,
+       x:hub.x*out+Math.cos(a)*d, y:hub.y*out+Math.sin(a)*d, z:hub.z+((k*73)%220)-110});
+  topics.forEach(t=>link(id,t));
+}
+for(let i=0;i<6;i++) link(SPINE[i][0],SPINE[i+1][0],true);
+TOPICS.forEach(([id,, ,to])=>to.forEach(t=>link(id,t)));
+PLAYBOOKS.forEach(([f,title,body,topics])=>doc("p"+f.slice(0,2),title,body,topics,"playbook",
+  [["Open playbook",`playbooks/${f}.pdf`]]));
+CARDS.forEach(([md,pdf,title,body,topics])=>doc("c"+pdf.slice(0,2),title,body,topics,"card",
+  (md?[["Read the card",`cheatsheets/${md}.html`]]:[]).concat([["Print PDF",`cheatsheets/${pdf}-cheatsheet.pdf`]])));
+
+const $ = id => document.getElementById(id);
+const canvas = document.querySelector("canvas"), g = canvas.getContext("2d");
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const logo = new Image(); logo.src = "assets/boots-logo.png"; logo.onload = ()=>draw(performance.now());
+let W,H,rotY=0,rotX=0,zoom=1,sel=byId.agent,hover=null,drag=null,idle=true,tour=null;
+
+function resize(){
+  const d = devicePixelRatio||1; W = canvas.clientWidth; H = canvas.clientHeight;
+  canvas.width = W*d; canvas.height = H*d; g.setTransform(d,0,0,d,0,0); draw(performance.now());
+}
+function project(n){
+  const cy=Math.cos(rotY), sy=Math.sin(rotY), cx=Math.cos(rotX), sx=Math.sin(rotX);
+  const x = n.x*cy - n.z*sy, z1 = n.x*sy + n.z*cy;
+  const y = n.y*cx - z1*sx, z = n.y*sx + z1*cx;
+  const fit = Math.min(W/900,H/880)*zoom, p = 1000/(1000+z);
+  n.sx = W/2 + x*p*fit; n.sy = H/2 + 34 + y*p*fit; n.sr = n.r*p*Math.max(fit,.6); n.depth = z;
+}
+const COLOR = {spine:"#D4A840",topic:"#0CB4EC",playbook:"#FFFFFF",card:"#2C84A8"};
+
+function draw(now){
+  g.clearRect(0,0,W,H);
+  nodes.forEach(project);
+  for(const e of edges){
+    const on = e.a===sel || e.b===sel;
+    g.strokeStyle = e.spine ? "#D4A840" : on ? "#0CB4EC" : "#ffffff";
+    g.globalAlpha = e.spine ? .85 : on ? .8 : .09;
+    g.lineWidth = e.spine ? 2.5 : 1;
+    g.beginPath(); g.moveTo(e.a.sx,e.a.sy); g.lineTo(e.b.sx,e.b.sy); g.stroke();
+    if((e.spine||on) && !still){
+      const t = (now/1800 + (e.a.step||0)*.17) % 1;
+      g.globalAlpha = 1; g.fillStyle = "#fff";
+      g.beginPath(); g.arc(e.a.sx+(e.b.sx-e.a.sx)*t, e.a.sy+(e.b.sy-e.a.sy)*t, 2.4, 0, 7); g.fill();
+    }
+  }
+  const labels = [];
+  for(const n of [...nodes].sort((a,b)=>b.depth-a.depth)){
+    const focus = n===sel || n===hover, near = focus || sel.adj.has(n);
+    g.globalAlpha = near || n.type==="spine" || n.type==="topic" ? 1 : .5;
+    if(n.id==="agent" && logo.complete && logo.naturalWidth){
+      g.drawImage(logo, n.sx-n.sr*1.25, n.sy-n.sr*1.25, n.sr*2.5, n.sr*2.5);
+    } else {
+      g.fillStyle = COLOR[n.type]; g.beginPath(); g.arc(n.sx,n.sy,n.sr,0,7); g.fill();
+    }
+    if(n.type==="spine" && n.id!=="agent"){
+      g.fillStyle="#182848"; g.font=`700 ${Math.round(n.sr)}px "JetBrains Mono",monospace`;
+      g.textAlign="center"; g.textBaseline="middle"; g.fillText(n.step,n.sx,n.sy+1);
+    }
+    if(focus){ g.strokeStyle="#D4A840"; g.lineWidth=2; g.beginPath(); g.arc(n.sx,n.sy,n.sr*1.3+5,0,7); g.stroke(); }
+    if(near || n.type==="spine" || n.type==="topic") labels.push([n,focus]);
+  }
+  g.textAlign="center"; g.textBaseline="bottom"; g.lineJoin="round";
+  for(const [n,focus] of labels){
+    g.globalAlpha = 1;
+    g.font = n.type==="spine" ? `400 ${focus?23:19}px "Bebas Neue",Impact,sans-serif`
+                              : `${focus?700:500} ${focus?14:12}px "DM Sans",system-ui,sans-serif`;
+    const y = n.sy - n.sr*(n.id==="agent"?1.25:1) - 5;
+    g.strokeStyle="#182848"; g.lineWidth=4; g.strokeText(n.title,n.sx,y);
+    g.fillStyle = n.type==="spine" ? "#D4A840" : "#fff"; g.fillText(n.title,n.sx,y);
+  }
+  g.globalAlpha = 1;
+}
+function frame(now){
+  if(idle && !still) rotY = Math.sin(now/7000)*.35, rotX = Math.sin(now/9000)*.12;
+  draw(now); requestAnimationFrame(frame);
+}
+
+function el(tag,text,attrs){ const e=document.createElement(tag); e.textContent=text; Object.assign(e,attrs); return e; }
+function select(n,fromTour){
+  if(!fromTour) stopTour();
+  sel = n;
+  $("kind").textContent = n.type==="spine" ? `Harness · step ${n.step} of 7` : n.type==="card" ? "Field card" : n.type;
+  $("title").textContent = n.title;
+  $("body").textContent = n.body;
+  $("open").replaceChildren(...(n.files||[]).map(([t,href])=>el("a",t,{href})));
+  $("links").replaceChildren(...[...n.adj].sort((a,b)=>(a.step||9)-(b.step||9)).map(m=>el("button",m.title,{onclick:()=>select(m)})));
+  $("says").textContent = n.id==="agent"
+    ? "BOOTS SAYS: build what judges, watches, stops and hands over the agent before you give it tools."
+    : n.type==="spine" ? "BOOTS SAYS: this comes before the agent gets tools. No skipping ahead."
+    : "BOOTS SAYS: follow the lines to see where this fits in the harness.";
+  history.replaceState(null,"","#"+n.id);
+  draw(performance.now());
+}
+function stopTour(){ clearInterval(tour); tour=null; $("tour").textContent="Walk the build order ▶"; }
+$("tour").onclick = ()=>{
+  if(tour) return stopTour();
+  let i=0; select(byId[SPINE[0][0]],true);
+  $("tour").textContent="Stop ■";
+  tour = setInterval(()=>{ if(++i>=SPINE.length) return stopTour(); select(byId[SPINE[i][0]],true); },2800);
+};
+$("names").replaceChildren(...nodes.map(n=>el("option","",{value:n.title})));
+$("search").oninput = e=>{
+  const q = e.target.value.trim().toLowerCase(); if(q.length<2) return;
+  const hit = nodes.find(n=>n.title.toLowerCase()===q) || nodes.find(n=>n.title.toLowerCase().startsWith(q));
+  if(hit) select(hit);
+};
+function pick(ev){
+  const r=canvas.getBoundingClientRect(), x=ev.clientX-r.left, y=ev.clientY-r.top;
+  return [...nodes].sort((a,b)=>a.depth-b.depth).find(n=>Math.hypot(n.sx-x,n.sy-y)<Math.max(n.sr+6,14))||null;
+}
+canvas.onpointerdown = e=>{ drag={x:e.clientX,y:e.clientY,moved:0}; canvas.setPointerCapture(e.pointerId); };
+canvas.onpointermove = e=>{
+  if(!drag){ hover=pick(e); canvas.style.cursor=hover?"pointer":"grab"; if(still) draw(0); return; }
+  const dx=e.clientX-drag.x, dy=e.clientY-drag.y; drag.moved+=Math.abs(dx)+Math.abs(dy); drag.x=e.clientX; drag.y=e.clientY;
+  if(drag.moved>6){ idle=false; rotY+=dx*.006; rotX=Math.max(-1,Math.min(1,rotX+dy*.006)); draw(performance.now()); }
+};
+canvas.onpointerup = e=>{ if(drag && drag.moved<=6){ const n=pick(e); if(n) select(n); } drag=null; };
+canvas.onpointercancel = ()=>{ drag=null; };
+canvas.addEventListener("wheel",e=>{ e.preventDefault(); zoom=Math.max(.6,Math.min(2.5,zoom*(e.deltaY<0?1.08:.93))); draw(performance.now()); },{passive:false});
+addEventListener("resize",resize);
+addEventListener("hashchange",()=>{ const n=byId[location.hash.slice(1)]; if(n) select(n); });
+resize();
+select(byId[location.hash.slice(1)]||byId.agent);
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

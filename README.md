@@ -1,5 +1,9 @@
 # Boots Field Cards
 
+<a href="https://bootsagentai.github.io/boots-field-cards/"><img src="assets/site-preview.png" alt="Interactive field map of the Boots library, with the agent harness in build order" width="100%"></a>
+
+**[Explore the interactive field map →](https://bootsagentai.github.io/boots-field-cards/)**
+
 Boots On The Ground AI — Founder, AI Applied Software Engineer · 25 years experience building enterprise agentic AI systems
 
 [bootsagentai.com](https://bootsagentai.com)
