@@ -1,0 +1,739 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [8 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold /Encoding /WinAnsiEncoding >>
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 792 612] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R /F5 7 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 47200 >>
+stream
+0.043 0.114 0.227 rg 0.0 524.0 792.0 88.0 re f
+0.13 0.22 0.40 RG 0.4 w 0.0 524.0 m 0.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 44.0 524.0 m 44.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 88.0 524.0 m 88.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 132.0 524.0 m 132.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 176.0 524.0 m 176.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 220.0 524.0 m 220.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 264.0 524.0 m 264.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 308.0 524.0 m 308.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 352.0 524.0 m 352.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 396.0 524.0 m 396.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 440.0 524.0 m 440.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 484.0 524.0 m 484.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 528.0 524.0 m 528.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 572.0 524.0 m 572.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 616.0 524.0 m 616.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 660.0 524.0 m 660.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 704.0 524.0 m 704.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 748.0 524.0 m 748.0 612.0 l S
+0.13 0.22 0.40 RG 0.4 w 0.0 524.0 m 792.0 524.0 l S
+0.13 0.22 0.40 RG 0.4 w 0.0 568.0 m 792.0 568.0 l S
+0.969 0.722 0.267 rg 0.0 521.0 792.0 3.0 re f
+BT /F2 8.50 Tf 0.969 0.722 0.267 rg 1.6 Tc 34.0 592.0 Td (FIELD CARD / POSTGRESQL ADMIN) Tj ET
+BT /F2 8.80 Tf 1 1 1 rg 0 Tc 34.0 578.0 Td (Boots On The Ground AI) Tj ET
+BT /F1 8.80 Tf 0.85 0.89 0.96 rg 0 Tc 137.8 578.0 Td ( \227 Founder, AI Applied Software Engineer \267 25 years experience building enterprise agentic AI systems) Tj ET
+BT /F2 27.00 Tf 1 1 1 rg 0 Tc 34.0 550.0 Td (PostgreSQL) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 34.0 534.0 Td (A) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 43.6 534.0 Td (quick) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 69.5 534.0 Td (peek) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 92.6 534.0 Td (for) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 107.6 534.0 Td (connecting,) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 159.9 534.0 Td (managing) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 204.3 534.0 Td (databases) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 251.1 534.0 Td (and) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 269.2 534.0 Td (roles,) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 296.3 534.0 Td (granting) Tj ET
+BT /F1 9.50 Tf 0.85 0.89 0.96 rg 0 Tc 334.2 534.0 Td (privileges,) Tj ET
+BT /F2 10.50 Tf 0.969 0.722 0.267 rg 0 Tc 407.8 550.0 Td (Connect > Databases > Roles > Privileges > Inspect > Backup > Verify) Tj ET
+0.949 0.953 0.965 rg 34.0 375.5 171.3 132.5 re f
+0.043 0.114 0.227 rg 34.0 494.8 171.3 13.2 re f
+0.969 0.722 0.267 rg 34.0 492.8 171.3 2.0 re f
+BT /F2 8.10 Tf 1 1 1 rg 0.4 Tc 38.4 499.0 Td (BASIC SYNTAX) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 38.4 483.0 Td (psql) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 58.3 483.0 Td (Open) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 77.3 483.0 Td (an) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 87.2 483.0 Td (interactive) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 125.2 483.0 Td (PostgreSQL) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 168.9 483.0 Td (shell) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 38.4 473.7 Td (using) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 58.3 473.7 Td (local) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 76.4 473.7 Td (defaults) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 38.4 464.4 Td (psql) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 58.3 464.4 Td (-U) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 69.2 464.4 Td (user) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 89.1 464.4 Td (-d) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 100.1 464.4 Td (dbname) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 128.8 464.4 Td (Connect) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 158.3 464.4 Td (as) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 168.3 464.4 Td (a) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 38.4 455.0 Td (specific) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 67.1 455.0 Td (user) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 83.6 455.0 Td (to) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 92.4 455.0 Td (a) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 98.4 455.0 Td (specific) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 127.1 455.0 Td (database) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 38.4 445.7 Td (psql) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 58.3 445.7 Td (-h) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 69.2 445.7 Td (host) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 89.1 445.7 Td (-p) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 100.1 445.7 Td (5432) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 119.9 445.7 Td (-U) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 130.9 445.7 Td (user) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 150.8 445.7 Td (-d) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 161.7 445.7 Td (dbname) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 38.4 436.4 Td (Connect) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 68.0 436.4 Td (to) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 76.7 436.4 Td (a) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 82.7 436.4 Td (remote) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 108.7 436.4 Td (PostgreSQL) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 152.4 436.4 Td (server) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 38.4 427.0 Td (psql) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 58.3 427.0 Td (-c) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 69.2 427.0 Td ("SQL_STATEMENT") Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 137.9 427.0 Td (Run) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 153.0 427.0 Td (one) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 166.8 427.0 Td (SQL) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 38.4 417.7 Td (command) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 73.4 417.7 Td (and) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 87.3 417.7 Td (exit) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 38.4 408.4 Td (sudo) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 58.3 408.4 Td (-u) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 69.2 408.4 Td (postgres) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 106.8 408.4 Td (psql) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 126.7 408.4 Td (Open) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 145.7 408.4 Td (psql) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 161.7 408.4 Td (as) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 171.6 408.4 Td (the) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 184.3 408.4 Td (local) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 38.4 399.1 Td (postgres) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 69.5 399.1 Td (superuser) Tj ET
+0.973 0.918 0.859 rg 38.4 381.5 162.4 14.6 re f
+0.886 0.741 0.612 RG 0.6 w 38.4 381.5 162.4 14.6 re S
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 43.4 385.2 Td (Core) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 61.2 385.2 Td (PostgreSQL) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 104.9 385.2 Td (command) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 139.9 385.2 Td (forms.) Tj ET
+0.949 0.953 0.965 rg 34.0 263.9 171.3 104.5 re f
+0.043 0.114 0.227 rg 34.0 355.3 171.3 13.2 re f
+0.969 0.722 0.267 rg 34.0 353.3 171.3 2.0 re f
+BT /F2 8.10 Tf 1 1 1 rg 0.4 Tc 38.4 359.5 Td (TABLE AND SCHEMA INTROSPECTION) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 38.4 343.5 Td (\\dn) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 53.8 343.5 Td (List) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 69.8 343.5 Td (schemas) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 38.4 334.2 Td (\\dt) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 53.8 334.2 Td (List) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 69.8 334.2 Td (tables) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 92.4 334.2 Td (in) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 100.6 334.2 Td (the) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 113.2 334.2 Td (current) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 139.2 334.2 Td (search) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 163.6 334.2 Td (path) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 38.4 324.8 Td (\\dt) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 53.8 324.8 Td (public.*) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 91.4 324.8 Td (List) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 107.4 324.8 Td (tables) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 130.0 324.8 Td (in) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 138.2 324.8 Td (the) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 150.8 324.8 Td (public) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 172.8 324.8 Td (schema) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 38.4 315.5 Td (\\d) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 49.4 315.5 Td (orders) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 78.1 315.5 Td (Describe) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 109.8 315.5 Td (a) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 115.8 315.5 Td (table,) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 136.6 315.5 Td (view,) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 157.4 315.5 Td (or) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 166.2 315.5 Td (sequence) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 38.4 306.2 Td (SELECT) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 67.1 306.2 Td (*) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 73.7 306.2 Td (FROM) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 93.5 306.2 Td (orders) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 122.2 306.2 Td (LIMIT) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 146.5 306.2 Td (10;) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 161.9 306.2 Td (Preview) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 38.4 296.8 Td (rows) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 57.7 296.8 Td (from) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 75.8 296.8 Td (a) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 81.8 296.8 Td (table) Tj ET
+0.973 0.918 0.859 rg 38.4 269.9 162.4 23.9 re f
+0.886 0.741 0.612 RG 0.6 w 38.4 269.9 162.4 23.9 re S
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 43.4 283.0 Td (Inspect) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 73.0 283.0 Td (schemas,) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 107.3 283.0 Td (tables,) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 132.1 283.0 Td (columns,) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 164.6 283.0 Td (and) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 178.5 283.0 Td (query) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 43.4 273.6 Td (results.) Tj ET
+0.949 0.953 0.965 rg 34.0 124.4 171.3 132.5 re f
+0.043 0.114 0.227 rg 34.0 243.7 171.3 13.2 re f
+0.969 0.722 0.267 rg 34.0 241.7 171.3 2.0 re f
+BT /F2 8.10 Tf 1 1 1 rg 0.4 Tc 38.4 248.0 Td (VERSION AND SERVICE CHECKS) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 38.4 231.9 Td (SELECT) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 67.1 231.9 Td (version\(\);) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 113.6 231.9 Td (Show) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 135.3 231.9 Td (the) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 148.0 231.9 Td (PostgreSQL) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 38.4 222.6 Td (server) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 61.6 222.6 Td (version) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 38.4 213.3 Td (psql) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 58.3 213.3 Td (--version) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 100.3 213.3 Td (Show) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 122.0 213.3 Td (the) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 134.7 213.3 Td (client) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 155.5 213.3 Td (version) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 38.4 204.0 Td (SHOW) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 58.3 204.0 Td (server_version;) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 126.9 204.0 Td (Show) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 148.6 204.0 Td (the) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 161.3 204.0 Td (server) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 38.4 194.6 Td (version) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 64.9 194.6 Td (only) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 38.4 185.3 Td (sudo) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 58.3 185.3 Td (systemctl) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 100.3 185.3 Td (status) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 129.0 185.3 Td (postgresql) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 175.5 185.3 Td (Check) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 38.4 176.0 Td (the) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 51.1 176.0 Td (PostgreSQL) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 94.8 176.0 Td (service) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 121.3 176.0 Td (state) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 38.4 166.6 Td (sudo) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 58.3 166.6 Td (systemctl) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 100.3 166.6 Td (restart) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 133.4 166.6 Td (postgresql) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 38.4 157.3 Td (Restart) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 65.5 157.3 Td (the) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 78.2 157.3 Td (PostgreSQL) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 121.9 157.3 Td (service) Tj ET
+0.973 0.918 0.859 rg 38.4 130.4 162.4 23.9 re f
+0.886 0.741 0.612 RG 0.6 w 38.4 130.4 162.4 23.9 re S
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 43.4 143.4 Td (Quick) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 64.5 143.4 Td (checks) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 90.1 143.4 Td (for) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 101.6 143.4 Td (server) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 124.8 143.4 Td (version) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 151.4 143.4 Td (and) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 165.2 143.4 Td (service) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 43.4 134.1 Td (status.) Tj ET
+0.949 0.953 0.965 rg 218.3 356.8 171.3 151.2 re f
+0.043 0.114 0.227 rg 218.3 494.8 171.3 13.2 re f
+0.969 0.722 0.267 rg 218.3 492.8 171.3 2.0 re f
+BT /F2 8.10 Tf 1 1 1 rg 0.4 Tc 222.7 499.0 Td (CONNECT AND SWITCH) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 222.7 483.0 Td (sudo) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 242.5 483.0 Td (-u) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 253.5 483.0 Td (postgres) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 291.1 483.0 Td (psql) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 310.9 483.0 Td (Connect) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 340.5 483.0 Td (locally) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 364.6 483.0 Td (as) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 222.7 473.7 Td (the) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 235.3 473.7 Td (postgres) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 266.4 473.7 Td (system) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 293.5 473.7 Td (user) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 222.7 464.4 Td (psql) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 242.5 464.4 Td (-U) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 253.5 464.4 Td (app_user) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 291.1 464.4 Td (-d) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 302.1 464.4 Td (app_db) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 330.8 464.4 Td (Connect) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 360.3 464.4 Td (to) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 222.7 455.0 Td (app_db) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 248.3 455.0 Td (as) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 258.2 455.0 Td (app_user) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 222.7 445.7 Td (psql) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 242.5 445.7 Td ("host=localhost) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 311.1 445.7 Td (port=5432) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 222.7 436.4 Td (dbname=app_db) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 282.4 436.4 Td (user=app_user") Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 346.6 436.4 Td (Connect) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 222.7 427.0 Td (with) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 240.1 427.0 Td (a) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 246.2 427.0 Td (connection) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 284.5 427.0 Td (string) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 222.7 417.7 Td (\\c) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 233.6 417.7 Td (app_db) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 262.4 417.7 Td (Switch) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 288.9 417.7 Td (to) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 297.6 417.7 Td (another) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 324.8 417.7 Td (database) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 357.1 417.7 Td (inside) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 222.7 408.4 Td (psql) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 222.7 399.1 Td (\\conninfo) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 264.7 399.1 Td (Show) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 286.4 399.1 Td (the) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 299.1 399.1 Td (current) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 325.0 399.1 Td (connection) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 222.7 389.7 Td (details) Tj ET
+0.973 0.918 0.859 rg 222.7 362.8 162.4 23.9 re f
+0.886 0.741 0.612 RG 0.6 w 222.7 362.8 162.4 23.9 re S
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 227.7 375.9 Td (Common) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 259.9 375.9 Td (ways) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 280.4 375.9 Td (to) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 289.2 375.9 Td (connect) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 317.5 375.9 Td (and) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 331.4 375.9 Td (move) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 351.9 375.9 Td (between) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 227.7 366.5 Td (databases.) Tj ET
+0.949 0.953 0.965 rg 218.3 161.3 171.3 188.5 re f
+0.043 0.114 0.227 rg 218.3 336.6 171.3 13.2 re f
+0.969 0.722 0.267 rg 218.3 334.6 171.3 2.0 re f
+BT /F2 8.10 Tf 1 1 1 rg 0.4 Tc 222.7 340.8 Td (BACKUP AND RESTORE) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 222.7 324.8 Td (pg_dump) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 255.8 324.8 Td (-U) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 266.8 324.8 Td (app_user) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 304.4 324.8 Td (-d) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 315.4 324.8 Td (app_db) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 344.1 324.8 Td (>) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 222.7 315.5 Td (app_db.sql) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 269.1 315.5 Td (Export) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 293.5 315.5 Td (a) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 299.6 315.5 Td (database) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 331.8 315.5 Td (as) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 341.8 315.5 Td (plain) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 359.9 315.5 Td (SQL) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 222.7 306.2 Td (pg_dump) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 255.8 306.2 Td (-Fc) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 271.2 306.2 Td (-U) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 282.2 306.2 Td (app_user) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 319.8 306.2 Td (-d) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 330.8 306.2 Td (app_db) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 359.5 306.2 Td (-f) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 222.7 296.8 Td (app_db.dump) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 273.5 296.8 Td (Create) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 298.0 296.8 Td (a) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 304.0 296.8 Td (custom-format) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 356.5 296.8 Td (backup) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 222.7 287.5 Td (createdb) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 260.2 287.5 Td (-T) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 271.2 287.5 Td (template0) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 313.3 287.5 Td (app_db_restore) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 222.7 278.2 Td (Create) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 247.1 278.2 Td (an) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 257.0 278.2 Td (empty) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 280.3 278.2 Td (restore) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 306.2 278.2 Td (target) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 222.7 268.9 Td (psql) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 242.5 268.9 Td (-X) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 253.5 268.9 Td (--set) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 277.8 268.9 Td (ON_ERROR_STOP=on) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 350.8 268.9 Td (-U) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 222.7 259.5 Td (app_user) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 260.2 259.5 Td (-d) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 271.2 259.5 Td (app_db_restore) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 335.4 259.5 Td (-f) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 222.7 250.2 Td (app_db.sql) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 269.1 250.2 Td (Restore) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 297.5 250.2 Td (plain) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 315.6 250.2 Td (SQL) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 333.1 250.2 Td (and) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 346.9 250.2 Td (stop) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 363.5 250.2 Td (on) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 222.7 240.9 Td (errors) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 222.7 231.5 Td (pg_restore) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 269.1 231.5 Td (--exit-on-error) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 337.8 231.5 Td (-U) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 348.7 231.5 Td (app_user) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 222.7 222.2 Td (-d) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 233.6 222.2 Td (app_db_restore) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 297.8 222.2 Td (app_db.dump) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 348.7 222.2 Td (Restore) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 377.1 222.2 Td (a) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 222.7 212.9 Td (custom-format) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 275.1 212.9 Td (dump) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 222.7 203.6 Td (pg_dumpall) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 269.1 203.6 Td (--globals-only) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 333.3 203.6 Td (>) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 222.7 194.2 Td (globals.sql) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 273.5 194.2 Td (Back) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 292.5 194.2 Td (up) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 302.5 194.2 Td (roles) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 321.2 194.2 Td (and) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 335.1 194.2 Td (tablespaces) Tj ET
+0.973 0.918 0.859 rg 222.7 167.3 162.4 23.9 re f
+0.886 0.741 0.612 RG 0.6 w 222.7 167.3 162.4 23.9 re S
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 227.7 180.4 Td (Common) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 259.9 180.4 Td (logical) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 284.0 180.4 Td (backup) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 309.7 180.4 Td (and) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 323.6 180.4 Td (restore) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 227.7 171.0 Td (commands.) Tj ET
+0.949 0.953 0.965 rg 402.5 394.1 171.3 113.9 re f
+0.043 0.114 0.227 rg 402.5 494.8 171.3 13.2 re f
+0.969 0.722 0.267 rg 402.5 492.8 171.3 2.0 re f
+BT /F2 8.10 Tf 1 1 1 rg 0.4 Tc 406.9 499.0 Td (DATABASES) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 406.9 483.0 Td (CREATE) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 435.6 483.0 Td (DATABASE) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 473.2 483.0 Td (app_db;) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 506.4 483.0 Td (Create) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 530.8 483.0 Td (a) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 536.8 483.0 Td (new) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 406.9 473.7 Td (database) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 406.9 464.4 Td (CREATE) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 435.6 464.4 Td (DATABASE) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 473.2 464.4 Td (app_db) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 501.9 464.4 Td (OWNER) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 526.2 464.4 Td (app_user;) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 406.9 455.0 Td (Create) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 431.3 455.0 Td (a) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 437.4 455.0 Td (database) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 469.6 455.0 Td (owned) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 494.1 455.0 Td (by) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 504.0 455.0 Td (a) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 510.0 455.0 Td (specific) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 538.7 455.0 Td (role) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 406.9 445.7 Td (\\l) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 417.9 445.7 Td (List) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 433.9 445.7 Td (databases) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 406.9 436.4 Td (ALTER) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 431.2 436.4 Td (DATABASE) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 468.8 436.4 Td (app_db) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 497.5 436.4 Td (RENAME) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 526.2 436.4 Td (TO) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 406.9 427.0 Td (app_prod;) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 448.9 427.0 Td (Rename) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 478.5 427.0 Td (a) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 484.5 427.0 Td (database) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 406.9 417.7 Td (DROP) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 426.8 417.7 Td (DATABASE) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 464.3 417.7 Td (app_db;) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 497.5 417.7 Td (Delete) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 521.3 417.7 Td (a) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 527.4 417.7 Td (database) Tj ET
+0.973 0.918 0.859 rg 406.9 400.1 162.4 14.6 re f
+0.886 0.741 0.612 RG 0.6 w 406.9 400.1 162.4 14.6 re S
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 411.9 403.8 Td (Create,) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 438.4 403.8 Td (list,) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 453.5 403.8 Td (rename,) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 482.8 403.8 Td (and) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 496.6 403.8 Td (remove) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 523.8 403.8 Td (databases.) Tj ET
+0.949 0.953 0.965 rg 402.5 198.6 171.3 188.5 re f
+0.043 0.114 0.227 rg 402.5 373.9 171.3 13.2 re f
+0.969 0.722 0.267 rg 402.5 371.9 171.3 2.0 re f
+BT /F2 8.10 Tf 1 1 1 rg 0.4 Tc 406.9 378.2 Td (GRANT AND REVOKE PRIVILEGES) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 406.9 362.1 Td (GRANT) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 431.2 362.1 Td (CONNECT) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 464.3 362.1 Td (ON) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 475.3 362.1 Td (DATABASE) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 512.9 362.1 Td (app_db) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 541.6 362.1 Td (TO) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 406.9 352.8 Td (app_user;) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 448.9 352.8 Td (Allow) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 470.9 352.8 Td (a) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 477.0 352.8 Td (role) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 491.8 352.8 Td (to) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 500.5 352.8 Td (connect) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 528.9 352.8 Td (to) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 537.6 352.8 Td (a) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 406.9 343.5 Td (database) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 406.9 334.2 Td (GRANT) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 431.2 334.2 Td (USAGE,) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 459.9 334.2 Td (CREATE) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 488.6 334.2 Td (ON) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 499.6 334.2 Td (SCHEMA) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 528.3 334.2 Td (public) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 557.1 334.2 Td (TO) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 406.9 324.8 Td (app_user;) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 448.9 324.8 Td (Allow) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 470.9 324.8 Td (schema) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 499.3 324.8 Td (access) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 524.9 324.8 Td (and) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 538.8 324.8 Td (object) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 406.9 315.5 Td (creation) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 406.9 306.2 Td (GRANT) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 431.2 306.2 Td (SELECT,) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 464.3 306.2 Td (INSERT,) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 497.5 306.2 Td (UPDATE,) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 530.7 306.2 Td (DELETE) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 559.4 306.2 Td (ON) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 406.9 296.8 Td (TABLE) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 431.2 296.8 Td (orders) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 459.9 296.8 Td (TO) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 470.9 296.8 Td (app_user;) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 512.9 296.8 Td (Grant) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 533.4 296.8 Td (table) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 406.9 287.5 Td (privileges) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 406.9 278.2 Td (REVOKE) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 435.6 278.2 Td (INSERT,) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 468.8 278.2 Td (UPDATE) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 497.5 278.2 Td (ON) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 508.5 278.2 Td (TABLE) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 532.8 278.2 Td (orders) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 406.9 268.9 Td (FROM) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 426.8 268.9 Td (app_user;) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 468.8 268.9 Td (Remove) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 498.3 268.9 Td (selected) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 528.8 268.9 Td (table) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 406.9 259.5 Td (privileges) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 406.9 250.2 Td (ALTER) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 431.2 250.2 Td (DEFAULT) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 464.3 250.2 Td (PRIVILEGES) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 510.8 250.2 Td (IN) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 521.8 250.2 Td (SCHEMA) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 406.9 240.9 Td (public) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 435.6 240.9 Td (GRANT) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 459.9 240.9 Td (SELECT) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 488.6 240.9 Td (ON) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 499.6 240.9 Td (TABLES) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 528.3 240.9 Td (TO) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 406.9 231.5 Td (app_user;) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 448.9 231.5 Td (Grant) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 469.4 231.5 Td (defaults) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 498.7 231.5 Td (for) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 510.2 231.5 Td (future) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 532.2 231.5 Td (tables) Tj ET
+0.973 0.918 0.859 rg 406.9 204.7 162.4 23.9 re f
+0.886 0.741 0.612 RG 0.6 w 406.9 204.7 162.4 23.9 re S
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 411.9 217.7 Td (Give) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 429.1 217.7 Td (or) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 437.8 217.7 Td (remove) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 465.0 217.7 Td (access) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 490.6 217.7 Td (at) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 499.4 217.7 Td (the) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 512.0 217.7 Td (database,) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 411.9 208.3 Td (schema,) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 442.4 208.3 Td (and) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 456.2 208.3 Td (table) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 474.9 208.3 Td (levels.) Tj ET
+0.949 0.953 0.965 rg 586.8 375.5 171.3 132.5 re f
+0.043 0.114 0.227 rg 586.8 494.8 171.3 13.2 re f
+0.969 0.722 0.267 rg 586.8 492.8 171.3 2.0 re f
+BT /F2 8.10 Tf 1 1 1 rg 0.4 Tc 591.1 499.0 Td (ROLES AND USERS) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 591.1 483.0 Td (CREATE) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 619.9 483.0 Td (ROLE) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 639.7 483.0 Td (app_user;) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 681.8 483.0 Td (Create) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 706.2 483.0 Td (a) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 712.2 483.0 Td (role) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 727.0 483.0 Td (without) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 591.1 473.7 Td (login) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 591.1 464.4 Td (CREATE) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 619.9 464.4 Td (ROLE) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 639.7 464.4 Td (app_user) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 677.3 464.4 Td (WITH) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 697.2 464.4 Td (LOGIN) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 591.1 455.0 Td (PASSWORD) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 628.7 455.0 Td ('strong_password';) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 710.7 455.0 Td (Create) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 735.1 455.0 Td (a) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 591.1 445.7 Td (login) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 609.2 445.7 Td (role) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 591.1 436.4 Td (CREATE) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 619.9 436.4 Td (USER) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 639.7 436.4 Td (app_user) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 677.3 436.4 Td (WITH) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 697.2 436.4 Td (PASSWORD) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 591.1 427.0 Td ('strong_password';) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 673.1 427.0 Td (Shortcut) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 704.2 427.0 Td (for) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 715.6 427.0 Td (a) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 721.7 427.0 Td (login) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 739.7 427.0 Td (role) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 591.1 417.7 Td (ALTER) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 615.4 417.7 Td (ROLE) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 635.3 417.7 Td (app_user) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 672.9 417.7 Td (WITH) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 692.7 417.7 Td (PASSWORD) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 591.1 408.4 Td ('new_password';) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 659.8 408.4 Td (Change) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 686.6 408.4 Td (a) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 692.7 408.4 Td (role) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 707.4 408.4 Td (password) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 591.1 399.1 Td (\\du) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 606.6 399.1 Td (List) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 622.6 399.1 Td (roles) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 641.3 399.1 Td (and) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 655.1 399.1 Td (attributes) Tj ET
+0.973 0.918 0.859 rg 591.1 381.5 162.4 14.6 re f
+0.886 0.741 0.612 RG 0.6 w 591.1 381.5 162.4 14.6 re S
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 596.1 385.2 Td (Create) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 620.6 385.2 Td (login) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 638.7 385.2 Td (roles) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 657.4 385.2 Td (and) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 671.2 385.2 Td (inspect) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 697.8 385.2 Td (existing) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 726.4 385.2 Td (roles.) Tj ET
+0.949 0.953 0.965 rg 586.8 263.9 171.3 104.5 re f
+0.043 0.114 0.227 rg 586.8 355.3 171.3 13.2 re f
+0.969 0.722 0.267 rg 586.8 353.3 171.3 2.0 re f
+BT /F2 8.10 Tf 1 1 1 rg 0.4 Tc 591.1 359.5 Td (PSQL META-COMMANDS) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 591.1 343.5 Td (\\?) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 602.1 343.5 Td (Show) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 623.8 343.5 Td (psql) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 639.8 343.5 Td (meta-command) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 694.7 343.5 Td (help) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 591.1 334.2 Td (\\h) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 602.1 334.2 Td (CREATE) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 630.9 334.2 Td (ROLE) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 650.7 334.2 Td (Show) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 672.4 334.2 Td (SQL) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 689.9 334.2 Td (help) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 705.9 334.2 Td (for) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 717.4 334.2 Td (one) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 591.1 324.8 Td (statement) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 591.1 315.5 Td (\\x) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 602.1 315.5 Td (Toggle) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 627.2 315.5 Td (expanded) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 660.6 315.5 Td (output) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 683.9 315.5 Td (for) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 695.3 315.5 Td (wide) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 714.0 315.5 Td (rows) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 591.1 306.2 Td (\\timing) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 624.3 306.2 Td (Toggle) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 649.3 306.2 Td (query) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 669.8 306.2 Td (timing) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 693.4 306.2 Td (display) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 591.1 296.8 Td (\\q) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 602.1 296.8 Td (Quit) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 618.1 296.8 Td (psql) Tj ET
+0.973 0.918 0.859 rg 591.1 269.9 162.4 23.9 re f
+0.886 0.741 0.612 RG 0.6 w 591.1 269.9 162.4 23.9 re S
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 596.1 283.0 Td (Useful) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 620.0 283.0 Td (built-in) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 645.6 283.0 Td (psql) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 661.6 283.0 Td (commands) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 700.5 283.0 Td (for) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 712.0 283.0 Td (daily) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 596.1 273.6 Td (administration.) Tj ET
+0.949 0.953 0.965 rg 586.8 105.7 171.3 151.2 re f
+0.043 0.114 0.227 rg 586.8 243.7 171.3 13.2 re f
+0.969 0.722 0.267 rg 586.8 241.7 171.3 2.0 re f
+BT /F2 8.10 Tf 1 1 1 rg 0.4 Tc 591.1 248.0 Td (RELATED GUIDES) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 591.1 231.9 Td (PostgreSQL) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 637.6 231.9 Td (User) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 657.5 231.9 Td (Management:) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 708.4 231.9 Td (Create) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 591.1 222.6 Td (Users) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 615.4 222.6 Td (and) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 630.9 222.6 Td (Grant) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 655.1 222.6 Td (Privileges) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 701.6 222.6 Td (Full) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 717.0 222.6 Td (guide) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 736.9 222.6 Td (to) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 591.1 213.3 Td (roles,) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 612.0 213.3 Td (passwords,) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 653.0 213.3 Td (and) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 666.8 213.3 Td (grants) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 591.1 204.0 Td (How) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 606.6 204.0 Td (to) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 617.5 204.0 Td (Check) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 641.8 204.0 Td (the) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 657.3 204.0 Td (PostgreSQL) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 703.7 204.0 Td (Version) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 736.9 204.0 Td (Find) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 591.1 194.6 Td (the) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 603.8 194.6 Td (installed) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 634.6 194.6 Td (and) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 648.5 194.6 Td (running) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 675.0 194.6 Td (PostgreSQL) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 718.7 194.6 Td (version) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 591.1 185.3 Td (How) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 606.6 185.3 Td (to) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 617.5 185.3 Td (Install) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 650.7 185.3 Td (PostgreSQL) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 697.2 185.3 Td (on) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 708.2 185.3 Td (Ubuntu) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 591.1 176.0 Td (26.04) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 615.4 176.0 Td (Install) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 641.4 176.0 Td (PostgreSQL) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 685.1 176.0 Td (on) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 695.1 176.0 Td (Ubuntu) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 591.1 166.6 Td (How) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 606.6 166.6 Td (to) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 617.5 166.6 Td (Install) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 650.7 166.6 Td (PostgreSQL) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 697.2 166.6 Td (on) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 708.2 166.6 Td (Debian) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 736.9 166.6 Td (13) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 591.1 157.3 Td (Install) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 617.1 157.3 Td (PostgreSQL) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 660.8 157.3 Td (on) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 670.8 157.3 Td (Debian) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 591.1 148.0 Td (How) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 606.6 148.0 Td (to) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 617.5 148.0 Td (Install) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 650.7 148.0 Td (PostgreSQL) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 697.2 148.0 Td (on) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 708.2 148.0 Td (CentOS) Tj ET
+BT /F5 7.39 Tf 0.067 0.067 0.067 rg 0 Tc 736.9 148.0 Td (8) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 591.1 138.7 Td (Install) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 617.1 138.7 Td (PostgreSQL) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 660.8 138.7 Td (on) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 670.8 138.7 Td (CentOS) Tj ET
+0.973 0.918 0.859 rg 591.1 111.8 162.4 23.9 re f
+0.886 0.741 0.612 RG 0.6 w 591.1 111.8 162.4 23.9 re S
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 596.1 124.8 Td (Use) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 611.2 124.8 Td (these) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 631.7 124.8 Td (guides) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 655.6 124.8 Td (for) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 667.0 124.8 Td (full) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 680.0 124.8 Td (PostgreSQL) Tj ET
+BT /F1 7.39 Tf 0.145 0.145 0.145 rg 0 Tc 596.1 115.5 Td (walkthroughs.) Tj ET
+0.83 0.83 0.83 RG 0.7 w 34.0 37.0 m 758.0 37.0 l S
+BT /F2 8.20 Tf 0.067 0.067 0.067 rg 0 Tc 34.0 26.0 Td (Damara Carlentine, Founder of Boots On The Ground AI, LLC) Tj ET
+BT /F2 7.80 Tf 0.706 0.290 0.118 rg 0 Tc 614.0 26.0 Td (v1.0 \267 Dec 17, 2026 \267 bootsagentai.com) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 34.0 16.0 Td (A) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 41.8 16.0 Td (quick) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 63.0 16.0 Td (peek) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 81.9 16.0 Td (for) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 94.2 16.0 Td (connecting,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 137.0 16.0 Td (managing) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 173.5 16.0 Td (databases) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 211.8 16.0 Td (and) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 226.6 16.0 Td (roles,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 248.8 16.0 Td (granting) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 279.8 16.0 Td (privileges,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 318.8 16.0 Td (inspecting,) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 359.7 16.0 Td (and) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 374.5 16.0 Td (backing) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 404.0 16.0 Td (up) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 414.7 16.0 Td (\227) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 421.2 16.0 Td (copy) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 440.1 16.0 Td (one) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 455.0 16.0 Td (command) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 492.0 16.0 Td (at) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 501.4 16.0 Td (a) Tj ET
+BT /F3 7.80 Tf 0.145 0.145 0.145 rg 0 Tc 508.0 16.0 Td (time.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Title (PostgreSQL  Boots field card) /Author (Damara Carlentine, Boots On The Ground AI, LLC) >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000425 00000 n 
+0000000520 00000 n 
+0000000620 00000 n 
+0000000786 00000 n 
+0000048039 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R /Info 10 0 R >>
+startxref
+48157
+%%EOF
