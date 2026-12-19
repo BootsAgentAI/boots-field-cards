@@ -1,3 +1,4 @@
+<!-- {% raw %} -->
 # Python
 
 > FIELD CARD / PYTHON 3 SYNTAX
@@ -199,3 +200,5 @@ _Coverage: Trimmed to fit one page: omitted the Related Guides list; dropped dup
 A one-page Python 3 reference covering data types, operators, string and list methods, control flow, functions, file I/O, and exception handling for quick lookup mid-work.
 
 v1.0 · Dec 17, 2026
+
+<!-- {% endraw %} -->

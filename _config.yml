@@ -1,0 +1,5 @@
+title: Boots Field Cards
+description: Field cards, playbooks and cheatsheets for building AI agents that survive production.
+theme: jekyll-theme-primer
+exclude:
+  - CLAUDE.md

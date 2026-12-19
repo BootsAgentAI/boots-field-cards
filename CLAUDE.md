@@ -14,3 +14,4 @@ Public content repo: cheatsheets, playbooks and an architecture PDF. No applicat
 - A change to a `.md` card means its PDF must be regenerated too.
 - Adding, renaming or removing a file means updating the README table. GitHub paths are case-sensitive.
 - Check model names and prices against Anthropic's docs before publishing them.
+- A `.md` card containing `{{` or `{%` needs `<!-- {% raw %} -->` on its first line and `<!-- {% endraw %} -->` on its last, or GitHub Pages blanks it.

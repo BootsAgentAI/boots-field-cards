@@ -1,3 +1,4 @@
+<!-- {% raw %} -->
 # LangGraph CLI
 
 > FIELD CARD / AGENT SERVER
@@ -232,3 +233,5 @@ _Coverage: Trimmed to fit one page: Python/JS duplicate tables merged (JS differ
 Keep this open while you wire langgraph.json, run it locally, and ship it — copy one command or key at a time, check the default, move on.
 
 v1.0 · Dec 17, 2026
+
+<!-- {% endraw %} -->
